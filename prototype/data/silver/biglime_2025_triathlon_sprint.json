@@ -1,0 +1,2772 @@
+{
+  "race": {
+    "name": "Big Lime Triathlon 2025 - Sprint",
+    "date": "2025-07-13",
+    "discipline": "triathlon",
+    "distance": "sprint",
+    "venue": "Hartlepool"
+  },
+  "results": [
+    {
+      "name": "Mika Brown",
+      "race_no": "81",
+      "finish_time_str": "01:04:18",
+      "finish_time_seconds": 3858.0,
+      "overall_position": 1,
+      "gender_position": 1,
+      "category": "Snr",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 36.0,
+        "cycle": 2002.0,
+        "t2": 26.0,
+        "run": 1193.0,
+        "swim": 598.0
+      }
+    },
+    {
+      "name": "Keith Murray",
+      "race_no": "74",
+      "finish_time_str": "01:07:06",
+      "finish_time_seconds": 4026.0,
+      "overall_position": 2,
+      "gender_position": 2,
+      "category": "Vet 50",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 51.0,
+        "cycle": 1843.0,
+        "t2": 40.0,
+        "run": 1345.0,
+        "swim": 745.0
+      }
+    },
+    {
+      "name": "Stuart Wright",
+      "race_no": "25",
+      "finish_time_str": "01:07:10",
+      "finish_time_seconds": 4030.0,
+      "overall_position": 3,
+      "gender_position": 3,
+      "category": "Snr",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "REDCAR TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 68.0,
+        "cycle": 2041.0,
+        "t2": 35.0,
+        "run": 1171.0,
+        "swim": 712.0
+      }
+    },
+    {
+      "name": "Colin Welsh",
+      "race_no": "153",
+      "finish_time_str": "01:07:17",
+      "finish_time_seconds": 4037.0,
+      "overall_position": 4,
+      "gender_position": 4,
+      "category": "Snr",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 46.0,
+        "cycle": 1975.0,
+        "t2": 27.0,
+        "run": 1204.0,
+        "swim": 782.0
+      }
+    },
+    {
+      "name": "Mark Head",
+      "race_no": "141",
+      "finish_time_str": "01:07:29",
+      "finish_time_seconds": 4049.0,
+      "overall_position": 5,
+      "gender_position": 5,
+      "category": "Vet 50",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 44.0,
+        "cycle": 1989.0,
+        "t2": 60.0,
+        "run": 1231.0,
+        "swim": 724.0
+      }
+    },
+    {
+      "name": "Eoin Carroll",
+      "race_no": "23",
+      "finish_time_str": "01:08:37",
+      "finish_time_seconds": 4117.0,
+      "overall_position": 6,
+      "gender_position": 6,
+      "category": "Vet 40",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "CLEVELAND TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 60.0,
+        "cycle": 2013.0,
+        "t2": 41.0,
+        "run": 1265.0,
+        "swim": 736.0
+      }
+    },
+    {
+      "name": "Gordon Mitchell",
+      "race_no": "59",
+      "finish_time_str": "01:09:31",
+      "finish_time_seconds": 4171.0,
+      "overall_position": 7,
+      "gender_position": 7,
+      "category": "Vet 40",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 73.0,
+        "cycle": 1973.0,
+        "t2": 63.0,
+        "run": 1306.0,
+        "swim": 754.0
+      }
+    },
+    {
+      "name": "Steven Johnson",
+      "race_no": "24",
+      "finish_time_str": "01:09:53",
+      "finish_time_seconds": 4193.0,
+      "overall_position": 8,
+      "gender_position": 8,
+      "category": "Vet 40",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "CLEVELAND TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 41.0,
+        "cycle": 2053.0,
+        "t2": 38.0,
+        "run": 1253.0,
+        "swim": 806.0
+      }
+    },
+    {
+      "name": "Peter Shaw",
+      "race_no": "22",
+      "finish_time_str": "01:10:28",
+      "finish_time_seconds": 4228.0,
+      "overall_position": 9,
+      "gender_position": 9,
+      "category": "Vet 50",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "SUN CITY TRI",
+      "status": "finished",
+      "splits": {
+        "t1": 59.0,
+        "cycle": 2086.0,
+        "t2": 50.0,
+        "run": 1212.0,
+        "swim": 819.0
+      }
+    },
+    {
+      "name": "Lindsay Turnbull",
+      "race_no": "50",
+      "finish_time_str": "01:11:15",
+      "finish_time_seconds": 4275.0,
+      "overall_position": 10,
+      "gender_position": 1,
+      "category": "Vet 50",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 56.0,
+        "cycle": 2145.0,
+        "t2": 62.0,
+        "run": 1331.0,
+        "swim": 680.0
+      }
+    },
+    {
+      "name": "Agatha Skelton",
+      "race_no": "118",
+      "finish_time_str": "01:12:02",
+      "finish_time_seconds": 4322.0,
+      "overall_position": 11,
+      "gender_position": 2,
+      "category": "Snr",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 38.0,
+        "cycle": 2339.0,
+        "t2": 28.0,
+        "run": 1293.0,
+        "swim": 622.0
+      }
+    },
+    {
+      "name": "Richard Johnstone",
+      "race_no": "138",
+      "finish_time_str": "01:14:16",
+      "finish_time_seconds": 4456.0,
+      "overall_position": 12,
+      "gender_position": 10,
+      "category": "Vet 50",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 68.0,
+        "cycle": 2301.0,
+        "t2": 42.0,
+        "run": 1312.0,
+        "swim": 731.0
+      }
+    },
+    {
+      "name": "Jamie Simmons",
+      "race_no": "116",
+      "finish_time_str": "01:14:30",
+      "finish_time_seconds": 4470.0,
+      "overall_position": 13,
+      "gender_position": 11,
+      "category": "Snr",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 122.0,
+        "cycle": 2250.0,
+        "t2": 48.0,
+        "run": 1176.0,
+        "swim": 872.0
+      }
+    },
+    {
+      "name": "Chris Hounslow",
+      "race_no": "127",
+      "finish_time_str": "01:14:34",
+      "finish_time_seconds": 4474.0,
+      "overall_position": 14,
+      "gender_position": 12,
+      "category": "Vet 40",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 59.0,
+        "cycle": 2220.0,
+        "t2": 45.0,
+        "run": 1267.0,
+        "swim": 882.0
+      }
+    },
+    {
+      "name": "Chris Sayer",
+      "race_no": "115",
+      "finish_time_str": "01:14:38",
+      "finish_time_seconds": 4478.0,
+      "overall_position": 15,
+      "gender_position": 13,
+      "category": "Vet 40",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 89.0,
+        "cycle": 2117.0,
+        "t2": 80.0,
+        "run": 1402.0,
+        "swim": 787.0
+      }
+    },
+    {
+      "name": "David Lash",
+      "race_no": "77",
+      "finish_time_str": "01:14:56",
+      "finish_time_seconds": 4496.0,
+      "overall_position": 16,
+      "gender_position": 14,
+      "category": "Vet 50",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 87.0,
+        "cycle": 2205.0,
+        "t2": 46.0,
+        "run": 1281.0,
+        "swim": 876.0
+      }
+    },
+    {
+      "name": "Sarah Attwood",
+      "race_no": "90",
+      "finish_time_str": "01:15:27",
+      "finish_time_seconds": 4527.0,
+      "overall_position": 17,
+      "gender_position": 3,
+      "category": "Vet 40",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 77.0,
+        "cycle": 2239.0,
+        "t2": 41.0,
+        "run": 1232.0,
+        "swim": 935.0
+      }
+    },
+    {
+      "name": "Mark Robinson",
+      "race_no": "130",
+      "finish_time_str": "01:15:31",
+      "finish_time_seconds": 4531.0,
+      "overall_position": 18,
+      "gender_position": 15,
+      "category": "Vet 50",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 45.0,
+        "cycle": 2272.0,
+        "t2": 92.0,
+        "run": 1453.0,
+        "swim": 668.0
+      }
+    },
+    {
+      "name": "Jon Houghton",
+      "race_no": "110",
+      "finish_time_str": "01:15:38",
+      "finish_time_seconds": 4538.0,
+      "overall_position": 19,
+      "gender_position": 16,
+      "category": "Vet 50",
+      "category_position": 7,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 123.0,
+        "cycle": 2311.0,
+        "t2": 45.0,
+        "run": 1358.0,
+        "swim": 700.0
+      }
+    },
+    {
+      "name": "Liviu Ionita",
+      "race_no": "84",
+      "finish_time_str": "01:15:44",
+      "finish_time_seconds": 4544.0,
+      "overall_position": 20,
+      "gender_position": 17,
+      "category": "Snr",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 174.0,
+        "cycle": 2133.0,
+        "t2": 58.0,
+        "run": 1067.0,
+        "swim": 1110.0
+      }
+    },
+    {
+      "name": "Christopher Nicholas",
+      "race_no": "113",
+      "finish_time_str": "01:16:27",
+      "finish_time_seconds": 4587.0,
+      "overall_position": 21,
+      "gender_position": 18,
+      "category": "Vet 40",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 97.0,
+        "cycle": 2240.0,
+        "t2": 59.0,
+        "run": 1395.0,
+        "swim": 793.0
+      }
+    },
+    {
+      "name": "Justin Emmerson",
+      "race_no": "151",
+      "finish_time_str": "01:16:43",
+      "finish_time_seconds": 4603.0,
+      "overall_position": 22,
+      "gender_position": 19,
+      "category": "Vet 50",
+      "category_position": 8,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 85.0,
+        "cycle": 2172.0,
+        "t2": 49.0,
+        "run": 1438.0,
+        "swim": 857.0
+      }
+    },
+    {
+      "name": "Stephen Brown",
+      "race_no": "8",
+      "finish_time_str": "01:17:04",
+      "finish_time_seconds": 4624.0,
+      "overall_position": 23,
+      "gender_position": 20,
+      "category": "Vet 50",
+      "category_position": 9,
+      "gender": "Male",
+      "club": "WEARSIDE TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 105.0,
+        "cycle": 2165.0,
+        "t2": 48.0,
+        "run": 1352.0,
+        "swim": 951.0
+      }
+    },
+    {
+      "name": "Keith Holden",
+      "race_no": "142",
+      "finish_time_str": "01:17:12",
+      "finish_time_seconds": 4632.0,
+      "overall_position": 24,
+      "gender_position": 21,
+      "category": "Vet 50",
+      "category_position": 10,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 105.0,
+        "cycle": 2057.0,
+        "t2": 59.0,
+        "run": 1513.0,
+        "swim": 897.0
+      }
+    },
+    {
+      "name": "Stephen Harvey",
+      "race_no": "70",
+      "finish_time_str": "01:17:15",
+      "finish_time_seconds": 4635.0,
+      "overall_position": 25,
+      "gender_position": 22,
+      "category": "Vet 50",
+      "category_position": 11,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 157.0,
+        "cycle": 2164.0,
+        "t2": 48.0,
+        "run": 1455.0,
+        "swim": 810.0
+      }
+    },
+    {
+      "name": "Nick Thornton",
+      "race_no": "111",
+      "finish_time_str": "01:17:38",
+      "finish_time_seconds": 4658.0,
+      "overall_position": 26,
+      "gender_position": 23,
+      "category": "Vet 40",
+      "category_position": 7,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 36.0,
+        "cycle": 2296.0,
+        "t2": 38.0,
+        "run": 1478.0,
+        "swim": 808.0
+      }
+    },
+    {
+      "name": "Sam Kitching",
+      "race_no": "31",
+      "finish_time_str": "01:18:46",
+      "finish_time_seconds": 4726.0,
+      "overall_position": 27,
+      "gender_position": 24,
+      "category": "Snr",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "HARTLEPOOL TRIATHLETES",
+      "status": "finished",
+      "splits": {
+        "t1": 72.0,
+        "cycle": 2265.0,
+        "t2": 50.0,
+        "run": 1378.0,
+        "swim": 959.0
+      }
+    },
+    {
+      "name": "Alexander Chalton",
+      "race_no": "108",
+      "finish_time_str": "01:18:52",
+      "finish_time_seconds": 4732.0,
+      "overall_position": 28,
+      "gender_position": 25,
+      "category": "U20",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 80.0,
+        "cycle": 2159.0,
+        "t2": 32.0,
+        "run": 1699.0,
+        "swim": 760.0
+      }
+    },
+    {
+      "name": "Graham Currie",
+      "race_no": "98",
+      "finish_time_str": "01:18:54",
+      "finish_time_seconds": 4734.0,
+      "overall_position": 29,
+      "gender_position": 26,
+      "category": "Vet 60",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 91.0,
+        "cycle": 2343.0,
+        "t2": 55.0,
+        "run": 1490.0,
+        "swim": 753.0
+      }
+    },
+    {
+      "name": "Iain Fenwick",
+      "race_no": "36",
+      "finish_time_str": "01:19:17",
+      "finish_time_seconds": 4757.0,
+      "overall_position": 30,
+      "gender_position": 27,
+      "category": "Vet 50",
+      "category_position": 12,
+      "gender": "Male",
+      "club": "TEAM WOODY",
+      "status": "finished",
+      "splits": {
+        "t1": 129.0,
+        "cycle": 2185.0,
+        "t2": 44.0,
+        "run": 1555.0,
+        "swim": 841.0
+      }
+    },
+    {
+      "name": "Jack Revely",
+      "race_no": "144",
+      "finish_time_str": "01:19:23",
+      "finish_time_seconds": 4763.0,
+      "overall_position": 31,
+      "gender_position": 28,
+      "category": "Snr",
+      "category_position": 7,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 105.0,
+        "cycle": 2256.0,
+        "t2": 69.0,
+        "run": 1467.0,
+        "swim": 864.0
+      }
+    },
+    {
+      "name": "Toni Stuckey",
+      "race_no": "71",
+      "finish_time_str": "01:19:45",
+      "finish_time_seconds": 4785.0,
+      "overall_position": 32,
+      "gender_position": 29,
+      "category": "Snr",
+      "category_position": 8,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 60.0,
+        "cycle": 2503.0,
+        "t2": 50.0,
+        "run": 1365.0,
+        "swim": 806.0
+      }
+    },
+    {
+      "name": "Philip Johnston",
+      "race_no": "48",
+      "finish_time_str": "01:20:32",
+      "finish_time_seconds": 4832.0,
+      "overall_position": 33,
+      "gender_position": 30,
+      "category": "Snr",
+      "category_position": 9,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 83.0,
+        "cycle": 2539.0,
+        "t2": 61.0,
+        "run": 1281.0,
+        "swim": 866.0
+      }
+    },
+    {
+      "name": "Christopher Dean",
+      "race_no": "155",
+      "finish_time_str": "01:20:40",
+      "finish_time_seconds": 4840.0,
+      "overall_position": 34,
+      "gender_position": 31,
+      "category": "Snr",
+      "category_position": 10,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 72.0,
+        "cycle": 2459.0,
+        "t2": 50.0,
+        "run": 1436.0,
+        "swim": 822.0
+      }
+    },
+    {
+      "name": "Steven Pollock",
+      "race_no": "91",
+      "finish_time_str": "01:20:44",
+      "finish_time_seconds": 4844.0,
+      "overall_position": 35,
+      "gender_position": 32,
+      "category": "Vet 40",
+      "category_position": 8,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 47.0,
+        "cycle": 2405.0,
+        "t2": 37.0,
+        "run": 1394.0,
+        "swim": 960.0
+      }
+    },
+    {
+      "name": "Joe Short",
+      "race_no": "100",
+      "finish_time_str": "01:21:08",
+      "finish_time_seconds": 4868.0,
+      "overall_position": 36,
+      "gender_position": 33,
+      "category": "Snr",
+      "category_position": 11,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 164.0,
+        "cycle": 2467.0,
+        "t2": 92.0,
+        "run": 1234.0,
+        "swim": 909.0
+      }
+    },
+    {
+      "name": "Samuel Clark",
+      "race_no": "97",
+      "finish_time_str": "01:21:42",
+      "finish_time_seconds": 4902.0,
+      "overall_position": 37,
+      "gender_position": 34,
+      "category": "Snr",
+      "category_position": 12,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 104.0,
+        "cycle": 2370.0,
+        "t2": 45.0,
+        "run": 1490.0,
+        "swim": 892.0
+      }
+    },
+    {
+      "name": "Lee Whittaker",
+      "race_no": "134",
+      "finish_time_str": "01:21:43",
+      "finish_time_seconds": 4903.0,
+      "overall_position": 38,
+      "gender_position": 35,
+      "category": "Vet 50",
+      "category_position": 13,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 99.0,
+        "cycle": 2351.0,
+        "t2": 46.0,
+        "run": 1577.0,
+        "swim": 829.0
+      }
+    },
+    {
+      "name": "Linda Hutchinson",
+      "race_no": "44",
+      "finish_time_str": "01:21:48",
+      "finish_time_seconds": 4908.0,
+      "overall_position": 39,
+      "gender_position": 4,
+      "category": "Vet 40",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 79.0,
+        "cycle": 2553.0,
+        "t2": 44.0,
+        "run": 1366.0,
+        "swim": 864.0
+      }
+    },
+    {
+      "name": "Simon James",
+      "race_no": "136",
+      "finish_time_str": "01:22:53",
+      "finish_time_seconds": 4973.0,
+      "overall_position": 40,
+      "gender_position": 36,
+      "category": "Vet 40",
+      "category_position": 9,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 141.0,
+        "cycle": 2445.0,
+        "t2": 68.0,
+        "run": 1368.0,
+        "swim": 950.0
+      }
+    },
+    {
+      "name": "Andrew Sedgwick",
+      "race_no": "145",
+      "finish_time_str": "01:22:59",
+      "finish_time_seconds": 4979.0,
+      "overall_position": 41,
+      "gender_position": 37,
+      "category": "Vet 50",
+      "category_position": 14,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 67.0,
+        "cycle": 2145.0,
+        "t2": 62.0,
+        "run": 1896.0,
+        "swim": 807.0
+      }
+    },
+    {
+      "name": "Roshan Chhantel",
+      "race_no": "126",
+      "finish_time_str": "01:23:14",
+      "finish_time_seconds": 4994.0,
+      "overall_position": 42,
+      "gender_position": 38,
+      "category": "Snr",
+      "category_position": 13,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 162.0,
+        "cycle": 2439.0,
+        "t2": 87.0,
+        "run": 1256.0,
+        "swim": 1048.0
+      }
+    },
+    {
+      "name": "Alice Darnton",
+      "race_no": "93",
+      "finish_time_str": "01:23:26",
+      "finish_time_seconds": 5006.0,
+      "overall_position": 43,
+      "gender_position": 5,
+      "category": "Snr",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 176.0,
+        "cycle": 2420.0,
+        "t2": 66.0,
+        "run": 1636.0,
+        "swim": 707.0
+      }
+    },
+    {
+      "name": "Paul Oyston",
+      "race_no": "121",
+      "finish_time_str": "01:24:09",
+      "finish_time_seconds": 5049.0,
+      "overall_position": 44,
+      "gender_position": 39,
+      "category": "Vet 40",
+      "category_position": 10,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 84.0,
+        "cycle": 2424.0,
+        "t2": 55.0,
+        "run": 1630.0,
+        "swim": 854.0
+      }
+    },
+    {
+      "name": "Andrew Williams",
+      "race_no": "26",
+      "finish_time_str": "01:24:39",
+      "finish_time_seconds": 5079.0,
+      "overall_position": 45,
+      "gender_position": 40,
+      "category": "Vet 40",
+      "category_position": 11,
+      "gender": "Male",
+      "club": "SUN CITY TRI",
+      "status": "finished",
+      "splits": {
+        "t1": 102.0,
+        "cycle": 2483.0,
+        "t2": 52.0,
+        "run": 1603.0,
+        "swim": 837.0
+      }
+    },
+    {
+      "name": "Andrew Grey",
+      "race_no": "87",
+      "finish_time_str": "01:24:51",
+      "finish_time_seconds": 5091.0,
+      "overall_position": 46,
+      "gender_position": 41,
+      "category": "Vet 40",
+      "category_position": 12,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 168.0,
+        "cycle": 2510.0,
+        "t2": 91.0,
+        "run": 1463.0,
+        "swim": 856.0
+      }
+    },
+    {
+      "name": "Jonathan Laidler",
+      "race_no": "30",
+      "finish_time_str": "01:24:52",
+      "finish_time_seconds": 5092.0,
+      "overall_position": 47,
+      "gender_position": 42,
+      "category": "Snr",
+      "category_position": 14,
+      "gender": "Male",
+      "club": "STORK INTEGRITY TEAM",
+      "status": "finished",
+      "splits": {
+        "t1": 113.0,
+        "cycle": 2573.0,
+        "t2": 49.0,
+        "run": 1374.0,
+        "swim": 981.0
+      }
+    },
+    {
+      "name": "John Grey",
+      "race_no": "88",
+      "finish_time_str": "01:25:01",
+      "finish_time_seconds": 5101.0,
+      "overall_position": 48,
+      "gender_position": 43,
+      "category": "Snr",
+      "category_position": 15,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 124.0,
+        "cycle": 2655.0,
+        "t2": 70.0,
+        "run": 1442.0,
+        "swim": 808.0
+      }
+    },
+    {
+      "name": "Raechel Hogg",
+      "race_no": "124",
+      "finish_time_str": "01:25:12",
+      "finish_time_seconds": 5112.0,
+      "overall_position": 49,
+      "gender_position": 6,
+      "category": "Vet 40",
+      "category_position": 3,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 108.0,
+        "cycle": 2650.0,
+        "t2": 26.0,
+        "run": 1499.0,
+        "swim": 828.0
+      }
+    },
+    {
+      "name": "Kate Lee",
+      "race_no": "65",
+      "finish_time_str": "01:25:29",
+      "finish_time_seconds": 5129.0,
+      "overall_position": 50,
+      "gender_position": 7,
+      "category": "Snr",
+      "category_position": 3,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 102.0,
+        "cycle": 2458.0,
+        "t2": 57.0,
+        "run": 1645.0,
+        "swim": 866.0
+      }
+    },
+    {
+      "name": "Luke Blakey",
+      "race_no": "83",
+      "finish_time_str": "01:25:32",
+      "finish_time_seconds": 5132.0,
+      "overall_position": 51,
+      "gender_position": 44,
+      "category": "Snr",
+      "category_position": 16,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 116.0,
+        "cycle": 2428.0,
+        "t2": 44.0,
+        "run": 1506.0,
+        "swim": 1035.0
+      }
+    },
+    {
+      "name": "Simon Reynolds",
+      "race_no": "156",
+      "finish_time_str": "01:25:33",
+      "finish_time_seconds": 5133.0,
+      "overall_position": 52,
+      "gender_position": 45,
+      "category": "Vet 60",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 126.0,
+        "cycle": 2162.0,
+        "t2": 87.0,
+        "run": 1697.0,
+        "swim": 1059.0
+      }
+    },
+    {
+      "name": "Clare Whittaker",
+      "race_no": "86",
+      "finish_time_str": "01:26:17",
+      "finish_time_seconds": 5177.0,
+      "overall_position": 53,
+      "gender_position": 8,
+      "category": "Vet 40",
+      "category_position": 4,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 56.0,
+        "cycle": 2495.0,
+        "t2": 52.0,
+        "run": 1671.0,
+        "swim": 901.0
+      }
+    },
+    {
+      "name": "Paul Ashpool",
+      "race_no": "133",
+      "finish_time_str": "01:26:54",
+      "finish_time_seconds": 5214.0,
+      "overall_position": 54,
+      "gender_position": 46,
+      "category": "Vet 40",
+      "category_position": 13,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 144.0,
+        "cycle": 2445.0,
+        "t2": 66.0,
+        "run": 1587.0,
+        "swim": 970.0
+      }
+    },
+    {
+      "name": "Peter Fuller",
+      "race_no": "19",
+      "finish_time_str": "01:26:56",
+      "finish_time_seconds": 5216.0,
+      "overall_position": 55,
+      "gender_position": 47,
+      "category": "Vet 50",
+      "category_position": 15,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 134.0,
+        "cycle": 2379.0,
+        "t2": 43.0,
+        "run": 1642.0,
+        "swim": 1017.0
+      }
+    },
+    {
+      "name": "Alan Brown",
+      "race_no": "53",
+      "finish_time_str": "01:27:01",
+      "finish_time_seconds": 5221.0,
+      "overall_position": 56,
+      "gender_position": 48,
+      "category": "Vet 60",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 134.0,
+        "cycle": 2582.0,
+        "t2": 53.0,
+        "run": 1649.0,
+        "swim": 801.0
+      }
+    },
+    {
+      "name": "Oliver Mossop",
+      "race_no": "78",
+      "finish_time_str": "01:27:18",
+      "finish_time_seconds": 5238.0,
+      "overall_position": 57,
+      "gender_position": 49,
+      "category": "Snr",
+      "category_position": 17,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 248.0,
+        "cycle": 2617.0,
+        "t2": 62.0,
+        "run": 1443.0,
+        "swim": 866.0
+      }
+    },
+    {
+      "name": "Faye Caley",
+      "race_no": "129",
+      "finish_time_str": "01:27:22",
+      "finish_time_seconds": 5242.0,
+      "overall_position": 58,
+      "gender_position": 9,
+      "category": "Vet 40",
+      "category_position": 5,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 101.0,
+        "cycle": 2531.0,
+        "t2": 40.0,
+        "run": 1628.0,
+        "swim": 940.0
+      }
+    },
+    {
+      "name": "Jay Sully",
+      "race_no": "114",
+      "finish_time_str": "01:27:43",
+      "finish_time_seconds": 5263.0,
+      "overall_position": 59,
+      "gender_position": 50,
+      "category": "Vet 50",
+      "category_position": 16,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 148.0,
+        "cycle": 2532.0,
+        "t2": 85.0,
+        "run": 1490.0,
+        "swim": 1006.0
+      }
+    },
+    {
+      "name": "Gail Dovey-Pearce",
+      "race_no": "34",
+      "finish_time_str": "01:27:44",
+      "finish_time_seconds": 5264.0,
+      "overall_position": 60,
+      "gender_position": 10,
+      "category": "Vet 50",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 50.0,
+        "cycle": 2609.0,
+        "t2": 45.0,
+        "run": 1563.0,
+        "swim": 994.0
+      }
+    },
+    {
+      "name": "Paul Mccaffery",
+      "race_no": "89",
+      "finish_time_str": "01:28:23",
+      "finish_time_seconds": 5303.0,
+      "overall_position": 61,
+      "gender_position": 51,
+      "category": "Vet 50",
+      "category_position": 17,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 145.0,
+        "cycle": 2542.0,
+        "t2": 133.0,
+        "run": 1547.0,
+        "swim": 934.0
+      }
+    },
+    {
+      "name": "Samantha Moss",
+      "race_no": "20",
+      "finish_time_str": "01:29:20",
+      "finish_time_seconds": 5360.0,
+      "overall_position": 62,
+      "gender_position": 11,
+      "category": "Vet 50",
+      "category_position": 3,
+      "gender": "Female",
+      "club": "CASTLE TRI",
+      "status": "finished",
+      "splits": {
+        "t1": 107.0,
+        "cycle": 2589.0,
+        "t2": 59.0,
+        "run": 1605.0,
+        "swim": 998.0
+      }
+    },
+    {
+      "name": "Adam Baister",
+      "race_no": "56",
+      "finish_time_str": "01:29:32",
+      "finish_time_seconds": 5372.0,
+      "overall_position": 63,
+      "gender_position": 52,
+      "category": "Snr",
+      "category_position": 18,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 93.0,
+        "cycle": 2657.0,
+        "t2": 55.0,
+        "run": 1517.0,
+        "swim": 1050.0
+      }
+    },
+    {
+      "name": "Jane Raif",
+      "race_no": "18",
+      "finish_time_str": "01:29:39",
+      "finish_time_seconds": 5379.0,
+      "overall_position": 64,
+      "gender_position": 12,
+      "category": "Vet 50",
+      "category_position": 4,
+      "gender": "Female",
+      "club": "REDCAR TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 74.0,
+        "cycle": 2594.0,
+        "t2": 52.0,
+        "run": 1754.0,
+        "swim": 903.0
+      }
+    },
+    {
+      "name": "Matthew Dalby",
+      "race_no": "42",
+      "finish_time_str": "01:29:40",
+      "finish_time_seconds": 5380.0,
+      "overall_position": 65,
+      "gender_position": 53,
+      "category": "Snr",
+      "category_position": 19,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 114.0,
+        "cycle": 2599.0,
+        "t2": 38.0,
+        "run": 1758.0,
+        "swim": 870.0
+      }
+    },
+    {
+      "name": "Holly Harvey",
+      "race_no": "73",
+      "finish_time_str": "01:29:51",
+      "finish_time_seconds": 5391.0,
+      "overall_position": 66,
+      "gender_position": 13,
+      "category": "Snr",
+      "category_position": 4,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 113.0,
+        "cycle": 2557.0,
+        "t2": 59.0,
+        "run": 1769.0,
+        "swim": 891.0
+      }
+    },
+    {
+      "name": "Oliver Connolly",
+      "race_no": "67",
+      "finish_time_str": "01:30:05",
+      "finish_time_seconds": 5405.0,
+      "overall_position": 67,
+      "gender_position": 54,
+      "category": "Snr",
+      "category_position": 20,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 152.0,
+        "cycle": 2640.0,
+        "t2": 58.0,
+        "run": 1614.0,
+        "swim": 940.0
+      }
+    },
+    {
+      "name": "Katie Purvis",
+      "race_no": "132",
+      "finish_time_str": "01:30:11",
+      "finish_time_seconds": 5411.0,
+      "overall_position": 68,
+      "gender_position": 14,
+      "category": "Snr",
+      "category_position": 5,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 161.0,
+        "cycle": 2671.0,
+        "t2": 80.0,
+        "run": 1482.0,
+        "swim": 1014.0
+      }
+    },
+    {
+      "name": "Jacqui Leng",
+      "race_no": "112",
+      "finish_time_str": "01:30:14",
+      "finish_time_seconds": 5414.0,
+      "overall_position": 69,
+      "gender_position": 15,
+      "category": "Vet 50",
+      "category_position": 5,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 117.0,
+        "cycle": 2641.0,
+        "t2": 67.0,
+        "run": 1661.0,
+        "swim": 926.0
+      }
+    },
+    {
+      "name": "Ethan Ledington",
+      "race_no": "68",
+      "finish_time_str": "01:30:42",
+      "finish_time_seconds": 5442.0,
+      "overall_position": 70,
+      "gender_position": 55,
+      "category": "Snr",
+      "category_position": 21,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 155.0,
+        "cycle": 2574.0,
+        "t2": 63.0,
+        "run": 1652.0,
+        "swim": 996.0
+      }
+    },
+    {
+      "name": "Lee Clark",
+      "race_no": "95",
+      "finish_time_str": "01:30:52",
+      "finish_time_seconds": 5452.0,
+      "overall_position": 71,
+      "gender_position": 56,
+      "category": "Vet 50",
+      "category_position": 18,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 113.0,
+        "cycle": 2722.0,
+        "t2": 67.0,
+        "run": 1739.0,
+        "swim": 809.0
+      }
+    },
+    {
+      "name": "Joe Hails",
+      "race_no": "117",
+      "finish_time_str": "01:30:53",
+      "finish_time_seconds": 5453.0,
+      "overall_position": 72,
+      "gender_position": 57,
+      "category": "Snr",
+      "category_position": 22,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 102.0,
+        "cycle": 2485.0,
+        "t2": 98.0,
+        "run": 1705.0,
+        "swim": 1061.0
+      }
+    },
+    {
+      "name": "Emma Hunter",
+      "race_no": "154",
+      "finish_time_str": "01:31:13",
+      "finish_time_seconds": 5473.0,
+      "overall_position": 73,
+      "gender_position": 16,
+      "category": "Snr",
+      "category_position": 6,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 155.0,
+        "cycle": 2770.0,
+        "t2": 28.0,
+        "run": 1316.0,
+        "swim": 1202.0
+      }
+    },
+    {
+      "name": "Suzanna Warrick",
+      "race_no": "105",
+      "finish_time_str": "01:31:34",
+      "finish_time_seconds": 5494.0,
+      "overall_position": 74,
+      "gender_position": 17,
+      "category": "Vet 60",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 96.0,
+        "cycle": 2630.0,
+        "t2": 87.0,
+        "run": 1815.0,
+        "swim": 864.0
+      }
+    },
+    {
+      "name": "Helen Chalton",
+      "race_no": "107",
+      "finish_time_str": "01:31:38",
+      "finish_time_seconds": 5498.0,
+      "overall_position": 75,
+      "gender_position": 18,
+      "category": "Vet 50",
+      "category_position": 6,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 81.0,
+        "cycle": 2677.0,
+        "t2": 67.0,
+        "run": 1967.0,
+        "swim": 704.0
+      }
+    },
+    {
+      "name": "Natasha Harvey",
+      "race_no": "101",
+      "finish_time_str": "01:31:44",
+      "finish_time_seconds": 5504.0,
+      "overall_position": 76,
+      "gender_position": 19,
+      "category": "Vet 40",
+      "category_position": 6,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 100.0,
+        "cycle": 2541.0,
+        "t2": 53.0,
+        "run": 1948.0,
+        "swim": 860.0
+      }
+    },
+    {
+      "name": "Karen Singleton",
+      "race_no": "35",
+      "finish_time_str": "01:31:52",
+      "finish_time_seconds": 5512.0,
+      "overall_position": 77,
+      "gender_position": 20,
+      "category": "Vet 50",
+      "category_position": 7,
+      "gender": "Female",
+      "club": "TEAM WOODY",
+      "status": "finished",
+      "splits": {
+        "t1": 99.0,
+        "cycle": 2571.0,
+        "t2": 50.0,
+        "run": 1645.0,
+        "swim": 1146.0
+      }
+    },
+    {
+      "name": "Douglas Tootell",
+      "race_no": "159",
+      "finish_time_str": "01:31:53",
+      "finish_time_seconds": 5513.0,
+      "overall_position": 78,
+      "gender_position": 58,
+      "category": "Vet 50",
+      "category_position": 19,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 159.0,
+        "cycle": 2555.0,
+        "t2": 80.0,
+        "run": 1655.0,
+        "swim": 1063.0
+      }
+    },
+    {
+      "name": "Chris Murphy",
+      "race_no": "9",
+      "finish_time_str": "01:31:55",
+      "finish_time_seconds": 5515.0,
+      "overall_position": 79,
+      "gender_position": 59,
+      "category": "Vet 40",
+      "category_position": 14,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 2824.0,
+        "cycle": 2724.0,
+        "run": 5515.0,
+        "swim": 4215.0
+      }
+    },
+    {
+      "name": "Jane Holmes",
+      "race_no": "135",
+      "finish_time_str": "01:32:09",
+      "finish_time_seconds": 5529.0,
+      "overall_position": 80,
+      "gender_position": 21,
+      "category": "Vet 70",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 93.0,
+        "cycle": 2646.0,
+        "t2": 97.0,
+        "run": 1625.0,
+        "swim": 1064.0
+      }
+    },
+    {
+      "name": "Justin Turner",
+      "race_no": "150",
+      "finish_time_str": "01:32:30",
+      "finish_time_seconds": 5550.0,
+      "overall_position": 81,
+      "gender_position": 60,
+      "category": "Vet 40",
+      "category_position": 15,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 47.0,
+        "cycle": 2804.0,
+        "t2": 35.0,
+        "run": 1667.0,
+        "swim": 996.0
+      }
+    },
+    {
+      "name": "Lee Taylor",
+      "race_no": "140",
+      "finish_time_str": "01:32:32",
+      "finish_time_seconds": 5552.0,
+      "overall_position": 82,
+      "gender_position": 61,
+      "category": "Vet 40",
+      "category_position": 16,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 101.0,
+        "cycle": 2634.0,
+        "t2": 77.0,
+        "run": 1672.0,
+        "swim": 1067.0
+      }
+    },
+    {
+      "name": "Jack Scott",
+      "race_no": "39",
+      "finish_time_str": "01:33:08",
+      "finish_time_seconds": 5588.0,
+      "overall_position": 83,
+      "gender_position": 62,
+      "category": "Snr",
+      "category_position": 23,
+      "gender": "Male",
+      "club": "WEARSIDE TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 70.0,
+        "cycle": 2784.0,
+        "t2": 69.0,
+        "run": 1808.0,
+        "swim": 855.0
+      }
+    },
+    {
+      "name": "Christopher Pitsikas",
+      "race_no": "131",
+      "finish_time_str": "01:33:33",
+      "finish_time_seconds": 5613.0,
+      "overall_position": 84,
+      "gender_position": 63,
+      "category": "Snr",
+      "category_position": 24,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 119.0,
+        "cycle": 2971.0,
+        "t2": 37.0,
+        "run": 1437.0,
+        "swim": 1048.0
+      }
+    },
+    {
+      "name": "Brian Gibson",
+      "race_no": "106",
+      "finish_time_str": "01:33:58",
+      "finish_time_seconds": 5638.0,
+      "overall_position": 85,
+      "gender_position": 64,
+      "category": "Vet 50",
+      "category_position": 20,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 70.0,
+        "cycle": 1998.0,
+        "t2": 81.0,
+        "run": 2671.0,
+        "swim": 817.0
+      }
+    },
+    {
+      "name": "Lindsay Curry",
+      "race_no": "317",
+      "finish_time_str": "01:34:17",
+      "finish_time_seconds": 5657.0,
+      "overall_position": 86,
+      "gender_position": 22,
+      "category": "Snr",
+      "category_position": 7,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 168.0,
+        "cycle": 2864.0,
+        "t2": 52.0,
+        "run": 1492.0,
+        "swim": 1080.0
+      }
+    },
+    {
+      "name": "Claire Spence",
+      "race_no": "104",
+      "finish_time_str": "01:34:20",
+      "finish_time_seconds": 5660.0,
+      "overall_position": 87,
+      "gender_position": 23,
+      "category": "Snr",
+      "category_position": 8,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 119.0,
+        "cycle": 2630.0,
+        "t2": 80.0,
+        "run": 1760.0,
+        "swim": 1069.0
+      }
+    },
+    {
+      "name": "Chris Day",
+      "race_no": "146",
+      "finish_time_str": "01:34:27",
+      "finish_time_seconds": 5667.0,
+      "overall_position": 88,
+      "gender_position": 65,
+      "category": "Vet 40",
+      "category_position": 17,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 105.0,
+        "cycle": 2799.0,
+        "t2": 98.0,
+        "run": 1597.0,
+        "swim": 1066.0
+      }
+    },
+    {
+      "name": "Marina Politis",
+      "race_no": "210",
+      "finish_time_str": "01:35:03",
+      "finish_time_seconds": 5703.0,
+      "overall_position": 89,
+      "gender_position": 24,
+      "category": "Snr",
+      "category_position": 9,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 155.0,
+        "cycle": 2780.0,
+        "t2": 110.0,
+        "run": 1493.0,
+        "swim": 1164.0
+      }
+    },
+    {
+      "name": "Richard Mallinson",
+      "race_no": "17",
+      "finish_time_str": "01:35:41",
+      "finish_time_seconds": 5741.0,
+      "overall_position": 90,
+      "gender_position": 66,
+      "category": "Vet 40",
+      "category_position": 18,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 106.0,
+        "cycle": 2782.0,
+        "t2": 101.0,
+        "run": 1703.0,
+        "swim": 1046.0
+      }
+    },
+    {
+      "name": "Annie Sheppard",
+      "race_no": "301",
+      "finish_time_str": "01:35:43",
+      "finish_time_seconds": 5743.0,
+      "overall_position": 91,
+      "gender_position": 25,
+      "category": "Vet 50",
+      "category_position": 8,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 170.0,
+        "cycle": 2760.0,
+        "t2": 72.0,
+        "run": 1519.0,
+        "swim": 1221.0
+      }
+    },
+    {
+      "name": "Heather Gould",
+      "race_no": "76",
+      "finish_time_str": "01:36:09",
+      "finish_time_seconds": 5769.0,
+      "overall_position": 92,
+      "gender_position": 26,
+      "category": "Vet 60",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 73.0,
+        "cycle": 2714.0,
+        "t2": 82.0,
+        "run": 1868.0,
+        "swim": 1031.0
+      }
+    },
+    {
+      "name": "Aaron Kemp",
+      "race_no": "69",
+      "finish_time_str": "01:36:59",
+      "finish_time_seconds": 5819.0,
+      "overall_position": 93,
+      "gender_position": 67,
+      "category": "Vet 40",
+      "category_position": 19,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 156.0,
+        "cycle": 2605.0,
+        "t2": 120.0,
+        "run": 2013.0,
+        "swim": 923.0
+      }
+    },
+    {
+      "name": "Steven Gordon",
+      "race_no": "139",
+      "finish_time_str": "01:37:10",
+      "finish_time_seconds": 5830.0,
+      "overall_position": 94,
+      "gender_position": 68,
+      "category": "Snr",
+      "category_position": 25,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 165.0,
+        "cycle": 2434.0,
+        "t2": 127.0,
+        "run": 2051.0,
+        "swim": 1051.0
+      }
+    },
+    {
+      "name": "Michael Effard",
+      "race_no": "152",
+      "finish_time_str": "01:37:12",
+      "finish_time_seconds": 5832.0,
+      "overall_position": 95,
+      "gender_position": 69,
+      "category": "Vet 50",
+      "category_position": 21,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 122.0,
+        "cycle": 2850.0,
+        "t2": 122.0,
+        "run": 1638.0,
+        "swim": 1098.0
+      }
+    },
+    {
+      "name": "Jake Horsfield",
+      "race_no": "28",
+      "finish_time_str": "01:37:19",
+      "finish_time_seconds": 5839.0,
+      "overall_position": 96,
+      "gender_position": 70,
+      "category": "Snr",
+      "category_position": 26,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 115.0,
+        "cycle": 2727.0,
+        "t2": 55.0,
+        "run": 1837.0,
+        "swim": 1104.0
+      }
+    },
+    {
+      "name": "Chris Tarn",
+      "race_no": "143",
+      "finish_time_str": "01:37:35",
+      "finish_time_seconds": 5855.0,
+      "overall_position": 97,
+      "gender_position": 71,
+      "category": "Vet 40",
+      "category_position": 20,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 150.0,
+        "cycle": 2780.0,
+        "t2": 92.0,
+        "run": 1841.0,
+        "swim": 990.0
+      }
+    },
+    {
+      "name": "Emma Callaghan",
+      "race_no": "21",
+      "finish_time_str": "01:37:41",
+      "finish_time_seconds": 5861.0,
+      "overall_position": 98,
+      "gender_position": 27,
+      "category": "Snr",
+      "category_position": 10,
+      "gender": "Female",
+      "club": "CLEVELAND TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 145.0,
+        "cycle": 2930.0,
+        "t2": 61.0,
+        "run": 1646.0,
+        "swim": 1078.0
+      }
+    },
+    {
+      "name": "Paul Wilson",
+      "race_no": "45",
+      "finish_time_str": "01:37:46",
+      "finish_time_seconds": 5866.0,
+      "overall_position": 99,
+      "gender_position": 72,
+      "category": "Vet 60",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 182.0,
+        "cycle": 2709.0,
+        "t2": 47.0,
+        "run": 1769.0,
+        "swim": 1158.0
+      }
+    },
+    {
+      "name": "Paul Thompson",
+      "race_no": "79",
+      "finish_time_str": "01:38:07",
+      "finish_time_seconds": 5887.0,
+      "overall_position": 100,
+      "gender_position": 73,
+      "category": "Vet 50",
+      "category_position": 22,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 140.0,
+        "cycle": 2798.0,
+        "t2": 127.0,
+        "run": 1890.0,
+        "swim": 931.0
+      }
+    },
+    {
+      "name": "Nicola Watson",
+      "race_no": "62",
+      "finish_time_str": "01:38:09",
+      "finish_time_seconds": 5889.0,
+      "overall_position": 101,
+      "gender_position": 28,
+      "category": "Snr",
+      "category_position": 11,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 183.0,
+        "cycle": 2880.0,
+        "t2": 17.0,
+        "run": 1763.0,
+        "swim": 1044.0
+      }
+    },
+    {
+      "name": "Jack Busby",
+      "race_no": "158",
+      "finish_time_str": "01:38:31",
+      "finish_time_seconds": 5911.0,
+      "overall_position": 102,
+      "gender_position": 74,
+      "category": "Snr",
+      "category_position": 27,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 138.0,
+        "cycle": 2995.0,
+        "t2": 36.0,
+        "run": 1655.0,
+        "swim": 1084.0
+      }
+    },
+    {
+      "name": "Paul Jeffrey",
+      "race_no": "109",
+      "finish_time_str": "01:38:38",
+      "finish_time_seconds": 5918.0,
+      "overall_position": 103,
+      "gender_position": 75,
+      "category": "Vet 40",
+      "category_position": 21,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 207.0,
+        "cycle": 2890.0,
+        "t2": 150.0,
+        "run": 1598.0,
+        "swim": 1072.0
+      }
+    },
+    {
+      "name": "Michael Casey",
+      "race_no": "49",
+      "finish_time_str": "01:38:49",
+      "finish_time_seconds": 5929.0,
+      "overall_position": 104,
+      "gender_position": 76,
+      "category": "Vet 70",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 165.0,
+        "cycle": 2606.0,
+        "t2": 92.0,
+        "run": 1976.0,
+        "swim": 1088.0
+      }
+    },
+    {
+      "name": "Dylan Pratt",
+      "race_no": "120",
+      "finish_time_str": "01:38:57",
+      "finish_time_seconds": 5937.0,
+      "overall_position": 105,
+      "gender_position": 77,
+      "category": "Snr",
+      "category_position": 28,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 166.0,
+        "cycle": 3282.0,
+        "t2": 35.0,
+        "run": 1453.0,
+        "swim": 999.0
+      }
+    },
+    {
+      "name": "Natalie Connor",
+      "race_no": "57",
+      "finish_time_str": "01:39:05",
+      "finish_time_seconds": 5945.0,
+      "overall_position": 106,
+      "gender_position": 29,
+      "category": "Vet 40",
+      "category_position": 7,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 182.0,
+        "cycle": 2665.0,
+        "t2": 116.0,
+        "run": 1936.0,
+        "swim": 1043.0
+      }
+    },
+    {
+      "name": "Joseph Fenton",
+      "race_no": "96",
+      "finish_time_str": "01:40:54",
+      "finish_time_seconds": 6054.0,
+      "overall_position": 107,
+      "gender_position": 78,
+      "category": "Snr",
+      "category_position": 29,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 84.0,
+        "cycle": 2979.0,
+        "t2": 89.0,
+        "run": 1553.0,
+        "swim": 1346.0
+      }
+    },
+    {
+      "name": "Katie Brennan",
+      "race_no": "63",
+      "finish_time_str": "01:41:00",
+      "finish_time_seconds": 6060.0,
+      "overall_position": 108,
+      "gender_position": 30,
+      "category": "Vet 40",
+      "category_position": 8,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 100.0,
+        "cycle": 3016.0,
+        "t2": 61.0,
+        "run": 1889.0,
+        "swim": 992.0
+      }
+    },
+    {
+      "name": "Colin Davison",
+      "race_no": "316",
+      "finish_time_str": "01:41:19",
+      "finish_time_seconds": 6079.0,
+      "overall_position": 109,
+      "gender_position": 79,
+      "category": "Vet 60",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 105.0,
+        "cycle": 2681.0,
+        "t2": 76.0,
+        "run": 1815.0,
+        "swim": 1400.0
+      }
+    },
+    {
+      "name": "James Wilson",
+      "race_no": "92",
+      "finish_time_str": "01:41:19",
+      "finish_time_seconds": 6079.0,
+      "overall_position": 110,
+      "gender_position": 80,
+      "category": "Vet 60",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 80.0,
+        "cycle": 2738.0,
+        "t2": 134.0,
+        "run": 2291.0,
+        "swim": 835.0
+      }
+    },
+    {
+      "name": "Imogen Bowater",
+      "race_no": "13",
+      "finish_time_str": "01:42:32",
+      "finish_time_seconds": 6152.0,
+      "overall_position": 111,
+      "gender_position": 31,
+      "category": "Vet 40",
+      "category_position": 9,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 153.0,
+        "cycle": 3026.0,
+        "t2": 64.0,
+        "run": 1803.0,
+        "swim": 1105.0
+      }
+    },
+    {
+      "name": "Ray Palmer",
+      "race_no": "128",
+      "finish_time_str": "01:42:38",
+      "finish_time_seconds": 6158.0,
+      "overall_position": 112,
+      "gender_position": 81,
+      "category": "Vet 70",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 160.0,
+        "cycle": 3076.0,
+        "t2": 89.0,
+        "run": 1939.0,
+        "swim": 892.0
+      }
+    },
+    {
+      "name": "Jenna Robinson",
+      "race_no": "64",
+      "finish_time_str": "01:43:15",
+      "finish_time_seconds": 6195.0,
+      "overall_position": 113,
+      "gender_position": 32,
+      "category": "Snr",
+      "category_position": 12,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 174.0,
+        "cycle": 2818.0,
+        "t2": 85.0,
+        "run": 1972.0,
+        "swim": 1144.0
+      }
+    },
+    {
+      "name": "Peter Nellist",
+      "race_no": "32",
+      "finish_time_str": "01:43:59",
+      "finish_time_seconds": 6239.0,
+      "overall_position": 114,
+      "gender_position": 82,
+      "category": "Vet 50",
+      "category_position": 23,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 214.0,
+        "cycle": 2765.0,
+        "t2": 118.0,
+        "run": 2010.0,
+        "swim": 1130.0
+      }
+    },
+    {
+      "name": "David Mcguinness",
+      "race_no": "47",
+      "finish_time_str": "01:44:23",
+      "finish_time_seconds": 6263.0,
+      "overall_position": 115,
+      "gender_position": 83,
+      "category": "Vet 40",
+      "category_position": 22,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 204.0,
+        "cycle": 2678.0,
+        "t2": 67.0,
+        "run": 1602.0,
+        "swim": 1711.0
+      }
+    },
+    {
+      "name": "Jamie Duggan",
+      "race_no": "27",
+      "finish_time_str": "01:45:46",
+      "finish_time_seconds": 6346.0,
+      "overall_position": 116,
+      "gender_position": 84,
+      "category": "Snr",
+      "category_position": 30,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 178.0,
+        "cycle": 3006.0,
+        "t2": 103.0,
+        "run": 2024.0,
+        "swim": 1032.0
+      }
+    },
+    {
+      "name": "Julie Edwards",
+      "race_no": "119",
+      "finish_time_str": "01:46:08",
+      "finish_time_seconds": 6368.0,
+      "overall_position": 117,
+      "gender_position": 33,
+      "category": "Vet 40",
+      "category_position": 10,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 120.0,
+        "cycle": 2872.0,
+        "t2": 94.0,
+        "run": 2212.0,
+        "swim": 1069.0
+      }
+    },
+    {
+      "name": "Gracie Smyth",
+      "race_no": "94",
+      "finish_time_str": "01:47:32",
+      "finish_time_seconds": 6452.0,
+      "overall_position": 118,
+      "gender_position": 34,
+      "category": "Snr",
+      "category_position": 13,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 130.0,
+        "cycle": 3158.0,
+        "t2": 48.0,
+        "run": 2105.0,
+        "swim": 1010.0
+      }
+    },
+    {
+      "name": "Jason Downer",
+      "race_no": "12",
+      "finish_time_str": "01:47:43",
+      "finish_time_seconds": 6463.0,
+      "overall_position": 119,
+      "gender_position": 85,
+      "category": "Vet 50",
+      "category_position": 24,
+      "gender": "Male",
+      "club": "STORK",
+      "status": "finished",
+      "splits": {
+        "t1": 195.0,
+        "cycle": 2812.0,
+        "t2": 73.0,
+        "run": 2110.0,
+        "swim": 1272.0
+      }
+    },
+    {
+      "name": "Rebecca Donaghy",
+      "race_no": "85",
+      "finish_time_str": "01:48:39",
+      "finish_time_seconds": 6519.0,
+      "overall_position": 120,
+      "gender_position": 35,
+      "category": "Vet 40",
+      "category_position": 11,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 176.0,
+        "cycle": 3266.0,
+        "t2": 49.0,
+        "run": 1867.0,
+        "swim": 1160.0
+      }
+    },
+    {
+      "name": "Noel Proctor",
+      "race_no": "51",
+      "finish_time_str": "01:52:13",
+      "finish_time_seconds": 6733.0,
+      "overall_position": 121,
+      "gender_position": 86,
+      "category": "Vet 50",
+      "category_position": 25,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 232.0,
+        "cycle": 2761.0,
+        "t2": 91.0,
+        "run": 2253.0,
+        "swim": 1394.0
+      }
+    },
+    {
+      "name": "Kaylie Dewing",
+      "race_no": "157",
+      "finish_time_str": "01:53:58",
+      "finish_time_seconds": 6838.0,
+      "overall_position": 122,
+      "gender_position": 36,
+      "category": "Snr",
+      "category_position": 14,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 203.0,
+        "cycle": 3402.0,
+        "t2": 57.0,
+        "run": 1931.0,
+        "swim": 1244.0
+      }
+    },
+    {
+      "name": "Jill Hurst",
+      "race_no": "55",
+      "finish_time_str": "01:54:56",
+      "finish_time_seconds": 6896.0,
+      "overall_position": 123,
+      "gender_position": 37,
+      "category": "Vet 50",
+      "category_position": 9,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 159.0,
+        "cycle": 3345.0,
+        "t2": 85.0,
+        "run": 2098.0,
+        "swim": 1206.0
+      }
+    },
+    {
+      "name": "Sarah Thorell",
+      "race_no": "99",
+      "finish_time_str": "01:56:05",
+      "finish_time_seconds": 6965.0,
+      "overall_position": 124,
+      "gender_position": 38,
+      "category": "Vet 40",
+      "category_position": 12,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 179.0,
+        "cycle": 3864.0,
+        "t2": 74.0,
+        "run": 1808.0,
+        "swim": 1038.0
+      }
+    },
+    {
+      "name": "Linda Jolly",
+      "race_no": "60",
+      "finish_time_str": "01:58:10",
+      "finish_time_seconds": 7090.0,
+      "overall_position": 125,
+      "gender_position": 39,
+      "category": "Vet 40",
+      "category_position": 13,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 172.0,
+        "cycle": 3016.0,
+        "t2": 68.0,
+        "run": 2432.0,
+        "swim": 1400.0
+      }
+    },
+    {
+      "name": "Lisa Scope",
+      "race_no": "7",
+      "finish_time_str": "01:58:21",
+      "finish_time_seconds": 7101.0,
+      "overall_position": 126,
+      "gender_position": 40,
+      "category": "Vet 40",
+      "category_position": 14,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 214.0,
+        "cycle": 3090.0,
+        "t2": 92.0,
+        "run": 2244.0,
+        "swim": 1459.0
+      }
+    },
+    {
+      "name": "Alexander Leith-Ross",
+      "race_no": "46",
+      "finish_time_str": "02:00:58",
+      "finish_time_seconds": 7258.0,
+      "overall_position": 127,
+      "gender_position": 87,
+      "category": "Snr",
+      "category_position": 31,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 152.0,
+        "cycle": 3989.0,
+        "t2": 36.0,
+        "run": 1951.0,
+        "swim": 1128.0
+      }
+    },
+    {
+      "name": "Ashleigh Keenan",
+      "race_no": "14",
+      "finish_time_str": "02:01:28",
+      "finish_time_seconds": 7288.0,
+      "overall_position": 128,
+      "gender_position": 41,
+      "category": "Snr",
+      "category_position": 15,
+      "gender": "Female",
+      "club": "OUTLANDS COFFEE CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 253.0,
+        "cycle": 3162.0,
+        "t2": 208.0,
+        "run": 2224.0,
+        "swim": 1439.0
+      }
+    },
+    {
+      "name": "Michelle Mallinson",
+      "race_no": "16",
+      "finish_time_str": "02:03:48",
+      "finish_time_seconds": 7428.0,
+      "overall_position": 129,
+      "gender_position": 42,
+      "category": "Snr",
+      "category_position": 16,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 137.0,
+        "cycle": 3842.0,
+        "t2": 55.0,
+        "run": 1933.0,
+        "swim": 1459.0
+      }
+    },
+    {
+      "name": "Katy Oliver",
+      "race_no": "149",
+      "finish_time_str": "02:05:24",
+      "finish_time_seconds": 7524.0,
+      "overall_position": 130,
+      "gender_position": 43,
+      "category": "Snr",
+      "category_position": 17,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 177.0,
+        "cycle": 3081.0,
+        "t2": 122.0,
+        "run": 2413.0,
+        "swim": 1729.0
+      }
+    },
+    {
+      "name": "Beth Baxter",
+      "race_no": "37",
+      "finish_time_str": "02:06:24",
+      "finish_time_seconds": 7584.0,
+      "overall_position": 131,
+      "gender_position": 44,
+      "category": "Snr",
+      "category_position": 18,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 179.0,
+        "cycle": 4115.0,
+        "t2": 45.0,
+        "run": 2010.0,
+        "swim": 1233.0
+      }
+    },
+    {
+      "name": "Stephen Mcrobbie",
+      "race_no": "38",
+      "finish_time_str": "02:06:24",
+      "finish_time_seconds": 7584.0,
+      "overall_position": 132,
+      "gender_position": 88,
+      "category": "Snr",
+      "category_position": 32,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 143.0,
+        "cycle": 4125.0,
+        "t2": 37.0,
+        "run": 2009.0,
+        "swim": 1268.0
+      }
+    },
+    {
+      "name": "Roxanne Woolcott",
+      "race_no": "75",
+      "finish_time_str": "02:11:27",
+      "finish_time_seconds": 7887.0,
+      "overall_position": 133,
+      "gender_position": 45,
+      "category": "Vet 40",
+      "category_position": 15,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 180.0,
+        "cycle": 3555.0,
+        "t2": 169.0,
+        "run": 2708.0,
+        "swim": 1274.0
+      }
+    },
+    {
+      "name": "Teagan Monty",
+      "race_no": "148",
+      "finish_time_str": "02:14:38",
+      "finish_time_seconds": 8078.0,
+      "overall_position": 134,
+      "gender_position": 46,
+      "category": "Snr",
+      "category_position": 19,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 174.0,
+        "cycle": 4386.0,
+        "t2": 85.0,
+        "run": 1958.0,
+        "swim": 1474.0
+      }
+    },
+    {
+      "name": "Daniel James",
+      "race_no": "147",
+      "finish_time_str": "02:14:38",
+      "finish_time_seconds": 8078.0,
+      "overall_position": 135,
+      "gender_position": 89,
+      "category": "Vet 40",
+      "category_position": 23,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 213.0,
+        "cycle": 4145.0,
+        "t2": 63.0,
+        "run": 1959.0,
+        "swim": 1695.0
+      }
+    },
+    {
+      "name": "Barbara Perry",
+      "race_no": "33",
+      "finish_time_str": "02:23:21",
+      "finish_time_seconds": 8601.0,
+      "overall_position": 136,
+      "gender_position": 47,
+      "category": "Vet 70",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "CLEVELAND TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "t1": 219.0,
+        "cycle": 3591.0,
+        "t2": 123.0,
+        "run": 2570.0,
+        "swim": 2096.0
+      }
+    },
+    {
+      "name": "Alison Noble",
+      "race_no": "122",
+      "finish_time_str": "02:39:39",
+      "finish_time_seconds": 9579.0,
+      "overall_position": 137,
+      "gender_position": 48,
+      "category": "Vet 40",
+      "category_position": 16,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "t1": 221.0,
+        "cycle": 4494.0,
+        "t2": 90.0,
+        "run": 3247.0,
+        "swim": 1525.0
+      }
+    },
+    {
+      "name": "Emma Williams",
+      "race_no": "123",
+      "finish_time_str": "",
+      "finish_time_seconds": null,
+      "overall_position": null,
+      "gender_position": null,
+      "category": "",
+      "category_position": null,
+      "gender": "",
+      "club": "",
+      "status": "dnf",
+      "splits": null
+    }
+  ],
+  "parse_stats": {
+    "total_rows": 138,
+    "parsed": 138,
+    "finishers": 137,
+    "dnf": 1,
+    "errors": 0,
+    "error_details": []
+  }
+}

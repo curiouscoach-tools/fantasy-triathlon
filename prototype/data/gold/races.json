@@ -1,0 +1,628 @@
+{
+  "meta": {
+    "generated": "2026-06-07T22:06:09.287369+00:00"
+  },
+  "races": {
+    "biglime_2025_triathlon_sprint": {
+      "id": "biglime_2025_triathlon_sprint",
+      "name": "Big Lime Triathlon 2025 - Sprint",
+      "date": "2025-07-13",
+      "venue": "Hartlepool",
+      "discipline": "triathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 138,
+        "finishers": 137,
+        "dnf": 1
+      },
+      "course": {
+        "difficulty_factor": 0.898,
+        "interpretation": "easier",
+        "confidence": "high",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0003",
+            "name": "Stuart Wright",
+            "expected_seconds": 4030,
+            "actual_seconds": 4030,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0004",
+            "name": "Colin Welsh",
+            "expected_seconds": 4366,
+            "actual_seconds": 4037,
+            "ratio": 0.925
+          },
+          {
+            "athlete_id": "ath_0005",
+            "name": "Mark Head",
+            "expected_seconds": 4732,
+            "actual_seconds": 4049,
+            "ratio": 0.856
+          },
+          {
+            "athlete_id": "ath_0008",
+            "name": "Steven Johnson",
+            "expected_seconds": 4811,
+            "actual_seconds": 4193,
+            "ratio": 0.872
+          },
+          {
+            "athlete_id": "ath_0009",
+            "name": "Peter Shaw",
+            "expected_seconds": 4907,
+            "actual_seconds": 4228,
+            "ratio": 0.862
+          },
+          {
+            "athlete_id": "ath_0010",
+            "name": "Lindsay Turnbull",
+            "expected_seconds": 4761,
+            "actual_seconds": 4275,
+            "ratio": 0.898
+          },
+          {
+            "athlete_id": "ath_0041",
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4886,
+            "actual_seconds": 4979,
+            "ratio": 1.019
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 38,
+        "avg_percentile_shift": 3.4,
+        "median_percentile_shift": 3.6,
+        "field_factor": 0.966,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 3858.0,
+        "median_seconds": 5414,
+        "stdev_seconds": 996
+      }
+    },
+    "biglime_2025_triathlon_standard": {
+      "id": "biglime_2025_triathlon_standard",
+      "name": "Big Lime Triathlon 2025 - Standard",
+      "date": "2025-07-13",
+      "venue": "Hartlepool",
+      "discipline": "triathlon",
+      "distance": "standard",
+      "field_stats": {
+        "total_entries": 102,
+        "finishers": 102,
+        "dnf": 0
+      },
+      "course": {
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "medium",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0153",
+            "name": "Sarah Watts",
+            "expected_seconds": 8471,
+            "actual_seconds": 8471,
+            "ratio": 1.0
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 8,
+        "avg_percentile_shift": 3.9,
+        "median_percentile_shift": 3.9,
+        "field_factor": 0.961,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 7183.0,
+        "median_seconds": 9730,
+        "stdev_seconds": 1356
+      }
+    },
+    "coquet_2025_triathlon_sprint": {
+      "id": "coquet_2025_triathlon_sprint",
+      "name": "Coquet Triathlon 2025 - Sprint",
+      "date": "2025-07-06",
+      "venue": "Coquet",
+      "discipline": "triathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 60,
+        "finishers": 59,
+        "dnf": 1
+      },
+      "course": {
+        "difficulty_factor": 0.872,
+        "interpretation": "easier",
+        "confidence": "high",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0010",
+            "name": "Lindsay Turnbull",
+            "expected_seconds": 4761,
+            "actual_seconds": 4150,
+            "ratio": 0.872
+          },
+          {
+            "athlete_id": "ath_0041",
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4886,
+            "actual_seconds": 4223,
+            "ratio": 0.864
+          },
+          {
+            "athlete_id": "ath_0245",
+            "name": "Lee Williams",
+            "expected_seconds": 4803,
+            "actual_seconds": 4394,
+            "ratio": 0.915
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 19,
+        "avg_percentile_shift": -0.6,
+        "median_percentile_shift": -0.9,
+        "field_factor": 1.006,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 3554.0,
+        "median_seconds": 4899,
+        "stdev_seconds": 572
+      }
+    },
+    "ellerton_2025_triathlon_sprint": {
+      "id": "ellerton_2025_triathlon_sprint",
+      "name": "Ellerton Triathlon 2025 - Sprint",
+      "date": "2025-06-01",
+      "venue": "Ellerton",
+      "discipline": "triathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 84,
+        "finishers": 82,
+        "dnf": 2
+      },
+      "course": {
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "high",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0003",
+            "name": "Stuart Wright",
+            "expected_seconds": 4030,
+            "actual_seconds": 4344,
+            "ratio": 1.078
+          },
+          {
+            "athlete_id": "ath_0245",
+            "name": "Lee Williams",
+            "expected_seconds": 4803,
+            "actual_seconds": 4803,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0153",
+            "name": "Sarah Watts",
+            "expected_seconds": 5370,
+            "actual_seconds": 4917,
+            "ratio": 0.916
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 32,
+        "avg_percentile_shift": 4.8,
+        "median_percentile_shift": 2.5,
+        "field_factor": 0.952,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 4226.0,
+        "median_seconds": 5752,
+        "stdev_seconds": 958
+      }
+    },
+    "northumberland_2025_duathlon_sprint": {
+      "id": "northumberland_2025_duathlon_sprint",
+      "name": "Northumberland Duathlon 2025 - Sprint",
+      "date": "2025-04-06",
+      "venue": "Druridge Bay",
+      "discipline": "duathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 46,
+        "finishers": 46,
+        "dnf": 0
+      },
+      "course": {
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "medium",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0009",
+            "name": "Peter Shaw",
+            "expected_seconds": 4726,
+            "actual_seconds": 4726,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0245",
+            "name": "Lee Williams",
+            "expected_seconds": 5095,
+            "actual_seconds": 5095,
+            "ratio": 1.0
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 0,
+        "field_factor": 0.965,
+        "interpretation": "estimated",
+        "note": "Insufficient anchors - estimated from field size"
+      },
+      "distribution": {
+        "fastest_seconds": 4457.0,
+        "median_seconds": 5780,
+        "stdev_seconds": 855
+      }
+    },
+    "northumberland_2025_duathlon_standard": {
+      "id": "northumberland_2025_duathlon_standard",
+      "name": "Northumberland Duathlon 2025 - Standard",
+      "date": "2025-04-06",
+      "venue": "Druridge Bay",
+      "discipline": "duathlon",
+      "distance": "standard",
+      "field_stats": {
+        "total_entries": 101,
+        "finishers": 98,
+        "dnf": 3
+      },
+      "course": {
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "medium",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0004",
+            "name": "Colin Welsh",
+            "expected_seconds": 7576,
+            "actual_seconds": 7576,
+            "ratio": 1.0
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 0,
+        "field_factor": 0.983,
+        "interpretation": "estimated",
+        "note": "Insufficient anchors - estimated from field size"
+      },
+      "distribution": {
+        "fastest_seconds": 6794.0,
+        "median_seconds": 8490,
+        "stdev_seconds": 1149
+      }
+    },
+    "ponteland_2025_triathlon_sprint": {
+      "id": "ponteland_2025_triathlon_sprint",
+      "name": "Ponteland Triathlon 2025 - Sprint",
+      "date": "2025-05-11",
+      "venue": "Ponteland",
+      "discipline": "triathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 152,
+        "finishers": 151,
+        "dnf": 1
+      },
+      "course": {
+        "difficulty_factor": 0.878,
+        "interpretation": "easier",
+        "confidence": "high",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0004",
+            "name": "Colin Welsh",
+            "expected_seconds": 4366,
+            "actual_seconds": 3833,
+            "ratio": 0.878
+          },
+          {
+            "athlete_id": "ath_0003",
+            "name": "Stuart Wright",
+            "expected_seconds": 4030,
+            "actual_seconds": 3857,
+            "ratio": 0.957
+          },
+          {
+            "athlete_id": "ath_0041",
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4886,
+            "actual_seconds": 3993,
+            "ratio": 0.817
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 32,
+        "avg_percentile_shift": 5.0,
+        "median_percentile_shift": 5.1,
+        "field_factor": 0.95,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 3652.0,
+        "median_seconds": 5029,
+        "stdev_seconds": 841
+      }
+    },
+    "steelman_2025_triathlon_middle": {
+      "id": "steelman_2025_triathlon_middle",
+      "name": "Steelman Triathlon 2025 - Middle",
+      "date": "2025-06-29",
+      "venue": "Allerthorpe",
+      "discipline": "triathlon",
+      "distance": "middle",
+      "field_stats": {
+        "total_entries": 215,
+        "finishers": 124,
+        "dnf": 17
+      },
+      "course": {
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "medium",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0009",
+            "name": "Peter Shaw",
+            "expected_seconds": 17613,
+            "actual_seconds": 17613,
+            "ratio": 1.0
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 0,
+        "field_factor": 0.991,
+        "interpretation": "estimated",
+        "note": "Insufficient anchors - estimated from field size"
+      },
+      "distribution": {
+        "fastest_seconds": 14839.0,
+        "median_seconds": 19732,
+        "stdev_seconds": 2400
+      }
+    },
+    "teesdale_2025_triathlon_sprint": {
+      "id": "teesdale_2025_triathlon_sprint",
+      "name": "Teesdale Triathlon 2025 - Sprint",
+      "date": "2025-08-03",
+      "venue": "Teesdale",
+      "discipline": "triathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 121,
+        "finishers": 120,
+        "dnf": 1
+      },
+      "course": {
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "high",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0004",
+            "name": "Colin Welsh",
+            "expected_seconds": 4366,
+            "actual_seconds": 4696,
+            "ratio": 1.076
+          },
+          {
+            "athlete_id": "ath_0005",
+            "name": "Mark Head",
+            "expected_seconds": 4732,
+            "actual_seconds": 4732,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0008",
+            "name": "Steven Johnson",
+            "expected_seconds": 4811,
+            "actual_seconds": 4811,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0041",
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4886,
+            "actual_seconds": 4886,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0009",
+            "name": "Peter Shaw",
+            "expected_seconds": 4907,
+            "actual_seconds": 4907,
+            "ratio": 1.0
+          },
+          {
+            "athlete_id": "ath_0010",
+            "name": "Lindsay Turnbull",
+            "expected_seconds": 4761,
+            "actual_seconds": 5247,
+            "ratio": 1.102
+          },
+          {
+            "athlete_id": "ath_0153",
+            "name": "Sarah Watts",
+            "expected_seconds": 5370,
+            "actual_seconds": 5370,
+            "ratio": 1.0
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 39,
+        "avg_percentile_shift": 2.0,
+        "median_percentile_shift": 2.3,
+        "field_factor": 0.98,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 4202.0,
+        "median_seconds": 6530,
+        "stdev_seconds": 961
+      }
+    },
+    "woodhorn_2025_triathlon_sprint": {
+      "id": "woodhorn_2025_triathlon_sprint",
+      "name": "Woodhorn Triathlon 2025 - Sprint",
+      "date": "2025-06-15",
+      "venue": "Woodhorn",
+      "discipline": "triathlon",
+      "distance": "sprint",
+      "field_stats": {
+        "total_entries": 274,
+        "finishers": 274,
+        "dnf": 0
+      },
+      "course": {
+        "difficulty_factor": 1.067,
+        "interpretation": "harder",
+        "confidence": "high",
+        "method": "benchmark_athlete_comparison",
+        "notes": "",
+        "benchmark_athletes": [
+          {
+            "athlete_id": "ath_0004",
+            "name": "Colin Welsh",
+            "expected_seconds": 4366,
+            "actual_seconds": 4823,
+            "ratio": 1.105
+          },
+          {
+            "athlete_id": "ath_0005",
+            "name": "Mark Head",
+            "expected_seconds": 4732,
+            "actual_seconds": 4867,
+            "ratio": 1.029
+          },
+          {
+            "athlete_id": "ath_0009",
+            "name": "Peter Shaw",
+            "expected_seconds": 4907,
+            "actual_seconds": 5063,
+            "ratio": 1.032
+          },
+          {
+            "athlete_id": "ath_0008",
+            "name": "Steven Johnson",
+            "expected_seconds": 4811,
+            "actual_seconds": 5137,
+            "ratio": 1.068
+          },
+          {
+            "athlete_id": "ath_0041",
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4886,
+            "actual_seconds": 5215,
+            "ratio": 1.067
+          },
+          {
+            "athlete_id": "ath_0010",
+            "name": "Lindsay Turnbull",
+            "expected_seconds": 4761,
+            "actual_seconds": 5260,
+            "ratio": 1.105
+          },
+          {
+            "athlete_id": "ath_0245",
+            "name": "Lee Williams",
+            "expected_seconds": 4803,
+            "actual_seconds": 5334,
+            "ratio": 1.111
+          },
+          {
+            "athlete_id": "ath_0153",
+            "name": "Sarah Watts",
+            "expected_seconds": 5370,
+            "actual_seconds": 5432,
+            "ratio": 1.012
+          }
+        ]
+      },
+      "field_strength": {
+        "anchor_count": 47,
+        "avg_percentile_shift": -10.9,
+        "median_percentile_shift": -9.8,
+        "field_factor": 1.109,
+        "interpretation": "stronger"
+      },
+      "distribution": {
+        "fastest_seconds": 4464.0,
+        "median_seconds": 5792,
+        "stdev_seconds": 871
+      }
+    },
+    "woodhorn_2025_triathlon_standard": {
+      "id": "woodhorn_2025_triathlon_standard",
+      "name": "Woodhorn Triathlon 2025 - Standard",
+      "date": "2025-06-15",
+      "venue": "Woodhorn",
+      "discipline": "triathlon",
+      "distance": "standard",
+      "field_stats": {
+        "total_entries": 62,
+        "finishers": 62,
+        "dnf": 0
+      },
+      "course": {
+        "difficulty_factor": 1.029,
+        "interpretation": "average",
+        "confidence": "low",
+        "method": "median_comparison",
+        "notes": ""
+      },
+      "field_strength": {
+        "anchor_count": 8,
+        "avg_percentile_shift": -3.9,
+        "median_percentile_shift": -3.9,
+        "field_factor": 1.039,
+        "interpretation": "average"
+      },
+      "distribution": {
+        "fastest_seconds": 7631.0,
+        "median_seconds": 10308,
+        "stdev_seconds": 1359
+      }
+    }
+  }
+}

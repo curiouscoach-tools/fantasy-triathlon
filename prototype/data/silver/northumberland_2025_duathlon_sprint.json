@@ -1,0 +1,939 @@
+{
+  "race": {
+    "name": "Northumberland Duathlon 2025 - Sprint",
+    "date": "2025-04-06",
+    "discipline": "duathlon",
+    "distance": "sprint",
+    "venue": "Druridge Bay"
+  },
+  "results": [
+    {
+      "name": "David Bell",
+      "race_no": "4",
+      "finish_time_str": "01:14:17",
+      "finish_time_seconds": 4457.0,
+      "overall_position": 1,
+      "gender_position": 1,
+      "category": "4549",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1135.0,
+        "t1": 37.0,
+        "cycle": 2087.0,
+        "t2": 32.0,
+        "run_2": 1163.0
+      }
+    },
+    {
+      "name": "Peter Shaw",
+      "race_no": "33",
+      "finish_time_str": "01:18:46",
+      "finish_time_seconds": 4726.0,
+      "overall_position": 2,
+      "gender_position": 2,
+      "category": "5054",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "SUN CITY TRIATHLON",
+      "status": "finished",
+      "splits": {
+        "run_1": 1287.0,
+        "t1": 54.0,
+        "cycle": 2139.0,
+        "t2": 43.0,
+        "run_2": 1199.0
+      }
+    },
+    {
+      "name": "Ben Clarke",
+      "race_no": "8",
+      "finish_time_str": "01:19:46",
+      "finish_time_seconds": 4786.0,
+      "overall_position": 3,
+      "gender_position": 3,
+      "category": "2529",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1220.0,
+        "t1": 40.0,
+        "cycle": 2207.0,
+        "t2": 44.0,
+        "run_2": 1272.0
+      }
+    },
+    {
+      "name": "Jamie Simmons",
+      "race_no": "36",
+      "finish_time_str": "01:20:10",
+      "finish_time_seconds": 4810.0,
+      "overall_position": 4,
+      "gender_position": 4,
+      "category": "2529",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "COALFIELDS TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1222.0,
+        "t1": 55.0,
+        "cycle": 2327.0,
+        "t2": 44.0,
+        "run_2": 1160.0
+      }
+    },
+    {
+      "name": "Mark Christie",
+      "race_no": "7",
+      "finish_time_str": "01:22:36",
+      "finish_time_seconds": 4956.0,
+      "overall_position": 5,
+      "gender_position": 5,
+      "category": "5054",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "SUNDERLAND STROLLERS",
+      "status": "finished",
+      "splits": {
+        "run_1": 1370.0,
+        "t1": 35.0,
+        "cycle": 2184.0,
+        "t2": 28.0,
+        "run_2": 1337.0
+      }
+    },
+    {
+      "name": "Caleb Ward",
+      "race_no": "44",
+      "finish_time_str": "01:23:31",
+      "finish_time_seconds": 5011.0,
+      "overall_position": 6,
+      "gender_position": 6,
+      "category": "2529",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1339.0,
+        "t1": 61.0,
+        "cycle": 2186.0,
+        "t2": 62.0,
+        "run_2": 1361.0
+      }
+    },
+    {
+      "name": "Iain Katz",
+      "race_no": "17",
+      "finish_time_str": "01:24:32",
+      "finish_time_seconds": 5072.0,
+      "overall_position": 7,
+      "gender_position": 7,
+      "category": "4044",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "VO2MAX RACING TEAM",
+      "status": "finished",
+      "splits": {
+        "run_1": 1396.0,
+        "t1": 53.0,
+        "cycle": 2193.0,
+        "t2": 47.0,
+        "run_2": 1382.0
+      }
+    },
+    {
+      "name": "Lee Williams",
+      "race_no": "49",
+      "finish_time_str": "01:24:55",
+      "finish_time_seconds": 5095.0,
+      "overall_position": 8,
+      "gender_position": 8,
+      "category": "5054",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "NORTH SHIELDS POLYTECHNIC CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1378.0,
+        "t1": 42.0,
+        "cycle": 2316.0,
+        "t2": 44.0,
+        "run_2": 1314.0
+      }
+    },
+    {
+      "name": "Stephen Johnstone",
+      "race_no": "16",
+      "finish_time_str": "01:26:02",
+      "finish_time_seconds": 5162.0,
+      "overall_position": 9,
+      "gender_position": 9,
+      "category": "5559",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "MORPETH HARRIERS & AC",
+      "status": "finished",
+      "splits": {
+        "run_1": 1518.0,
+        "t1": 54.0,
+        "cycle": 2149.0,
+        "t2": 33.0,
+        "run_2": 1406.0
+      }
+    },
+    {
+      "name": "Henry John Povey",
+      "race_no": "28",
+      "finish_time_str": "01:27:20",
+      "finish_time_seconds": 5240.0,
+      "overall_position": 10,
+      "gender_position": 10,
+      "category": "6064",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "VO2MAX RACING TEAM",
+      "status": "finished",
+      "splits": {
+        "run_1": 1418.0,
+        "t1": 62.0,
+        "cycle": 2286.0,
+        "t2": 34.0,
+        "run_2": 1439.0
+      }
+    },
+    {
+      "name": "Alex Tang",
+      "race_no": "53",
+      "finish_time_str": "01:27:40",
+      "finish_time_seconds": 5260.0,
+      "overall_position": 11,
+      "gender_position": 11,
+      "category": "3539",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "NORTH SHIELDS POLYTECHNIC CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1404.0,
+        "t1": 64.0,
+        "cycle": 2430.0,
+        "t2": 38.0,
+        "run_2": 1322.0
+      }
+    },
+    {
+      "name": "Jack Taylor",
+      "race_no": "40",
+      "finish_time_str": "01:27:41",
+      "finish_time_seconds": 5261.0,
+      "overall_position": 12,
+      "gender_position": 12,
+      "category": "2529",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "VO2MAX RACING TEAM",
+      "status": "finished",
+      "splits": {
+        "run_1": 1479.0,
+        "t1": 56.0,
+        "cycle": 2182.0,
+        "t2": 59.0,
+        "run_2": 1483.0
+      }
+    },
+    {
+      "name": "Richard Johnstone",
+      "race_no": "15",
+      "finish_time_str": "01:28:11",
+      "finish_time_seconds": 5291.0,
+      "overall_position": 13,
+      "gender_position": 13,
+      "category": "5054",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "NORTH SHIELDS POLYTECHNIC CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1415.0,
+        "t1": 61.0,
+        "cycle": 2370.0,
+        "t2": 39.0,
+        "run_2": 1405.0
+      }
+    },
+    {
+      "name": "Ellen Tullo",
+      "race_no": "42",
+      "finish_time_str": "01:29:08",
+      "finish_time_seconds": 5348.0,
+      "overall_position": 14,
+      "gender_position": 1,
+      "category": "4549",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "HEATON HARRIERS & AC",
+      "status": "finished",
+      "splits": {
+        "run_1": 1396.0,
+        "t1": 62.0,
+        "cycle": 2477.0,
+        "t2": 46.0,
+        "run_2": 1365.0
+      }
+    },
+    {
+      "name": "John Taylor",
+      "race_no": "41",
+      "finish_time_str": "01:30:52",
+      "finish_time_seconds": 5452.0,
+      "overall_position": 15,
+      "gender_position": 14,
+      "category": "6064",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "ERC",
+      "status": "finished",
+      "splits": {
+        "run_1": 1439.0,
+        "t1": 51.0,
+        "cycle": 2434.0,
+        "t2": 38.0,
+        "run_2": 1488.0
+      }
+    },
+    {
+      "name": "Nigel Mortimer",
+      "race_no": "25",
+      "finish_time_str": "01:31:36",
+      "finish_time_seconds": 5496.0,
+      "overall_position": 16,
+      "gender_position": 15,
+      "category": "5559",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "ALNWICK TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1526.0,
+        "t1": 74.0,
+        "cycle": 2375.0,
+        "t2": 67.0,
+        "run_2": 1453.0
+      }
+    },
+    {
+      "name": "Michael Carrick",
+      "race_no": "6",
+      "finish_time_str": "01:31:54",
+      "finish_time_seconds": 5514.0,
+      "overall_position": 17,
+      "gender_position": 16,
+      "category": "3539",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1493.0,
+        "t1": 65.0,
+        "cycle": 2361.0,
+        "t2": 44.0,
+        "run_2": 1549.0
+      }
+    },
+    {
+      "name": "Stephen Cowell",
+      "race_no": "11",
+      "finish_time_str": "01:32:10",
+      "finish_time_seconds": 5530.0,
+      "overall_position": 18,
+      "gender_position": 17,
+      "category": "6064",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "ALNWICK TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1549.0,
+        "t1": 76.0,
+        "cycle": 2433.0,
+        "t2": 43.0,
+        "run_2": 1427.0
+      }
+    },
+    {
+      "name": "Richard Kitson",
+      "race_no": "18",
+      "finish_time_str": "01:32:12",
+      "finish_time_seconds": 5532.0,
+      "overall_position": 19,
+      "gender_position": 18,
+      "category": "6064",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "CLEVELAND TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1523.0,
+        "t1": 54.0,
+        "cycle": 2394.0,
+        "t2": 47.0,
+        "run_2": 1513.0
+      }
+    },
+    {
+      "name": "Richard Allan",
+      "race_no": "2",
+      "finish_time_str": "01:33:41",
+      "finish_time_seconds": 5621.0,
+      "overall_position": 20,
+      "gender_position": 19,
+      "category": "3539",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1494.0,
+        "t1": 31.0,
+        "cycle": 2671.0,
+        "t2": 25.0,
+        "run_2": 1397.0
+      }
+    },
+    {
+      "name": "Noel Little",
+      "race_no": "19",
+      "finish_time_str": "01:34:50",
+      "finish_time_seconds": 5690.0,
+      "overall_position": 21,
+      "gender_position": 20,
+      "category": "5054",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "WEARSIDE TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1479.0,
+        "t1": 77.0,
+        "cycle": 2608.0,
+        "t2": 70.0,
+        "run_2": 1454.0
+      }
+    },
+    {
+      "name": "Warren Mccormack",
+      "race_no": "22",
+      "finish_time_str": "01:35:22",
+      "finish_time_seconds": 5722.0,
+      "overall_position": 22,
+      "gender_position": 21,
+      "category": "6064",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "VO2MAX RACING TEAM",
+      "status": "finished",
+      "splits": {
+        "run_1": 1613.0,
+        "t1": 77.0,
+        "cycle": 2386.0,
+        "t2": 56.0,
+        "run_2": 1588.0
+      }
+    },
+    {
+      "name": "Jack Sillito",
+      "race_no": "34",
+      "finish_time_str": "01:36:08",
+      "finish_time_seconds": 5768.0,
+      "overall_position": 23,
+      "gender_position": 22,
+      "category": "3539",
+      "category_position": 4,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1494.0,
+        "t1": 47.0,
+        "cycle": 2719.0,
+        "t2": 71.0,
+        "run_2": 1436.0
+      }
+    },
+    {
+      "name": "Clare Atkinson",
+      "race_no": "3",
+      "finish_time_str": "01:36:33",
+      "finish_time_seconds": 5793.0,
+      "overall_position": 24,
+      "gender_position": 2,
+      "category": "4549",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "COALFIELDS TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1586.0,
+        "t1": 68.0,
+        "cycle": 2549.0,
+        "t2": 42.0,
+        "run_2": 1546.0
+      }
+    },
+    {
+      "name": "David Corner",
+      "race_no": "10",
+      "finish_time_str": "01:37:41",
+      "finish_time_seconds": 5861.0,
+      "overall_position": 25,
+      "gender_position": 23,
+      "category": "6064",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "CLEVELAND TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1559.0,
+        "t1": 63.0,
+        "cycle": 2583.0,
+        "t2": 60.0,
+        "run_2": 1594.0
+      }
+    },
+    {
+      "name": "David Wierzbicki",
+      "race_no": "48",
+      "finish_time_str": "01:39:11",
+      "finish_time_seconds": 5951.0,
+      "overall_position": 26,
+      "gender_position": 24,
+      "category": "4044",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "WEARSIDE TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1639.0,
+        "t1": 74.0,
+        "cycle": 2520.0,
+        "t2": 69.0,
+        "run_2": 1647.0
+      }
+    },
+    {
+      "name": "James Conway",
+      "race_no": "9",
+      "finish_time_str": "01:40:04",
+      "finish_time_seconds": 6004.0,
+      "overall_position": 27,
+      "gender_position": 25,
+      "category": "6064",
+      "category_position": 7,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1552.0,
+        "t1": 78.0,
+        "cycle": 2665.0,
+        "t2": 120.0,
+        "run_2": 1588.0
+      }
+    },
+    {
+      "name": "Joanne Mitchinson",
+      "race_no": "24",
+      "finish_time_str": "01:41:02",
+      "finish_time_seconds": 6062.0,
+      "overall_position": 28,
+      "gender_position": 3,
+      "category": "5054",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "SUN CITY TRIATHLON",
+      "status": "finished",
+      "splits": {
+        "run_1": 1692.0,
+        "t1": 89.0,
+        "cycle": 2613.0,
+        "t2": 85.0,
+        "run_2": 1581.0
+      }
+    },
+    {
+      "name": "Beth Wynn",
+      "race_no": "51",
+      "finish_time_str": "01:41:04",
+      "finish_time_seconds": 6064.0,
+      "overall_position": 29,
+      "gender_position": 4,
+      "category": "3539",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1607.0,
+        "t1": 88.0,
+        "cycle": 2776.0,
+        "t2": 59.0,
+        "run_2": 1532.0
+      }
+    },
+    {
+      "name": "Moira Warren",
+      "race_no": "46",
+      "finish_time_str": "01:41:10",
+      "finish_time_seconds": 6070.0,
+      "overall_position": 30,
+      "gender_position": 5,
+      "category": "4044",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1659.0,
+        "t1": 60.0,
+        "cycle": 2650.0,
+        "t2": 47.0,
+        "run_2": 1651.0
+      }
+    },
+    {
+      "name": "Nick Sultman",
+      "race_no": "39",
+      "finish_time_str": "01:41:30",
+      "finish_time_seconds": 6090.0,
+      "overall_position": 31,
+      "gender_position": 26,
+      "category": "5054",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "WEARSIDE TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1707.0,
+        "t1": 106.0,
+        "cycle": 2528.0,
+        "t2": 100.0,
+        "run_2": 1647.0
+      }
+    },
+    {
+      "name": "Megan Walsh",
+      "race_no": "43",
+      "finish_time_str": "01:41:43",
+      "finish_time_seconds": 6103.0,
+      "overall_position": 32,
+      "gender_position": 6,
+      "category": "3539",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "TEAM ZOOT",
+      "status": "finished",
+      "splits": {
+        "run_1": 1736.0,
+        "t1": 59.0,
+        "cycle": 2569.0,
+        "t2": 73.0,
+        "run_2": 1664.0
+      }
+    },
+    {
+      "name": "Daniel Marriner",
+      "race_no": "21",
+      "finish_time_str": "01:43:09",
+      "finish_time_seconds": 6189.0,
+      "overall_position": 33,
+      "gender_position": 27,
+      "category": "U20",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "HOUGHTON HARRIERS & AC",
+      "status": "finished",
+      "splits": {
+        "run_1": 1404.0,
+        "t1": 74.0,
+        "cycle": 3073.0,
+        "t2": 53.0,
+        "run_2": 1583.0
+      }
+    },
+    {
+      "name": "Jay Sully",
+      "race_no": "38",
+      "finish_time_str": "01:45:30",
+      "finish_time_seconds": 6330.0,
+      "overall_position": 34,
+      "gender_position": 28,
+      "category": "5559",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "NORTH SHIELDS POLYTECHNIC CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1663.0,
+        "t1": 151.0,
+        "cycle": 2846.0,
+        "t2": 60.0,
+        "run_2": 1609.0
+      }
+    },
+    {
+      "name": "Callum Mcloughlin",
+      "race_no": "23",
+      "finish_time_str": "01:46:03",
+      "finish_time_seconds": 6363.0,
+      "overall_position": 35,
+      "gender_position": 29,
+      "category": "2529",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1569.0,
+        "t1": 123.0,
+        "cycle": 2965.0,
+        "t2": 123.0,
+        "run_2": 1580.0
+      }
+    },
+    {
+      "name": "Stephen Rank",
+      "race_no": "31",
+      "finish_time_str": "01:46:42",
+      "finish_time_seconds": 6402.0,
+      "overall_position": 36,
+      "gender_position": 30,
+      "category": "6569",
+      "category_position": 1,
+      "gender": "Male",
+      "club": "ALNWICK TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1879.0,
+        "t1": 105.0,
+        "cycle": 2425.0,
+        "t2": 144.0,
+        "run_2": 1848.0
+      }
+    },
+    {
+      "name": "Andrew Stephenson",
+      "race_no": "37",
+      "finish_time_str": "01:47:30",
+      "finish_time_seconds": 6450.0,
+      "overall_position": 37,
+      "gender_position": 31,
+      "category": "4549",
+      "category_position": 2,
+      "gender": "Male",
+      "club": "ALNWICK TRIATHLON CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1856.0,
+        "t1": 96.0,
+        "cycle": 2516.0,
+        "t2": 110.0,
+        "run_2": 1870.0
+      }
+    },
+    {
+      "name": "Craig Lynagh",
+      "race_no": "20",
+      "finish_time_str": "01:48:04",
+      "finish_time_seconds": 6484.0,
+      "overall_position": 38,
+      "gender_position": 32,
+      "category": "4549",
+      "category_position": 3,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1659.0,
+        "t1": 61.0,
+        "cycle": 2654.0,
+        "t2": 60.0,
+        "run_2": 2049.0
+      }
+    },
+    {
+      "name": "Cameron Flatman",
+      "race_no": "13",
+      "finish_time_str": "01:48:18",
+      "finish_time_seconds": 6498.0,
+      "overall_position": 39,
+      "gender_position": 33,
+      "category": "3539",
+      "category_position": 5,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1749.0,
+        "t1": 76.0,
+        "cycle": 2862.0,
+        "t2": 115.0,
+        "run_2": 1695.0
+      }
+    },
+    {
+      "name": "Craig Allan",
+      "race_no": "1",
+      "finish_time_str": "01:48:18",
+      "finish_time_seconds": 6498.0,
+      "overall_position": 40,
+      "gender_position": 34,
+      "category": "3539",
+      "category_position": 6,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1751.0,
+        "t1": 93.0,
+        "cycle": 2842.0,
+        "t2": 115.0,
+        "run_2": 1695.0
+      }
+    },
+    {
+      "name": "Olivia Prowse",
+      "race_no": "30",
+      "finish_time_str": "01:51:12",
+      "finish_time_seconds": 6672.0,
+      "overall_position": 41,
+      "gender_position": 7,
+      "category": "2529",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1816.0,
+        "t1": 87.0,
+        "cycle": 2907.0,
+        "t2": 87.0,
+        "run_2": 1774.0
+      }
+    },
+    {
+      "name": "Laura Powell",
+      "race_no": "29",
+      "finish_time_str": "01:57:00",
+      "finish_time_seconds": 7020.0,
+      "overall_position": 42,
+      "gender_position": 8,
+      "category": "3034",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1815.0,
+        "t1": 51.0,
+        "cycle": 3385.0,
+        "t2": 40.0,
+        "run_2": 1727.0
+      }
+    },
+    {
+      "name": "Andrea Wilson",
+      "race_no": "50",
+      "finish_time_str": "02:00:02",
+      "finish_time_seconds": 7202.0,
+      "overall_position": 43,
+      "gender_position": 9,
+      "category": "5054",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "BLYTH RUNNING CLUB",
+      "status": "finished",
+      "splits": {
+        "run_1": 1891.0,
+        "t1": 97.0,
+        "cycle": 3270.0,
+        "t2": 96.0,
+        "run_2": 1846.0
+      }
+    },
+    {
+      "name": "Cameron Ward",
+      "race_no": "45",
+      "finish_time_str": "02:01:10",
+      "finish_time_seconds": 7270.0,
+      "overall_position": 44,
+      "gender_position": 35,
+      "category": "6064",
+      "category_position": 8,
+      "gender": "Male",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 1891.0,
+        "t1": 170.0,
+        "cycle": 3211.0,
+        "t2": 125.0,
+        "run_2": 1871.0
+      }
+    },
+    {
+      "name": "Charlotte Dixon",
+      "race_no": "12",
+      "finish_time_str": "02:02:18",
+      "finish_time_seconds": 7338.0,
+      "overall_position": 45,
+      "gender_position": 10,
+      "category": "4044",
+      "category_position": 2,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 2249.0,
+        "t1": 67.0,
+        "cycle": 2774.0,
+        "t2": 64.0,
+        "run_2": 2181.0
+      }
+    },
+    {
+      "name": "Debra Nesbit",
+      "race_no": "26",
+      "finish_time_str": "02:33:12",
+      "finish_time_seconds": 9192.0,
+      "overall_position": 46,
+      "gender_position": 11,
+      "category": "5559",
+      "category_position": 1,
+      "gender": "Female",
+      "club": "",
+      "status": "finished",
+      "splits": {
+        "run_1": 2773.0,
+        "t1": 152.0,
+        "cycle": 3299.0,
+        "t2": 95.0,
+        "run_2": 2871.0
+      }
+    }
+  ],
+  "parse_stats": {
+    "total_rows": 46,
+    "parsed": 46,
+    "finishers": 46,
+    "dnf": 0,
+    "errors": 0,
+    "error_details": []
+  }
+}
