@@ -12,33 +12,50 @@ default-owner:               # Optional - if set, new notes get this owner when 
 review-interval: 0           # Default days between reviews (0 = no review needed)
 
 ## Research Focus
-[Brief description of what this research vault is about]
+Designing a fantasy triathlon league for a regional committee that can fairly rank multi-sport athletes across different disciplines (triathlon, duathlon, aquabike, aquathlon) and different distances, enabling justifiable comparisons within age groups.
 
 ## Research Goals
-[What are you trying to understand? What questions are you trying to answer?]
+1. **Scoring methodology** - How can performances across different race formats be compared fairly?
+2. **Distance normalisation** - What methods exist to compare sprint vs standard vs middle vs long distance?
+3. **Cross-discipline equivalence** - How do we weight/compare a duathlon result vs a triathlon result?
+4. **Age-grading** - How do existing systems handle age category comparisons?
+5. **League structures** - What fantasy/participation league models exist in endurance sports?
+6. **Regional implementation** - What's practical for a regional committee to administer?
 
 ## Domain Context
-[Any domain-specific information that would help the AI assistant understand your research area]
+**Multi-sport disciplines in scope:**
+- Triathlon (swim-bike-run)
+- Duathlon (run-bike-run)
+- Aquabike (swim-bike)
+- Aquathlon (swim-run or run-swim-run)
+
+**Distance categories:**
+- Sprint / Super-sprint
+- Standard / Olympic
+- Middle / 70.3
+- Long / Full
+
+**Key constraint:** Athletes may compete in different disciplines and distances throughout a season, but need to be ranked on a single league table (e.g., all F55-59 athletes together).
 
 ## Current Status
 
-**Phase:** [Initial exploration | Building foundations | Deep dive | Synthesis]
+**Phase:** Initial exploration
 
 **Key Concepts Mapped:**
-- [Concept 1]
-- [Concept 2]
+- (none yet)
 
 **Authoritative Sources Identified:**
-- [Source 1]
-- [Source 2]
+- (none yet)
 
 **Open Questions:**
-- [[question-1]]
-- [[question-2]]
+- [[how-do-existing-tri-leagues-handle-cross-distance-scoring]]
+- [[what-scoring-systems-exist-for-multi-sport-comparison]]
+- [[how-do-running-age-grading-systems-work]]
 
 **Research Gaps:**
-- [Gap 1]
-- [Gap 2]
+- Existing regional league examples
+- Academic literature on endurance sports scoring
+- Governing body guidance (British Triathlon, etc.)
 
 ## Progress Tracking
 
@@ -98,21 +115,27 @@ Laura will then summarise progress, update tracking files, and commit changes.
 
 ## Notes for AI Assistant
 
-**Research Type:** [Academic dissertation | Professional work | General learning]
+**Research Type:** Professional work
 
-**Source Quality Requirements:** 
-- Academic: Prioritize peer-reviewed journals, check citations, note methodology
-- Professional: Industry reports and practitioner sources acceptable, prioritize recency
-- General: Well-sourced explanations, focus on clarity
+**Source Quality Requirements:**
+- Governing body documentation (British Triathlon, World Triathlon, Home Nation federations)
+- Existing league rules from clubs and regions
+- Sports science literature on performance equivalence
+- Practical implementations from other endurance sports (running, cycling)
 
-[Any other specific guidance for how the assistant should approach research in this domain - preferred sources, key debates to be aware of, specific terminology, etc.]
+**Domain guidance:**
+- Prioritise systems that are already in use and accepted by athletes
+- Note administrative burden - regional committees are volunteers
+- Consider edge cases: DNFs, DNS, different course difficulties
+- Be aware of potential controversies (any scoring system will have critics)
 
 ## Success Criteria
 
 This research will be successful when:
-- [Criterion 1]
-- [Criterion 2]
-- [Criterion 3]
+- We understand 2-3 viable scoring methodologies with pros/cons
+- We have examples of existing leagues doing similar things
+- We can propose a system the regional committee could pilot
+- Athletes would perceive the rankings as "fair enough"
 
 ## Skill Management
 skill-source: /mnt/d/Documents/Vibe/curiouscoach-tools/obsidian-research-assistant

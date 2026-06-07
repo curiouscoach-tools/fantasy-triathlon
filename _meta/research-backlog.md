@@ -1,7 +1,7 @@
 # Research Backlog - Fantasy Triathlon
 
 ## Current Focus
-What you're actively working on. Update at session start/end.
+Initial exploration of scoring methodologies for cross-distance, cross-discipline league tables.
 
 ## Open Threads
 Things noticed but not yet followed up. Promote to backlog or delete after 14 days.
@@ -9,14 +9,22 @@ Things noticed but not yet followed up. Promote to backlog or delete after 14 da
 ---
 
 ## High Priority
-- [ ] Define initial research questions
-- [ ] Identify key sources to find
+- [ ] Research British Triathlon regional league rules
+- [ ] Investigate World Triathlon ranking methodology
+- [ ] Find examples of club championship scoring systems
+- [ ] Look for existing fantasy triathlon platforms
 
 ## Medium Priority
-[Add items as research progresses]
+- [ ] Research WMA/WAVA running age-grading methodology
+- [ ] Check if triathlon has official age-grading tables
+- [ ] Explore academic literature on endurance sport scoring
 
 ## Low Priority / Later
-[Add items as research progresses]
+- [ ] Survey what other countries/regions do
+- [ ] Consider administrative burden for volunteer committees
+- [ ] Edge cases: DNFs, DNS, course difficulty variations
 
 ## Completed
 - [x] Set up vault structure
+- [x] Define initial research questions
+- [x] Create core question notes
