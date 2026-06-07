@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-06-07T22:06:09.287369+00:00"
+    "generated": "2026-06-07T22:22:56.502081+00:00"
   },
   "races": {
     "biglime_2025_triathlon_sprint": {
@@ -16,9 +16,9 @@
         "dnf": 1
       },
       "course": {
-        "difficulty_factor": 0.898,
-        "interpretation": "easier",
-        "confidence": "high",
+        "difficulty_factor": 0.963,
+        "interpretation": "average",
+        "confidence": "medium",
         "method": "benchmark_athlete_comparison",
         "notes": "",
         "benchmark_athletes": [
@@ -35,41 +35,6 @@
             "expected_seconds": 4366,
             "actual_seconds": 4037,
             "ratio": 0.925
-          },
-          {
-            "athlete_id": "ath_0005",
-            "name": "Mark Head",
-            "expected_seconds": 4732,
-            "actual_seconds": 4049,
-            "ratio": 0.856
-          },
-          {
-            "athlete_id": "ath_0008",
-            "name": "Steven Johnson",
-            "expected_seconds": 4811,
-            "actual_seconds": 4193,
-            "ratio": 0.872
-          },
-          {
-            "athlete_id": "ath_0009",
-            "name": "Peter Shaw",
-            "expected_seconds": 4907,
-            "actual_seconds": 4228,
-            "ratio": 0.862
-          },
-          {
-            "athlete_id": "ath_0010",
-            "name": "Lindsay Turnbull",
-            "expected_seconds": 4761,
-            "actual_seconds": 4275,
-            "ratio": 0.898
-          },
-          {
-            "athlete_id": "ath_0041",
-            "name": "Andrew Sedgwick",
-            "expected_seconds": 4886,
-            "actual_seconds": 4979,
-            "ratio": 1.019
           }
         ]
       },
@@ -140,32 +105,18 @@
         "dnf": 1
       },
       "course": {
-        "difficulty_factor": 0.872,
-        "interpretation": "easier",
-        "confidence": "high",
+        "difficulty_factor": 1.0,
+        "interpretation": "average",
+        "confidence": "medium",
         "method": "benchmark_athlete_comparison",
         "notes": "",
         "benchmark_athletes": [
           {
-            "athlete_id": "ath_0010",
-            "name": "Lindsay Turnbull",
-            "expected_seconds": 4761,
-            "actual_seconds": 4150,
-            "ratio": 0.872
-          },
-          {
-            "athlete_id": "ath_0041",
-            "name": "Andrew Sedgwick",
-            "expected_seconds": 4886,
-            "actual_seconds": 4223,
-            "ratio": 0.864
-          },
-          {
             "athlete_id": "ath_0245",
-            "name": "Lee Williams",
-            "expected_seconds": 4803,
-            "actual_seconds": 4394,
-            "ratio": 0.915
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4223,
+            "actual_seconds": 4223,
+            "ratio": 1.0
           }
         ]
       },
@@ -195,9 +146,9 @@
         "dnf": 2
       },
       "course": {
-        "difficulty_factor": 1.0,
+        "difficulty_factor": 0.997,
         "interpretation": "average",
-        "confidence": "high",
+        "confidence": "medium",
         "method": "benchmark_athlete_comparison",
         "notes": "",
         "benchmark_athletes": [
@@ -207,13 +158,6 @@
             "expected_seconds": 4030,
             "actual_seconds": 4344,
             "ratio": 1.078
-          },
-          {
-            "athlete_id": "ath_0245",
-            "name": "Lee Williams",
-            "expected_seconds": 4803,
-            "actual_seconds": 4803,
-            "ratio": 1.0
           },
           {
             "athlete_id": "ath_0153",
@@ -252,25 +196,9 @@
       "course": {
         "difficulty_factor": 1.0,
         "interpretation": "average",
-        "confidence": "medium",
-        "method": "benchmark_athlete_comparison",
-        "notes": "",
-        "benchmark_athletes": [
-          {
-            "athlete_id": "ath_0009",
-            "name": "Peter Shaw",
-            "expected_seconds": 4726,
-            "actual_seconds": 4726,
-            "ratio": 1.0
-          },
-          {
-            "athlete_id": "ath_0245",
-            "name": "Lee Williams",
-            "expected_seconds": 5095,
-            "actual_seconds": 5095,
-            "ratio": 1.0
-          }
-        ]
+        "confidence": "low",
+        "method": "median_comparison",
+        "notes": ""
       },
       "field_strength": {
         "anchor_count": 0,
@@ -337,7 +265,7 @@
         "dnf": 1
       },
       "course": {
-        "difficulty_factor": 0.878,
+        "difficulty_factor": 0.946,
         "interpretation": "easier",
         "confidence": "high",
         "method": "benchmark_athlete_comparison",
@@ -358,11 +286,11 @@
             "ratio": 0.957
           },
           {
-            "athlete_id": "ath_0041",
+            "athlete_id": "ath_0245",
             "name": "Andrew Sedgwick",
-            "expected_seconds": 4886,
+            "expected_seconds": 4223,
             "actual_seconds": 3993,
-            "ratio": 0.817
+            "ratio": 0.946
           }
         ]
       },
@@ -394,18 +322,9 @@
       "course": {
         "difficulty_factor": 1.0,
         "interpretation": "average",
-        "confidence": "medium",
-        "method": "benchmark_athlete_comparison",
-        "notes": "",
-        "benchmark_athletes": [
-          {
-            "athlete_id": "ath_0009",
-            "name": "Peter Shaw",
-            "expected_seconds": 17613,
-            "actual_seconds": 17613,
-            "ratio": 1.0
-          }
-        ]
+        "confidence": "low",
+        "method": "median_comparison",
+        "notes": ""
       },
       "field_strength": {
         "anchor_count": 0,
@@ -432,9 +351,9 @@
         "dnf": 1
       },
       "course": {
-        "difficulty_factor": 1.0,
+        "difficulty_factor": 1.038,
         "interpretation": "average",
-        "confidence": "high",
+        "confidence": "medium",
         "method": "benchmark_athlete_comparison",
         "notes": "",
         "benchmark_athletes": [
@@ -444,41 +363,6 @@
             "expected_seconds": 4366,
             "actual_seconds": 4696,
             "ratio": 1.076
-          },
-          {
-            "athlete_id": "ath_0005",
-            "name": "Mark Head",
-            "expected_seconds": 4732,
-            "actual_seconds": 4732,
-            "ratio": 1.0
-          },
-          {
-            "athlete_id": "ath_0008",
-            "name": "Steven Johnson",
-            "expected_seconds": 4811,
-            "actual_seconds": 4811,
-            "ratio": 1.0
-          },
-          {
-            "athlete_id": "ath_0041",
-            "name": "Andrew Sedgwick",
-            "expected_seconds": 4886,
-            "actual_seconds": 4886,
-            "ratio": 1.0
-          },
-          {
-            "athlete_id": "ath_0009",
-            "name": "Peter Shaw",
-            "expected_seconds": 4907,
-            "actual_seconds": 4907,
-            "ratio": 1.0
-          },
-          {
-            "athlete_id": "ath_0010",
-            "name": "Lindsay Turnbull",
-            "expected_seconds": 4761,
-            "actual_seconds": 5247,
-            "ratio": 1.102
           },
           {
             "athlete_id": "ath_0153",
@@ -515,7 +399,7 @@
         "dnf": 0
       },
       "course": {
-        "difficulty_factor": 1.067,
+        "difficulty_factor": 1.105,
         "interpretation": "harder",
         "confidence": "high",
         "method": "benchmark_athlete_comparison",
@@ -529,46 +413,11 @@
             "ratio": 1.105
           },
           {
-            "athlete_id": "ath_0005",
-            "name": "Mark Head",
-            "expected_seconds": 4732,
-            "actual_seconds": 4867,
-            "ratio": 1.029
-          },
-          {
-            "athlete_id": "ath_0009",
-            "name": "Peter Shaw",
-            "expected_seconds": 4907,
-            "actual_seconds": 5063,
-            "ratio": 1.032
-          },
-          {
-            "athlete_id": "ath_0008",
-            "name": "Steven Johnson",
-            "expected_seconds": 4811,
-            "actual_seconds": 5137,
-            "ratio": 1.068
-          },
-          {
-            "athlete_id": "ath_0041",
-            "name": "Andrew Sedgwick",
-            "expected_seconds": 4886,
-            "actual_seconds": 5215,
-            "ratio": 1.067
-          },
-          {
-            "athlete_id": "ath_0010",
-            "name": "Lindsay Turnbull",
-            "expected_seconds": 4761,
-            "actual_seconds": 5260,
-            "ratio": 1.105
-          },
-          {
             "athlete_id": "ath_0245",
-            "name": "Lee Williams",
-            "expected_seconds": 4803,
-            "actual_seconds": 5334,
-            "ratio": 1.111
+            "name": "Andrew Sedgwick",
+            "expected_seconds": 4223,
+            "actual_seconds": 5215,
+            "ratio": 1.235
           },
           {
             "athlete_id": "ath_0153",

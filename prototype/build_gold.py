@@ -157,9 +157,10 @@ def resolve_identities(races: dict) -> dict[str, Athlete]:
     """
     Match athlete names across races to create unique athlete records.
 
+    Uses name + club as composite key to distinguish athletes with same name.
     Returns dict of athlete_id -> Athlete
     """
-    # Collect all unique name/gender combinations with their occurrences
+    # Collect all unique name+club combinations with their occurrences
     name_occurrences = defaultdict(list)
 
     for race_id, race_data in races.items():
@@ -172,7 +173,11 @@ def resolve_identities(races: dict) -> dict[str, Athlete]:
             club = result.get('club', '')
             date = race_data['race']['date']
 
-            key = normalize_name(name)
+            # Use name + club as composite key to distinguish same-name athletes
+            # Normalize club too (lowercase, strip whitespace)
+            norm_club = club.strip().lower() if club else ''
+            key = f"{normalize_name(name)}|{norm_club}"
+
             name_occurrences[key].append({
                 'name': name,
                 'gender': gender,
@@ -358,11 +363,18 @@ def calculate_course_difficulty(races: dict, athletes: dict[str, Athlete]) -> di
 
     If a known fast athlete is slower than expected, the course is hard.
     """
-    # Build name -> athlete_id lookup
-    name_to_athlete = {}
+    # Build name+club -> athlete_id lookup
+    name_club_to_athlete = {}
     for aid, athlete in athletes.items():
         for alias in athlete.aliases:
-            name_to_athlete[normalize_name(alias)] = aid
+            norm_name = normalize_name(alias)
+            if athlete.clubs:
+                for club in athlete.clubs:
+                    norm_club = club.strip().lower()
+                    name_club_to_athlete[f"{norm_name}|{norm_club}"] = aid
+            else:
+                # Only add empty-club entry for athletes who truly have no club
+                name_club_to_athlete[f"{norm_name}|"] = aid
 
     race_infos = {}
 
@@ -447,7 +459,12 @@ def calculate_course_difficulty(races: dict, athletes: dict[str, Athlete]) -> di
             if result['status'] != 'finished':
                 continue
 
-            aid = name_to_athlete.get(normalize_name(result['name']))
+            # Look up athlete by name+club
+            norm_name = normalize_name(result['name'])
+            norm_club = result.get('club', '').strip().lower()
+            aid = name_club_to_athlete.get(f"{norm_name}|{norm_club}")
+            if not aid:
+                aid = name_club_to_athlete.get(f"{norm_name}|")
             if not aid:
                 continue
 
@@ -628,10 +645,19 @@ def score_results(
     - Everyone else gets: winner_points × (winner_time / their_time)
     - Same logic applied within gender and category
     """
-    name_to_athlete = {}
+    # Build lookup using name+club to handle same-name athletes
+    name_club_to_athlete = {}
     for aid, athlete in athletes.items():
         for alias in athlete.aliases:
-            name_to_athlete[normalize_name(alias)] = aid
+            norm_name = normalize_name(alias)
+            # Add entry for each club the athlete has used
+            if athlete.clubs:
+                for club in athlete.clubs:
+                    norm_club = club.strip().lower()
+                    name_club_to_athlete[f"{norm_name}|{norm_club}"] = aid
+            else:
+                # Only add empty-club entry for athletes who truly have no club
+                name_club_to_athlete[f"{norm_name}|"] = aid
 
     scored_results = []
 
@@ -672,7 +698,13 @@ def score_results(
 
         # Score each result
         for result in race_data['results']:
-            aid = name_to_athlete.get(normalize_name(result['name']))
+            # Look up athlete by name+club
+            norm_name = normalize_name(result['name'])
+            norm_club = result.get('club', '').strip().lower()
+            aid = name_club_to_athlete.get(f"{norm_name}|{norm_club}")
+            # Fallback to name-only if no club match
+            if not aid:
+                aid = name_club_to_athlete.get(f"{norm_name}|")
 
             performance = {
                 'time_seconds': result.get('finish_time_seconds'),
