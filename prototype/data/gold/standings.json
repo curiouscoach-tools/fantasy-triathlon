@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-06-07T22:22:56.502081+00:00",
+    "generated": "2026-06-08T09:05:46.137026+00:00",
     "season": "2025"
   },
   "standings": {
@@ -15,11 +15,15 @@
           "club": "",
           "races_completed": 4,
           "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 951.3,
           "total_points": 3731,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 1026,
             "points_gender": 1026,
             "points_category": 1026,
@@ -31,6 +35,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 1026,
               "points_gender": 1026,
               "points_category": 1026,
@@ -41,6 +46,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 923,
               "points_gender": 923,
               "points_category": 923,
@@ -51,6 +57,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 905,
               "points_gender": 905,
               "points_category": 905,
@@ -67,11 +74,15 @@
           "club": "CLEVELAND TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 926.5,
           "total_points": 1853,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 964,
             "points_gender": 964,
             "points_category": 968,
@@ -83,6 +94,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 964,
               "points_gender": 964,
               "points_category": 968,
@@ -93,6 +105,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 889,
               "points_gender": 889,
               "points_category": 948,
@@ -109,11 +122,15 @@
           "club": "REDCAR TRIATHLON CLUB",
           "races_completed": 3,
           "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 917.0,
           "total_points": 2751,
           "best_result": {
             "race_id": "ellerton_2025_triathlon_sprint",
             "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 926,
             "points_gender": 926,
             "points_category": 952,
@@ -125,6 +142,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 926,
               "points_gender": 926,
               "points_category": 952,
@@ -135,6 +153,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 925,
               "points_gender": 925,
               "points_category": 925,
@@ -145,6 +164,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 900,
               "points_gender": 900,
               "points_category": 900,
@@ -161,11 +181,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 895.0,
           "total_points": 1790,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 920,
             "points_gender": 920,
             "points_category": 961,
@@ -177,6 +201,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 920,
               "points_gender": 920,
               "points_category": 961,
@@ -187,6 +212,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 870,
               "points_gender": 870,
               "points_category": 980,
@@ -203,11 +229,15 @@
           "club": "CLEVELAND TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 894.0,
           "total_points": 1788,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 905,
             "points_gender": 905,
             "points_category": 966,
@@ -219,6 +249,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 905,
               "points_gender": 905,
               "points_category": 966,
@@ -229,6 +260,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 883,
               "points_gender": 883,
               "points_category": 883,
@@ -245,11 +277,15 @@
           "club": "AYCLIFFE TRI CLUB",
           "races_completed": 3,
           "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 888.3,
           "total_points": 2665,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 949,
             "points_gender": 949,
             "points_category": 995,
@@ -261,6 +297,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 949,
               "points_gender": 949,
               "points_category": 995,
@@ -271,6 +308,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 869,
               "points_gender": 869,
               "points_category": 950,
@@ -281,6 +319,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 847,
               "points_gender": 847,
               "points_category": 983,
@@ -297,11 +336,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 874.0,
           "total_points": 1748,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 927,
             "points_gender": 927,
             "points_category": 972,
@@ -313,6 +356,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 927,
               "points_gender": 927,
               "points_category": 972,
@@ -323,6 +367,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 821,
               "points_gender": 821,
               "points_category": 857,
@@ -339,11 +384,15 @@
           "club": "VECTOR RACING",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 873.5,
           "total_points": 1747,
           "best_result": {
             "race_id": "coquet_2025_triathlon_sprint",
             "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 875,
             "points_gender": 875,
             "points_category": 981,
@@ -355,6 +404,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 875,
               "points_gender": 875,
               "points_category": 981,
@@ -365,6 +415,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 872,
               "points_gender": 872,
               "points_category": 872,
@@ -381,11 +432,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 861.5,
           "total_points": 1723,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 890,
             "points_gender": 890,
             "points_category": 894,
@@ -397,6 +452,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 890,
               "points_gender": 890,
               "points_category": 894,
@@ -407,6 +463,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 833,
               "points_gender": 833,
               "points_category": 889,
@@ -423,11 +480,15 @@
           "club": "DARLINGTON TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 810.0,
           "total_points": 1620,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 841,
             "points_gender": 841,
             "points_category": 949,
@@ -439,6 +500,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 841,
               "points_gender": 841,
               "points_category": 949,
@@ -449,6 +511,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 779,
               "points_gender": 779,
               "points_category": 937,
@@ -465,11 +528,15 @@
           "club": "DURHAM TRIATHLON CLUB",
           "races_completed": 3,
           "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 799.7,
           "total_points": 2399,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 880,
             "points_gender": 880,
             "points_category": 880,
@@ -481,6 +548,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 880,
               "points_gender": 880,
               "points_category": 880,
@@ -491,6 +559,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 774,
               "points_gender": 774,
               "points_category": 868,
@@ -501,6 +570,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 745,
               "points_gender": 745,
               "points_category": 766,
@@ -517,11 +587,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 796.0,
           "total_points": 1592,
           "best_result": {
             "race_id": "teesdale_2025_triathlon_sprint",
             "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 843,
             "points_gender": 843,
             "points_category": 949,
@@ -533,6 +607,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 843,
               "points_gender": 843,
               "points_category": 949,
@@ -543,6 +618,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 749,
               "points_gender": 749,
               "points_category": 781,
@@ -559,11 +635,15 @@
           "club": "",
           "races_completed": 3,
           "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 795.7,
           "total_points": 2387,
           "best_result": {
             "race_id": "coquet_2025_triathlon_sprint",
             "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 812,
             "points_gender": 812,
             "points_category": 812,
@@ -575,6 +655,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 812,
               "points_gender": 812,
               "points_category": 812,
@@ -585,6 +666,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 806,
               "points_gender": 806,
               "points_category": 806,
@@ -595,6 +677,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 769,
               "points_gender": 769,
               "points_category": 821,
@@ -611,11 +694,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 759.0,
           "total_points": 1518,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 819,
             "points_gender": 819,
             "points_category": 822,
@@ -627,6 +714,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 819,
               "points_gender": 819,
               "points_category": 822,
@@ -637,6 +725,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 699,
               "points_gender": 699,
               "points_category": 787,
@@ -653,11 +742,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 749.0,
           "total_points": 1498,
           "best_result": {
             "race_id": "ponteland_2025_triathlon_sprint",
             "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 766,
             "points_gender": 766,
             "points_category": 864,
@@ -669,6 +762,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 766,
               "points_gender": 766,
               "points_category": 864,
@@ -679,6 +773,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 732,
               "points_gender": 732,
               "points_category": 732,
@@ -695,11 +790,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 738.5,
           "total_points": 1477,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 760,
             "points_gender": 760,
             "points_category": 760,
@@ -711,6 +810,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 760,
               "points_gender": 760,
               "points_category": 760,
@@ -721,6 +821,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 717,
               "points_gender": 717,
               "points_category": 717,
@@ -737,11 +838,15 @@
           "club": "CLEVELAND TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 729.5,
           "total_points": 1459,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 774,
             "points_gender": 774,
             "points_category": 874,
@@ -753,6 +858,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 774,
               "points_gender": 774,
               "points_category": 874,
@@ -763,6 +869,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 685,
               "points_gender": 685,
               "points_category": 824,
@@ -779,11 +886,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 727.5,
           "total_points": 1455,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 787,
             "points_gender": 787,
             "points_category": 966,
@@ -795,6 +906,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 787,
               "points_gender": 787,
               "points_category": 966,
@@ -805,6 +917,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 668,
               "points_gender": 668,
               "points_category": 881,
@@ -821,11 +934,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 717.5,
           "total_points": 1435,
           "best_result": {
             "race_id": "coquet_2025_triathlon_sprint",
             "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 721,
             "points_gender": 721,
             "points_category": 836,
@@ -837,6 +954,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 721,
               "points_gender": 721,
               "points_category": 836,
@@ -847,6 +965,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 714,
               "points_gender": 714,
               "points_category": 781,
@@ -863,11 +982,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 666.5,
           "total_points": 1333,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 693,
             "points_gender": 693,
             "points_category": 693,
@@ -879,6 +1002,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 693,
               "points_gender": 693,
               "points_category": 693,
@@ -889,6 +1013,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 640,
               "points_gender": 640,
               "points_category": 640,
@@ -905,11 +1030,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 662.0,
           "total_points": 1324,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 702,
             "points_gender": 702,
             "points_category": 702,
@@ -921,6 +1050,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 702,
               "points_gender": 702,
               "points_category": 702,
@@ -931,6 +1061,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 622,
               "points_gender": 622,
               "points_category": 622,
@@ -947,11 +1078,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 635.5,
           "total_points": 1271,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 671,
             "points_gender": 671,
             "points_category": 716,
@@ -963,6 +1098,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 671,
               "points_gender": 671,
               "points_category": 716,
@@ -973,6 +1109,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 600,
               "points_gender": 600,
               "points_category": 685,
@@ -989,11 +1126,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 614.0,
           "total_points": 1228,
           "best_result": {
             "race_id": "ponteland_2025_triathlon_sprint",
             "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 634,
             "points_gender": 634,
             "points_category": 693,
@@ -1005,6 +1146,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 634,
               "points_gender": 634,
               "points_category": 693,
@@ -1015,6 +1157,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 594,
               "points_gender": 594,
               "points_category": 669,
@@ -1031,11 +1174,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 602.0,
           "total_points": 1204,
           "best_result": {
             "race_id": "ellerton_2025_triathlon_sprint",
             "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 607,
             "points_gender": 607,
             "points_category": 621,
@@ -1047,6 +1194,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 607,
               "points_gender": 607,
               "points_category": 621,
@@ -1057,6 +1205,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 597,
               "points_gender": 597,
               "points_category": 623,
@@ -1073,11 +1222,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 598.5,
           "total_points": 1197,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 629,
             "points_gender": 629,
             "points_category": 901,
@@ -1089,6 +1242,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 629,
               "points_gender": 629,
               "points_category": 901,
@@ -1099,6 +1253,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 568,
               "points_gender": 568,
               "points_category": 898,
@@ -1115,11 +1270,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 574.5,
           "total_points": 1149,
           "best_result": {
             "race_id": "coquet_2025_triathlon_sprint",
             "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 579,
             "points_gender": 579,
             "points_category": 716,
@@ -1131,6 +1290,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 579,
               "points_gender": 579,
               "points_category": 716,
@@ -1141,6 +1301,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 570,
               "points_gender": 570,
               "points_category": 748,
@@ -1157,11 +1318,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 571.0,
           "total_points": 1142,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 605,
             "points_gender": 605,
             "points_category": 867,
@@ -1173,6 +1338,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 605,
               "points_gender": 605,
               "points_category": 867,
@@ -1183,6 +1349,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 537,
               "points_gender": 537,
               "points_category": 850,
@@ -1199,11 +1366,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 565.0,
           "total_points": 1130,
           "best_result": {
             "race_id": "ellerton_2025_triathlon_sprint",
             "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 576,
             "points_gender": 576,
             "points_category": 589,
@@ -1215,6 +1386,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 576,
               "points_gender": 576,
               "points_category": 589,
@@ -1225,6 +1397,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 554,
               "points_gender": 554,
               "points_category": 578,
@@ -1241,11 +1414,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 513.0,
           "total_points": 1026,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 536,
             "points_gender": 536,
             "points_category": 605,
@@ -1257,6 +1434,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 536,
               "points_gender": 536,
               "points_category": 605,
@@ -1267,6 +1445,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 490,
               "points_gender": 490,
               "points_category": 590,
@@ -1295,11 +1474,15 @@
           "club": "VECTOR RACING",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 1016.0,
           "total_points": 2032,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 941,
             "points_gender": 1026,
             "points_category": 987,
@@ -1311,6 +1494,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 941,
               "points_gender": 1026,
               "points_category": 987,
@@ -1321,6 +1505,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 862,
               "points_gender": 1006,
               "points_category": 1006,
@@ -1337,11 +1522,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 969.0,
           "total_points": 1938,
           "best_result": {
             "race_id": "teesdale_2025_triathlon_sprint",
             "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 785,
             "points_gender": 972,
             "points_category": 884,
@@ -1353,6 +1542,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 785,
               "points_gender": 972,
               "points_category": 884,
@@ -1363,6 +1553,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 872,
               "points_gender": 966,
               "points_category": 910,
@@ -1379,11 +1570,15 @@
           "club": "",
           "races_completed": 3,
           "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 934.0,
           "total_points": 2802,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 911,
             "points_gender": 993,
             "points_category": 911,
@@ -1395,6 +1590,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 911,
               "points_gender": 993,
               "points_category": 911,
@@ -1405,6 +1601,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 767,
               "points_gender": 950,
               "points_category": 767,
@@ -1415,6 +1612,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 818,
               "points_gender": 859,
               "points_category": 841,
@@ -1431,11 +1629,15 @@
           "club": "TYNE TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 915.5,
           "total_points": 1831,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 857,
             "points_gender": 934,
             "points_category": 899,
@@ -1447,6 +1649,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 857,
               "points_gender": 934,
               "points_category": 899,
@@ -1457,6 +1660,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 769,
               "points_gender": 897,
               "points_category": 897,
@@ -1473,11 +1677,15 @@
           "club": "HARTLEPOOL TRIATHLETES",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 908.0,
           "total_points": 1816,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 861,
             "points_gender": 938,
             "points_category": 903,
@@ -1489,6 +1697,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 861,
               "points_gender": 938,
               "points_category": 903,
@@ -1499,6 +1708,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 761,
               "points_gender": 878,
               "points_category": 832,
@@ -1515,11 +1725,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 876.0,
           "total_points": 1752,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 868,
             "points_gender": 946,
             "points_category": 980,
@@ -1531,6 +1745,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 868,
               "points_gender": 946,
               "points_category": 980,
@@ -1541,6 +1756,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 768,
               "points_gender": 806,
               "points_category": 924,
@@ -1557,11 +1773,15 @@
           "club": "TYNE TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 863.5,
           "total_points": 1727,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 821,
             "points_gender": 894,
             "points_category": 821,
@@ -1573,6 +1793,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 821,
               "points_gender": 894,
               "points_category": 821,
@@ -1583,6 +1804,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 714,
               "points_gender": 833,
               "points_category": 880,
@@ -1599,11 +1821,15 @@
           "club": "PONTELAND TRI",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 860.0,
           "total_points": 1720,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 811,
             "points_gender": 883,
             "points_category": 811,
@@ -1615,6 +1841,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 811,
               "points_gender": 883,
               "points_category": 811,
@@ -1625,6 +1852,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 725,
               "points_gender": 837,
               "points_category": 725,
@@ -1641,11 +1869,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 858.5,
           "total_points": 1717,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 805,
             "points_gender": 878,
             "points_category": 805,
@@ -1657,6 +1889,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 805,
               "points_gender": 878,
               "points_category": 805,
@@ -1667,6 +1900,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 677,
               "points_gender": 839,
               "points_category": 677,
@@ -1683,11 +1917,15 @@
           "club": "CASTLE TRI",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 855.0,
           "total_points": 1710,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 790,
             "points_gender": 861,
             "points_category": 790,
@@ -1699,6 +1937,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 790,
               "points_gender": 861,
               "points_category": 790,
@@ -1709,6 +1948,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 736,
               "points_gender": 849,
               "points_category": 736,
@@ -1725,11 +1965,15 @@
           "club": "CASTLE TRI",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 776.0,
           "total_points": 1552,
           "best_result": {
             "race_id": "ponteland_2025_triathlon_sprint",
             "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 677,
             "points_gender": 782,
             "points_category": 740,
@@ -1741,6 +1985,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 677,
               "points_gender": 782,
               "points_category": 740,
@@ -1751,6 +1996,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 695,
               "points_gender": 770,
               "points_category": 726,
@@ -1767,11 +2013,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 764.0,
           "total_points": 1528,
           "best_result": {
             "race_id": "teesdale_2025_triathlon_sprint",
             "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 618,
             "points_gender": 765,
             "points_category": 696,
@@ -1783,6 +2033,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 618,
               "points_gender": 765,
               "points_category": 696,
@@ -1793,6 +2044,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 688,
               "points_gender": 763,
               "points_category": 718,
@@ -1809,11 +2061,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 761.5,
           "total_points": 1523,
           "best_result": {
             "race_id": "ponteland_2025_triathlon_sprint",
             "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 670,
             "points_gender": 773,
             "points_category": 670,
@@ -1825,6 +2081,7 @@
             {
               "race_id": "ponteland_2025_triathlon_sprint",
               "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 670,
               "points_gender": 773,
               "points_category": 670,
@@ -1835,6 +2092,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 606,
               "points_gender": 750,
               "points_category": 606,
@@ -1851,11 +2109,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 742.0,
           "total_points": 1484,
           "best_result": {
             "race_id": "coquet_2025_triathlon_sprint",
             "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 655,
             "points_gender": 765,
             "points_category": 765,
@@ -1867,6 +2129,7 @@
             {
               "race_id": "coquet_2025_triathlon_sprint",
               "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 655,
               "points_gender": 765,
               "points_category": 765,
@@ -1877,6 +2140,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 649,
               "points_gender": 719,
               "points_category": 677,
@@ -1893,11 +2157,15 @@
           "club": "REDCAR TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 708.5,
           "total_points": 1417,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_sprint",
             "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 696,
             "points_gender": 759,
             "points_category": 730,
@@ -1909,6 +2177,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_sprint",
               "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 696,
               "points_gender": 759,
               "points_category": 730,
@@ -1919,6 +2188,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 627,
               "points_gender": 658,
               "points_category": 641,
@@ -1935,11 +2205,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 701.5,
           "total_points": 1403,
           "best_result": {
             "race_id": "teesdale_2025_triathlon_sprint",
             "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 594,
             "points_gender": 736,
             "points_category": 669,
@@ -1951,6 +2225,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 594,
               "points_gender": 736,
               "points_category": 669,
@@ -1961,6 +2236,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 636,
               "points_gender": 667,
               "points_category": 650,
@@ -1977,11 +2253,15 @@
           "club": "CLEVELAND TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 669.0,
           "total_points": 1338,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 636,
             "points_gender": 705,
             "points_category": 636,
@@ -1993,6 +2273,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 636,
               "points_gender": 705,
               "points_category": 636,
@@ -2003,6 +2284,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 603,
               "points_gender": 633,
               "points_category": 620,
@@ -2019,11 +2301,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 608.5,
           "total_points": 1217,
           "best_result": {
             "race_id": "teesdale_2025_triathlon_sprint",
             "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 524,
             "points_gender": 649,
             "points_category": 691,
@@ -2035,6 +2321,7 @@
             {
               "race_id": "teesdale_2025_triathlon_sprint",
               "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 524,
               "points_gender": 649,
               "points_category": 691,
@@ -2045,6 +2332,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 541,
               "points_gender": 568,
               "points_category": 651,
@@ -2061,11 +2349,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 556.5,
           "total_points": 1113,
           "best_result": {
             "race_id": "biglime_2025_triathlon_sprint",
             "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 525,
             "points_gender": 582,
             "points_category": 560,
@@ -2077,6 +2369,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 525,
               "points_gender": 582,
               "points_category": 560,
@@ -2087,6 +2380,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 506,
               "points_gender": 531,
               "points_category": 506,
@@ -2103,11 +2397,15 @@
           "club": "CLEVELAND TRIATHLON CLUB",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
           "avg_top_n": 481.0,
           "total_points": 962,
           "best_result": {
             "race_id": "ellerton_2025_triathlon_sprint",
             "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
             "points_overall": 459,
             "points_gender": 482,
             "points_category": 619,
@@ -2119,6 +2417,7 @@
             {
               "race_id": "ellerton_2025_triathlon_sprint",
               "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 459,
               "points_gender": 482,
               "points_category": 619,
@@ -2129,6 +2428,7 @@
             {
               "race_id": "biglime_2025_triathlon_sprint",
               "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
               "points_overall": 433,
               "points_gender": 480,
               "points_category": 621,
@@ -2157,11 +2457,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "standard"
+          ],
           "avg_top_n": 827.0,
           "total_points": 1654,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_standard",
             "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
             "points_overall": 852,
             "points_gender": 852,
             "points_category": 852,
@@ -2173,6 +2477,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_standard",
               "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
               "points_overall": 852,
               "points_gender": 852,
               "points_category": 852,
@@ -2183,6 +2488,7 @@
             {
               "race_id": "biglime_2025_triathlon_standard",
               "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
               "points_overall": 802,
               "points_gender": 802,
               "points_category": 802,
@@ -2199,11 +2505,15 @@
           "club": "",
           "races_completed": 2,
           "races_counted": 2,
+          "distances_raced": [
+            "standard"
+          ],
           "avg_top_n": 791.0,
           "total_points": 1582,
           "best_result": {
             "race_id": "woodhorn_2025_triathlon_standard",
             "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
             "points_overall": 799,
             "points_gender": 799,
             "points_category": 799,
@@ -2215,6 +2525,7 @@
             {
               "race_id": "woodhorn_2025_triathlon_standard",
               "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
               "points_overall": 799,
               "points_gender": 799,
               "points_category": 799,
@@ -2225,6 +2536,7 @@
             {
               "race_id": "biglime_2025_triathlon_standard",
               "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
               "points_overall": 783,
               "points_gender": 783,
               "points_category": 783,
@@ -2317,6 +2629,3956 @@
         "min_races": 2,
         "count_best_n": 3,
         "method": "average_of_best_n"
+      }
+    },
+    "triathlon_all_male": {
+      "discipline": "triathlon",
+      "distance": "all",
+      "gender": "Male",
+      "table": [
+        {
+          "athlete_id": "ath_0240",
+          "name": "Graham Crammond",
+          "club": "TOTAL TRI TRAINING",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 1022.5,
+          "total_points": 2045,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 1039,
+            "points_gender": 1039,
+            "points_category": 1039,
+            "time_seconds": 7631.0,
+            "position": 1,
+            "gender_position": 1
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 1039,
+              "points_gender": 1039,
+              "points_category": 1039,
+              "time_seconds": 7631.0,
+              "position": 1,
+              "gender_position": 1
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 1006,
+              "points_gender": 1006,
+              "points_category": 1006,
+              "time_seconds": 3554.0,
+              "position": 1,
+              "gender_position": 1
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "athlete_id": "ath_0004",
+          "name": "Colin Welsh",
+          "club": "",
+          "races_completed": 4,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 951.3,
+          "total_points": 3731,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 1026,
+            "points_gender": 1026,
+            "points_category": 1026,
+            "time_seconds": 4823.0,
+            "position": 19,
+            "gender_position": 19
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 1026,
+              "points_gender": 1026,
+              "points_category": 1026,
+              "time_seconds": 4823.0,
+              "position": 19,
+              "gender_position": 19
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 923,
+              "points_gender": 923,
+              "points_category": 923,
+              "time_seconds": 4037.0,
+              "position": 4,
+              "gender_position": 4
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 905,
+              "points_gender": 905,
+              "points_category": 905,
+              "time_seconds": 3833.0,
+              "position": 3,
+              "gender_position": 3
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "athlete_id": "ath_0139",
+          "name": "Stephen Knight",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 945.5,
+          "total_points": 1891,
+          "best_result": {
+            "race_id": "ponteland_2025_triathlon_sprint",
+            "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 950,
+            "points_gender": 950,
+            "points_category": 950,
+            "time_seconds": 3652.0,
+            "position": 1,
+            "gender_position": 1
+          },
+          "top_n_races": [
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 950,
+              "points_gender": 950,
+              "points_category": 950,
+              "time_seconds": 3652.0,
+              "position": 1,
+              "gender_position": 1
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 941,
+              "points_gender": 941,
+              "points_category": 961,
+              "time_seconds": 7338.0,
+              "position": 2,
+              "gender_position": 2
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "athlete_id": "ath_0008",
+          "name": "Steven Johnson",
+          "club": "CLEVELAND TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 926.5,
+          "total_points": 1853,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 964,
+            "points_gender": 964,
+            "points_category": 968,
+            "time_seconds": 5137.0,
+            "position": 53,
+            "gender_position": 51
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 964,
+              "points_gender": 964,
+              "points_category": 968,
+              "time_seconds": 5137.0,
+              "position": 53,
+              "gender_position": 51
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 889,
+              "points_gender": 889,
+              "points_category": 948,
+              "time_seconds": 4193.0,
+              "position": 8,
+              "gender_position": 8
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "athlete_id": "ath_0003",
+          "name": "Stuart Wright",
+          "club": "REDCAR TRIATHLON CLUB",
+          "races_completed": 3,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 917.0,
+          "total_points": 2751,
+          "best_result": {
+            "race_id": "ellerton_2025_triathlon_sprint",
+            "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 926,
+            "points_gender": 926,
+            "points_category": 952,
+            "time_seconds": 4344.0,
+            "position": 3,
+            "gender_position": 3
+          },
+          "top_n_races": [
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 926,
+              "points_gender": 926,
+              "points_category": 952,
+              "time_seconds": 4344.0,
+              "position": 3,
+              "gender_position": 3
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 925,
+              "points_gender": 925,
+              "points_category": 925,
+              "time_seconds": 4030.0,
+              "position": 3,
+              "gender_position": 3
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 900,
+              "points_gender": 900,
+              "points_category": 900,
+              "time_seconds": 3857.0,
+              "position": 4,
+              "gender_position": 4
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "athlete_id": "ath_0141",
+          "name": "James Potter",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 899.0,
+          "total_points": 1798,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 907,
+            "points_gender": 907,
+            "points_category": 907,
+            "time_seconds": 3944.0,
+            "position": 2,
+            "gender_position": 2
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 907,
+              "points_gender": 907,
+              "points_category": 907,
+              "time_seconds": 3944.0,
+              "position": 2,
+              "gender_position": 2
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 891,
+              "points_gender": 891,
+              "points_category": 891,
+              "time_seconds": 7743.0,
+              "position": 4,
+              "gender_position": 4
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "athlete_id": "ath_0005",
+          "name": "Mark Head",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 895.0,
+          "total_points": 1790,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 920,
+            "points_gender": 920,
+            "points_category": 961,
+            "time_seconds": 4049.0,
+            "position": 5,
+            "gender_position": 5
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 920,
+              "points_gender": 920,
+              "points_category": 961,
+              "time_seconds": 4049.0,
+              "position": 5,
+              "gender_position": 5
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 870,
+              "points_gender": 870,
+              "points_category": 980,
+              "time_seconds": 4732.0,
+              "position": 3,
+              "gender_position": 3
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "athlete_id": "ath_0006",
+          "name": "Eoin Carroll",
+          "club": "CLEVELAND TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 894.0,
+          "total_points": 1788,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 905,
+            "points_gender": 905,
+            "points_category": 966,
+            "time_seconds": 4117.0,
+            "position": 6,
+            "gender_position": 6
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 905,
+              "points_gender": 905,
+              "points_category": 966,
+              "time_seconds": 4117.0,
+              "position": 6,
+              "gender_position": 6
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 883,
+              "points_gender": 883,
+              "points_category": 883,
+              "time_seconds": 4554.0,
+              "position": 6,
+              "gender_position": 5
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "athlete_id": "ath_0245",
+          "name": "Andrew Sedgwick",
+          "club": "AYCLIFFE TRI CLUB",
+          "races_completed": 3,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 888.3,
+          "total_points": 2665,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 949,
+            "points_gender": 949,
+            "points_category": 995,
+            "time_seconds": 5215.0,
+            "position": 63,
+            "gender_position": 61
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 949,
+              "points_gender": 949,
+              "points_category": 995,
+              "time_seconds": 5215.0,
+              "position": 63,
+              "gender_position": 61
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 869,
+              "points_gender": 869,
+              "points_category": 950,
+              "time_seconds": 3993.0,
+              "position": 7,
+              "gender_position": 7
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 847,
+              "points_gender": 847,
+              "points_category": 983,
+              "time_seconds": 4223.0,
+              "position": 7,
+              "gender_position": 6
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "athlete_id": "ath_0019",
+          "name": "Jon Houghton",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 874.0,
+          "total_points": 1748,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 927,
+            "points_gender": 927,
+            "points_category": 972,
+            "time_seconds": 5343.0,
+            "position": 78,
+            "gender_position": 74
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 927,
+              "points_gender": 927,
+              "points_category": 972,
+              "time_seconds": 5343.0,
+              "position": 78,
+              "gender_position": 74
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 821,
+              "points_gender": 821,
+              "points_category": 857,
+              "time_seconds": 4538.0,
+              "position": 19,
+              "gender_position": 16
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "athlete_id": "ath_0242",
+          "name": "Jamie Tyerman",
+          "club": "VECTOR RACING",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 873.5,
+          "total_points": 1747,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 875,
+            "points_gender": 875,
+            "points_category": 981,
+            "time_seconds": 4086.0,
+            "position": 4,
+            "gender_position": 4
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 875,
+              "points_gender": 875,
+              "points_category": 981,
+              "time_seconds": 4086.0,
+              "position": 4,
+              "gender_position": 4
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 872,
+              "points_gender": 872,
+              "points_category": 872,
+              "time_seconds": 3979.0,
+              "position": 6,
+              "gender_position": 6
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "athlete_id": "ath_0508",
+          "name": "Marc Flanagan",
+          "club": "NE31 TRI CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 865.5,
+          "total_points": 1731,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 874,
+            "points_gender": 874,
+            "points_category": 998,
+            "time_seconds": 9070.0,
+            "position": 9,
+            "gender_position": 8
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 874,
+              "points_gender": 874,
+              "points_category": 998,
+              "time_seconds": 9070.0,
+              "position": 9,
+              "gender_position": 8
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 857,
+              "points_gender": 857,
+              "points_category": 857,
+              "time_seconds": 4048.0,
+              "position": 11,
+              "gender_position": 11
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "athlete_id": "ath_0014",
+          "name": "Chris Hounslow",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 861.5,
+          "total_points": 1723,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 890,
+            "points_gender": 890,
+            "points_category": 894,
+            "time_seconds": 5561.0,
+            "position": 106,
+            "gender_position": 91
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 890,
+              "points_gender": 890,
+              "points_category": 894,
+              "time_seconds": 5561.0,
+              "position": 106,
+              "gender_position": 91
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 833,
+              "points_gender": 833,
+              "points_category": 889,
+              "time_seconds": 4474.0,
+              "position": 14,
+              "gender_position": 12
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "athlete_id": "ath_0147",
+          "name": "Dan Venner",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 840.0,
+          "total_points": 1680,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_standard",
+            "race_name": "Big Lime Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 843,
+            "points_gender": 843,
+            "points_category": 961,
+            "time_seconds": 8191.0,
+            "position": 10,
+            "gender_position": 10
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 843,
+              "points_gender": 843,
+              "points_category": 961,
+              "time_seconds": 8191.0,
+              "position": 10,
+              "gender_position": 10
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 837,
+              "points_gender": 837,
+              "points_category": 942,
+              "time_seconds": 4922.0,
+              "position": 9,
+              "gender_position": 9
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "athlete_id": "ath_0653",
+          "name": "Peter Shaw",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 837.0,
+          "total_points": 1674,
+          "best_result": {
+            "race_id": "teesdale_2025_triathlon_sprint",
+            "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 839,
+            "points_gender": 839,
+            "points_category": 945,
+            "time_seconds": 4907.0,
+            "position": 8,
+            "gender_position": 8
+          },
+          "top_n_races": [
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 839,
+              "points_gender": 839,
+              "points_category": 945,
+              "time_seconds": 4907.0,
+              "position": 8,
+              "gender_position": 8
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 835,
+              "points_gender": 835,
+              "points_category": 942,
+              "time_seconds": 17613.0,
+              "position": 15,
+              "gender_position": null
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "athlete_id": "ath_0018",
+          "name": "Mark Robinson",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 834.0,
+          "total_points": 1668,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 845,
+            "points_gender": 845,
+            "points_category": 1039,
+            "time_seconds": 9388.0,
+            "position": 15,
+            "gender_position": 14
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 845,
+              "points_gender": 845,
+              "points_category": 1039,
+              "time_seconds": 9388.0,
+              "position": 15,
+              "gender_position": 14
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 823,
+              "points_gender": 823,
+              "points_category": 858,
+              "time_seconds": 4531.0,
+              "position": 18,
+              "gender_position": 15
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "athlete_id": "ath_0156",
+          "name": "Mark Derry",
+          "club": "",
+          "races_completed": 4,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint",
+            "middle",
+            "standard"
+          ],
+          "avg_top_n": 826.7,
+          "total_points": 3282,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 852,
+            "points_gender": 852,
+            "points_category": 852,
+            "time_seconds": 9308.0,
+            "position": 13,
+            "gender_position": 12
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 852,
+              "points_gender": 852,
+              "points_category": 852,
+              "time_seconds": 9308.0,
+              "position": 13,
+              "gender_position": 12
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 824,
+              "points_gender": 824,
+              "points_category": 929,
+              "time_seconds": 4211.0,
+              "position": 17,
+              "gender_position": 17
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 804,
+              "points_gender": 804,
+              "points_category": 880,
+              "time_seconds": 18293.0,
+              "position": 29,
+              "gender_position": null
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "athlete_id": "ath_0251",
+          "name": "Graham Tye",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 822.0,
+          "total_points": 1644,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 831,
+            "points_gender": 831,
+            "points_category": 1023,
+            "time_seconds": 9538.0,
+            "position": 21,
+            "gender_position": 20
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 831,
+              "points_gender": 831,
+              "points_category": 1023,
+              "time_seconds": 9538.0,
+              "position": 21,
+              "gender_position": 20
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 813,
+              "points_gender": 813,
+              "points_category": 1006,
+              "time_seconds": 4395.0,
+              "position": 13,
+              "gender_position": 11
+            }
+          ],
+          "rank": 18
+        },
+        {
+          "athlete_id": "ath_0308",
+          "name": "Russell Smith",
+          "club": "DARLINGTON TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 810.0,
+          "total_points": 1620,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 841,
+            "points_gender": 841,
+            "points_category": 949,
+            "time_seconds": 5890.0,
+            "position": 149,
+            "gender_position": 117
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 841,
+              "points_gender": 841,
+              "points_category": 949,
+              "time_seconds": 5890.0,
+              "position": 149,
+              "gender_position": 117
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 779,
+              "points_gender": 779,
+              "points_category": 937,
+              "time_seconds": 5165.0,
+              "position": 20,
+              "gender_position": 15
+            }
+          ],
+          "rank": 19
+        },
+        {
+          "athlete_id": "ath_0013",
+          "name": "Jamie Simmons",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 806.0,
+          "total_points": 1612,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 834,
+            "points_gender": 834,
+            "points_category": 834,
+            "time_seconds": 4470.0,
+            "position": 13,
+            "gender_position": 11
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 834,
+              "points_gender": 834,
+              "points_category": 834,
+              "time_seconds": 4470.0,
+              "position": 13,
+              "gender_position": 11
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 778,
+              "points_gender": 778,
+              "points_category": 804,
+              "time_seconds": 18907.0,
+              "position": 39,
+              "gender_position": null
+            }
+          ],
+          "rank": 20
+        },
+        {
+          "athlete_id": "ath_0521",
+          "name": "Matt Hardy",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 802.0,
+          "total_points": 1604,
+          "best_result": {
+            "race_id": "ponteland_2025_triathlon_sprint",
+            "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 806,
+            "points_gender": 806,
+            "points_category": 806,
+            "time_seconds": 4302.0,
+            "position": 25,
+            "gender_position": 23
+          },
+          "top_n_races": [
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 806,
+              "points_gender": 806,
+              "points_category": 806,
+              "time_seconds": 4302.0,
+              "position": 25,
+              "gender_position": 23
+            },
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 798,
+              "points_gender": 798,
+              "points_category": 911,
+              "time_seconds": 9935.0,
+              "position": 25,
+              "gender_position": 24
+            }
+          ],
+          "rank": 21
+        },
+        {
+          "athlete_id": "ath_0258",
+          "name": "Iason Tsoukarakis",
+          "club": "DURHAM TRIATHLON CLUB",
+          "races_completed": 3,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 799.7,
+          "total_points": 2399,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 880,
+            "points_gender": 880,
+            "points_category": 880,
+            "time_seconds": 5623.0,
+            "position": 118,
+            "gender_position": 100
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 880,
+              "points_gender": 880,
+              "points_category": 880,
+              "time_seconds": 5623.0,
+              "position": 118,
+              "gender_position": 100
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 774,
+              "points_gender": 774,
+              "points_category": 868,
+              "time_seconds": 4618.0,
+              "position": 21,
+              "gender_position": 18
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 745,
+              "points_gender": 745,
+              "points_category": 766,
+              "time_seconds": 5399.0,
+              "position": 26,
+              "gender_position": 19
+            }
+          ],
+          "rank": 22
+        },
+        {
+          "athlete_id": "ath_0041",
+          "name": "Andrew Sedgwick",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 796.0,
+          "total_points": 1592,
+          "best_result": {
+            "race_id": "teesdale_2025_triathlon_sprint",
+            "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 843,
+            "points_gender": 843,
+            "points_category": 949,
+            "time_seconds": 4886.0,
+            "position": 7,
+            "gender_position": 7
+          },
+          "top_n_races": [
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 843,
+              "points_gender": 843,
+              "points_category": 949,
+              "time_seconds": 4886.0,
+              "position": 7,
+              "gender_position": 7
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 749,
+              "points_gender": 749,
+              "points_category": 781,
+              "time_seconds": 4979.0,
+              "position": 41,
+              "gender_position": 37
+            }
+          ],
+          "rank": 23
+        },
+        {
+          "athlete_id": "ath_0035",
+          "name": "Steven Pollock",
+          "club": "",
+          "races_completed": 3,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 795.7,
+          "total_points": 2387,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 812,
+            "points_gender": 812,
+            "points_category": 812,
+            "time_seconds": 4404.0,
+            "position": 15,
+            "gender_position": 13
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 812,
+              "points_gender": 812,
+              "points_category": 812,
+              "time_seconds": 4404.0,
+              "position": 15,
+              "gender_position": 13
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 806,
+              "points_gender": 806,
+              "points_category": 806,
+              "time_seconds": 4994.0,
+              "position": 14,
+              "gender_position": 11
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 769,
+              "points_gender": 769,
+              "points_category": 821,
+              "time_seconds": 4844.0,
+              "position": 35,
+              "gender_position": 32
+            }
+          ],
+          "rank": 24
+        },
+        {
+          "athlete_id": "ath_0161",
+          "name": "Justin Parry",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "standard"
+          ],
+          "avg_top_n": 791.0,
+          "total_points": 1582,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 799,
+            "points_gender": 799,
+            "points_category": 799,
+            "time_seconds": 9922.0,
+            "position": 24,
+            "gender_position": 23
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 799,
+              "points_gender": 799,
+              "points_category": 799,
+              "time_seconds": 9922.0,
+              "position": 24,
+              "gender_position": 23
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 783,
+              "points_gender": 783,
+              "points_category": 783,
+              "time_seconds": 8813.0,
+              "position": 24,
+              "gender_position": 20
+            }
+          ],
+          "rank": 25
+        },
+        {
+          "athlete_id": "ath_0022",
+          "name": "Justin Emmerson",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 786.0,
+          "total_points": 1572,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 810,
+            "points_gender": 810,
+            "points_category": 845,
+            "time_seconds": 4603.0,
+            "position": 22,
+            "gender_position": 19
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 810,
+              "points_gender": 810,
+              "points_category": 845,
+              "time_seconds": 4603.0,
+              "position": 22,
+              "gender_position": 19
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 762,
+              "points_gender": 762,
+              "points_category": 860,
+              "time_seconds": 19290.0,
+              "position": 49,
+              "gender_position": null
+            }
+          ],
+          "rank": 26
+        },
+        {
+          "athlete_id": "ath_0162",
+          "name": "Chris Swindells",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "middle",
+            "standard"
+          ],
+          "avg_top_n": 773.0,
+          "total_points": 1546,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_standard",
+            "race_name": "Big Lime Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 780,
+            "points_gender": 780,
+            "points_category": 780,
+            "time_seconds": 8849.0,
+            "position": 25,
+            "gender_position": 21
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 780,
+              "points_gender": 780,
+              "points_category": 780,
+              "time_seconds": 8849.0,
+              "position": 25,
+              "gender_position": 21
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 766,
+              "points_gender": 766,
+              "points_category": 815,
+              "time_seconds": 19204.0,
+              "position": 47,
+              "gender_position": null
+            }
+          ],
+          "rank": 27
+        },
+        {
+          "athlete_id": "ath_0021",
+          "name": "Christopher Nicholas",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 759.5,
+          "total_points": 1519,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 812,
+            "points_gender": 812,
+            "points_category": 867,
+            "time_seconds": 4587.0,
+            "position": 21,
+            "gender_position": 18
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 812,
+              "points_gender": 812,
+              "points_category": 867,
+              "time_seconds": 4587.0,
+              "position": 21,
+              "gender_position": 18
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 707,
+              "points_gender": 707,
+              "points_category": 774,
+              "time_seconds": 20801.0,
+              "position": 87,
+              "gender_position": null
+            }
+          ],
+          "rank": 28
+        },
+        {
+          "athlete_id": "ath_0559",
+          "name": "Terry Jackson",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 759.0,
+          "total_points": 1518,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 819,
+            "points_gender": 819,
+            "points_category": 822,
+            "time_seconds": 6048.0,
+            "position": 167,
+            "gender_position": 128
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 819,
+              "points_gender": 819,
+              "points_category": 822,
+              "time_seconds": 6048.0,
+              "position": 167,
+              "gender_position": 128
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 699,
+              "points_gender": 699,
+              "points_category": 787,
+              "time_seconds": 4966.0,
+              "position": 67,
+              "gender_position": 46
+            }
+          ],
+          "rank": 29
+        },
+        {
+          "athlete_id": "ath_0265",
+          "name": "James Gilbert",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 749.0,
+          "total_points": 1498,
+          "best_result": {
+            "race_id": "ponteland_2025_triathlon_sprint",
+            "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 766,
+            "points_gender": 766,
+            "points_category": 864,
+            "time_seconds": 4528.0,
+            "position": 38,
+            "gender_position": 32
+          },
+          "top_n_races": [
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 766,
+              "points_gender": 766,
+              "points_category": 864,
+              "time_seconds": 4528.0,
+              "position": 38,
+              "gender_position": 32
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 732,
+              "points_gender": 732,
+              "points_category": 732,
+              "time_seconds": 4887.0,
+              "position": 29,
+              "gender_position": 22
+            }
+          ],
+          "rank": 30
+        },
+        {
+          "athlete_id": "ath_0680",
+          "name": "Steven Kell",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 747.5,
+          "total_points": 1495,
+          "best_result": {
+            "race_id": "steelman_2025_triathlon_middle",
+            "race_name": "Steelman Triathlon 2025 - Middle",
+            "distance": "middle",
+            "points_overall": 770,
+            "points_gender": 770,
+            "points_category": 843,
+            "time_seconds": 19091.0,
+            "position": 45,
+            "gender_position": null
+          },
+          "top_n_races": [
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 770,
+              "points_gender": 770,
+              "points_category": 843,
+              "time_seconds": 19091.0,
+              "position": 45,
+              "gender_position": null
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 725,
+              "points_gender": 725,
+              "points_category": 828,
+              "time_seconds": 5683.0,
+              "position": 20,
+              "gender_position": 16
+            }
+          ],
+          "rank": 31
+        },
+        {
+          "athlete_id": "ath_0032",
+          "name": "Toni Stuckey",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 742.0,
+          "total_points": 1484,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 779,
+            "points_gender": 779,
+            "points_category": 779,
+            "time_seconds": 4785.0,
+            "position": 32,
+            "gender_position": 29
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 779,
+              "points_gender": 779,
+              "points_category": 779,
+              "time_seconds": 4785.0,
+              "position": 32,
+              "gender_position": 29
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 705,
+              "points_gender": 705,
+              "points_category": 817,
+              "time_seconds": 20872.0,
+              "position": 88,
+              "gender_position": null
+            }
+          ],
+          "rank": 32
+        },
+        {
+          "athlete_id": "ath_0037",
+          "name": "Samuel Clark",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 738.5,
+          "total_points": 1477,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 760,
+            "points_gender": 760,
+            "points_category": 760,
+            "time_seconds": 4902.0,
+            "position": 37,
+            "gender_position": 34
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 760,
+              "points_gender": 760,
+              "points_category": 760,
+              "time_seconds": 4902.0,
+              "position": 37,
+              "gender_position": 34
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 717,
+              "points_gender": 717,
+              "points_category": 717,
+              "time_seconds": 5745.0,
+              "position": 23,
+              "gender_position": 19
+            }
+          ],
+          "rank": 33
+        },
+        {
+          "athlete_id": "ath_0333",
+          "name": "David Corner",
+          "club": "CLEVELAND TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 729.5,
+          "total_points": 1459,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 774,
+            "points_gender": 774,
+            "points_category": 874,
+            "time_seconds": 6397.0,
+            "position": 204,
+            "gender_position": 146
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 774,
+              "points_gender": 774,
+              "points_category": 874,
+              "time_seconds": 6397.0,
+              "position": 204,
+              "gender_position": 146
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 685,
+              "points_gender": 685,
+              "points_category": 824,
+              "time_seconds": 5873.0,
+              "position": 46,
+              "gender_position": 31
+            }
+          ],
+          "rank": 34
+        },
+        {
+          "athlete_id": "ath_0029",
+          "name": "Graham Currie",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 727.5,
+          "total_points": 1455,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 787,
+            "points_gender": 787,
+            "points_category": 966,
+            "time_seconds": 4734.0,
+            "position": 29,
+            "gender_position": 26
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 787,
+              "points_gender": 787,
+              "points_category": 966,
+              "time_seconds": 4734.0,
+              "position": 29,
+              "gender_position": 26
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 668,
+              "points_gender": 668,
+              "points_category": 881,
+              "time_seconds": 6165.0,
+              "position": 40,
+              "gender_position": 29
+            }
+          ],
+          "rank": 35
+        },
+        {
+          "athlete_id": "ath_0690",
+          "name": "Mark Payne",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 723.5,
+          "total_points": 1447,
+          "best_result": {
+            "race_id": "steelman_2025_triathlon_middle",
+            "race_name": "Steelman Triathlon 2025 - Middle",
+            "distance": "middle",
+            "points_overall": 750,
+            "points_gender": 750,
+            "points_category": 834,
+            "time_seconds": 19601.0,
+            "position": 57,
+            "gender_position": null
+          },
+          "top_n_races": [
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 750,
+              "points_gender": 750,
+              "points_category": 834,
+              "time_seconds": 19601.0,
+              "position": 57,
+              "gender_position": null
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 697,
+              "points_gender": 697,
+              "points_category": 785,
+              "time_seconds": 5911.0,
+              "position": 30,
+              "gender_position": 23
+            }
+          ],
+          "rank": 36
+        },
+        {
+          "athlete_id": "ath_0270",
+          "name": "Mark Philipp Morgan",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 719.0,
+          "total_points": 1438,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 726,
+            "points_gender": 726,
+            "points_category": 829,
+            "time_seconds": 10925.0,
+            "position": 41,
+            "gender_position": 34
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 726,
+              "points_gender": 726,
+              "points_category": 829,
+              "time_seconds": 10925.0,
+              "position": 41,
+              "gender_position": 34
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 712,
+              "points_gender": 712,
+              "points_category": 798,
+              "time_seconds": 5024.0,
+              "position": 34,
+              "gender_position": 25
+            }
+          ],
+          "rank": 37
+        },
+        {
+          "athlete_id": "ath_0268",
+          "name": "Scott James Illingworth",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 717.5,
+          "total_points": 1435,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 721,
+            "points_gender": 721,
+            "points_category": 836,
+            "time_seconds": 4962.0,
+            "position": 32,
+            "gender_position": 24
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 721,
+              "points_gender": 721,
+              "points_category": 836,
+              "time_seconds": 4962.0,
+              "position": 32,
+              "gender_position": 24
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 714,
+              "points_gender": 714,
+              "points_category": 781,
+              "time_seconds": 4857.0,
+              "position": 61,
+              "gender_position": 42
+            }
+          ],
+          "rank": 38
+        },
+        {
+          "athlete_id": "ath_0065",
+          "name": "Matthew Dalby",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 666.5,
+          "total_points": 1333,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 693,
+            "points_gender": 693,
+            "points_category": 693,
+            "time_seconds": 5380.0,
+            "position": 65,
+            "gender_position": 53
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 693,
+              "points_gender": 693,
+              "points_category": 693,
+              "time_seconds": 5380.0,
+              "position": 65,
+              "gender_position": 53
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 640,
+              "points_gender": 640,
+              "points_category": 640,
+              "time_seconds": 6430.0,
+              "position": 55,
+              "gender_position": 38
+            }
+          ],
+          "rank": 39
+        },
+        {
+          "athlete_id": "ath_0402",
+          "name": "Craig Allan",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 662.0,
+          "total_points": 1324,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 702,
+            "points_gender": 702,
+            "points_category": 702,
+            "time_seconds": 7049.0,
+            "position": 247,
+            "gender_position": 170
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 702,
+              "points_gender": 702,
+              "points_category": 702,
+              "time_seconds": 7049.0,
+              "position": 247,
+              "gender_position": 170
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 622,
+              "points_gender": 622,
+              "points_category": 622,
+              "time_seconds": 5576.0,
+              "position": 111,
+              "gender_position": 69
+            }
+          ],
+          "rank": 40
+        },
+        {
+          "athlete_id": "ath_0206",
+          "name": "Trevor Kime",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 645.0,
+          "total_points": 1290,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_standard",
+            "race_name": "Big Lime Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 673,
+            "points_gender": 673,
+            "points_category": 757,
+            "time_seconds": 10255.0,
+            "position": 69,
+            "gender_position": 53
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 673,
+              "points_gender": 673,
+              "points_category": 757,
+              "time_seconds": 10255.0,
+              "position": 69,
+              "gender_position": 53
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 617,
+              "points_gender": 617,
+              "points_category": 814,
+              "time_seconds": 6674.0,
+              "position": 71,
+              "gender_position": 48
+            }
+          ],
+          "rank": 41
+        },
+        {
+          "athlete_id": "ath_0226",
+          "name": "Gareth Crinnion",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 643.0,
+          "total_points": 1286,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 672,
+            "points_gender": 672,
+            "points_category": 672,
+            "time_seconds": 5322.0,
+            "position": 46,
+            "gender_position": 32
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 672,
+              "points_gender": 672,
+              "points_category": 672,
+              "time_seconds": 5322.0,
+              "position": 46,
+              "gender_position": 32
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 614,
+              "points_gender": 614,
+              "points_category": 614,
+              "time_seconds": 11235.0,
+              "position": 89,
+              "gender_position": 69
+            }
+          ],
+          "rank": 42
+        },
+        {
+          "athlete_id": "ath_0214",
+          "name": "Adam Wells",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 638.5,
+          "total_points": 1277,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_standard",
+            "race_name": "Big Lime Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 654,
+            "points_gender": 654,
+            "points_category": 668,
+            "time_seconds": 10558.0,
+            "position": 77,
+            "gender_position": 60
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 654,
+              "points_gender": 654,
+              "points_category": 668,
+              "time_seconds": 10558.0,
+              "position": 77,
+              "gender_position": 60
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 623,
+              "points_gender": 623,
+              "points_category": 623,
+              "time_seconds": 6611.0,
+              "position": 64,
+              "gender_position": 44
+            }
+          ],
+          "rank": 43
+        },
+        {
+          "athlete_id": "ath_0082",
+          "name": "Lee Taylor",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 635.5,
+          "total_points": 1271,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 671,
+            "points_gender": 671,
+            "points_category": 716,
+            "time_seconds": 5552.0,
+            "position": 82,
+            "gender_position": 61
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 671,
+              "points_gender": 671,
+              "points_category": 716,
+              "time_seconds": 5552.0,
+              "position": 82,
+              "gender_position": 61
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 600,
+              "points_gender": 600,
+              "points_category": 685,
+              "time_seconds": 6868.0,
+              "position": 76,
+              "gender_position": 51
+            }
+          ],
+          "rank": 44
+        },
+        {
+          "athlete_id": "ath_0222",
+          "name": "Bill Ginn",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 629.0,
+          "total_points": 1258,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 632,
+            "points_gender": 632,
+            "points_category": 782,
+            "time_seconds": 5656.0,
+            "position": 56,
+            "gender_position": 37
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 632,
+              "points_gender": 632,
+              "points_category": 782,
+              "time_seconds": 5656.0,
+              "position": 56,
+              "gender_position": 37
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 626,
+              "points_gender": 626,
+              "points_category": 704,
+              "time_seconds": 11033.0,
+              "position": 85,
+              "gender_position": 67
+            }
+          ],
+          "rank": 45
+        },
+        {
+          "athlete_id": "ath_0596",
+          "name": "Arron Stoutt",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 614.0,
+          "total_points": 1228,
+          "best_result": {
+            "race_id": "ponteland_2025_triathlon_sprint",
+            "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 634,
+            "points_gender": 634,
+            "points_category": 693,
+            "time_seconds": 5474.0,
+            "position": 106,
+            "gender_position": 65
+          },
+          "top_n_races": [
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 634,
+              "points_gender": 634,
+              "points_category": 693,
+              "time_seconds": 5474.0,
+              "position": 106,
+              "gender_position": 65
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 594,
+              "points_gender": 594,
+              "points_category": 669,
+              "time_seconds": 6930.0,
+              "position": 79,
+              "gender_position": 52
+            }
+          ],
+          "rank": 46
+        },
+        {
+          "athlete_id": "ath_0219",
+          "name": "Rob Whitehead",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 612.0,
+          "total_points": 1224,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_standard",
+            "race_name": "Big Lime Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 634,
+            "points_gender": 634,
+            "points_category": 648,
+            "time_seconds": 10888.0,
+            "position": 82,
+            "gender_position": 65
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 634,
+              "points_gender": 634,
+              "points_category": 648,
+              "time_seconds": 10888.0,
+              "position": 82,
+              "gender_position": 65
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 590,
+              "points_gender": 590,
+              "points_category": 590,
+              "time_seconds": 6979.0,
+              "position": 83,
+              "gender_position": 55
+            }
+          ],
+          "rank": 47
+        },
+        {
+          "athlete_id": "ath_0114",
+          "name": "Peter Nellist",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 602.0,
+          "total_points": 1204,
+          "best_result": {
+            "race_id": "ellerton_2025_triathlon_sprint",
+            "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 607,
+            "points_gender": 607,
+            "points_category": 621,
+            "time_seconds": 6632.0,
+            "position": 64,
+            "gender_position": 38
+          },
+          "top_n_races": [
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 607,
+              "points_gender": 607,
+              "points_category": 621,
+              "time_seconds": 6632.0,
+              "position": 64,
+              "gender_position": 38
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 597,
+              "points_gender": 597,
+              "points_category": 623,
+              "time_seconds": 6239.0,
+              "position": 114,
+              "gender_position": 82
+            }
+          ],
+          "rank": 48
+        },
+        {
+          "athlete_id": "ath_0104",
+          "name": "Michael Casey",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 598.5,
+          "total_points": 1197,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 629,
+            "points_gender": 629,
+            "points_category": 901,
+            "time_seconds": 5929.0,
+            "position": 104,
+            "gender_position": 76
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 629,
+              "points_gender": 629,
+              "points_category": 901,
+              "time_seconds": 5929.0,
+              "position": 104,
+              "gender_position": 76
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 568,
+              "points_gender": 568,
+              "points_category": 898,
+              "time_seconds": 7251.0,
+              "position": 95,
+              "gender_position": 64
+            }
+          ],
+          "rank": 49
+        },
+        {
+          "athlete_id": "ath_0291",
+          "name": "Andrew Pringle",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 574.5,
+          "total_points": 1149,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 579,
+            "points_gender": 579,
+            "points_category": 716,
+            "time_seconds": 6178.0,
+            "position": 58,
+            "gender_position": 39
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 579,
+              "points_gender": 579,
+              "points_category": 716,
+              "time_seconds": 6178.0,
+              "position": 58,
+              "gender_position": 39
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 570,
+              "points_gender": 570,
+              "points_category": 748,
+              "time_seconds": 6087.0,
+              "position": 133,
+              "gender_position": 77
+            }
+          ],
+          "rank": 50
+        },
+        {
+          "athlete_id": "ath_0112",
+          "name": "Ray Palmer",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 571.0,
+          "total_points": 1142,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 605,
+            "points_gender": 605,
+            "points_category": 867,
+            "time_seconds": 6158.0,
+            "position": 112,
+            "gender_position": 81
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 605,
+              "points_gender": 605,
+              "points_category": 867,
+              "time_seconds": 6158.0,
+              "position": 112,
+              "gender_position": 81
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 537,
+              "points_gender": 537,
+              "points_category": 850,
+              "time_seconds": 7664.0,
+              "position": 107,
+              "gender_position": 72
+            }
+          ],
+          "rank": 51
+        },
+        {
+          "athlete_id": "ath_0121",
+          "name": "Noel Proctor",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 565.0,
+          "total_points": 1130,
+          "best_result": {
+            "race_id": "ellerton_2025_triathlon_sprint",
+            "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 576,
+            "points_gender": 576,
+            "points_category": 589,
+            "time_seconds": 6990.0,
+            "position": 71,
+            "gender_position": 42
+          },
+          "top_n_races": [
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 576,
+              "points_gender": 576,
+              "points_category": 589,
+              "time_seconds": 6990.0,
+              "position": 71,
+              "gender_position": 42
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 554,
+              "points_gender": 554,
+              "points_category": 578,
+              "time_seconds": 6733.0,
+              "position": 121,
+              "gender_position": 86
+            }
+          ],
+          "rank": 52
+        },
+        {
+          "athlete_id": "ath_0364",
+          "name": "Barry Pringle",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 513.0,
+          "total_points": 1026,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 536,
+            "points_gender": 536,
+            "points_category": 605,
+            "time_seconds": 9234.0,
+            "position": 273,
+            "gender_position": 180
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 536,
+              "points_gender": 536,
+              "points_category": 605,
+              "time_seconds": 9234.0,
+              "position": 273,
+              "gender_position": 180
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 490,
+              "points_gender": 490,
+              "points_category": 590,
+              "time_seconds": 8209.0,
+              "position": 81,
+              "gender_position": 44
+            }
+          ],
+          "rank": 53
+        }
+      ],
+      "scoring_rules": {
+        "min_races": 2,
+        "count_best_n": 3,
+        "method": "average_of_best_n",
+        "note": "Combined standings across all distances"
+      }
+    },
+    "triathlon_all_female": {
+      "discipline": "triathlon",
+      "distance": "all",
+      "gender": "Female",
+      "table": [
+        {
+          "athlete_id": "ath_0244",
+          "name": "Lindsay Turnbull",
+          "club": "VECTOR RACING",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 1016.0,
+          "total_points": 2032,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 941,
+            "points_gender": 1026,
+            "points_category": 987,
+            "time_seconds": 5260.0,
+            "position": 71,
+            "gender_position": 4
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 941,
+              "points_gender": 1026,
+              "points_category": 987,
+              "time_seconds": 5260.0,
+              "position": 71,
+              "gender_position": 4
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 862,
+              "points_gender": 1006,
+              "points_category": 1006,
+              "time_seconds": 4150.0,
+              "position": 6,
+              "gender_position": 1
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "athlete_id": "ath_0010",
+          "name": "Lindsay Turnbull",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 969.0,
+          "total_points": 1938,
+          "best_result": {
+            "race_id": "teesdale_2025_triathlon_sprint",
+            "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 785,
+            "points_gender": 972,
+            "points_category": 884,
+            "time_seconds": 5247.0,
+            "position": 12,
+            "gender_position": 2
+          },
+          "top_n_races": [
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 785,
+              "points_gender": 972,
+              "points_category": 884,
+              "time_seconds": 5247.0,
+              "position": 12,
+              "gender_position": 2
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 872,
+              "points_gender": 966,
+              "points_category": 910,
+              "time_seconds": 4275.0,
+              "position": 10,
+              "gender_position": 1
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "athlete_id": "ath_0153",
+          "name": "Sarah Watts",
+          "club": "",
+          "races_completed": 4,
+          "races_counted": 3,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 962.3,
+          "total_points": 3746,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 911,
+            "points_gender": 993,
+            "points_category": 911,
+            "time_seconds": 5432.0,
+            "position": 87,
+            "gender_position": 6
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 911,
+              "points_gender": 993,
+              "points_category": 911,
+              "time_seconds": 5432.0,
+              "position": 87,
+              "gender_position": 6
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 767,
+              "points_gender": 950,
+              "points_category": 767,
+              "time_seconds": 5370.0,
+              "position": 14,
+              "gender_position": 3
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 815,
+              "points_gender": 944,
+              "points_category": 832,
+              "time_seconds": 8471.0,
+              "position": 16,
+              "gender_position": 2
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "athlete_id": "ath_0149",
+          "name": "Fran Bell",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "middle",
+            "standard"
+          ],
+          "avg_top_n": 960.5,
+          "total_points": 1921,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_standard",
+            "race_name": "Big Lime Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 830,
+            "points_gender": 961,
+            "points_category": 848,
+            "time_seconds": 8319.0,
+            "position": 12,
+            "gender_position": 1
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 830,
+              "points_gender": 961,
+              "points_category": 848,
+              "time_seconds": 8319.0,
+              "position": 12,
+              "gender_position": 1
+            },
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 814,
+              "points_gender": 960,
+              "points_category": 991,
+              "time_seconds": 18068.0,
+              "position": 25,
+              "gender_position": null
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "athlete_id": "ath_0257",
+          "name": "Sarah Russell",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 924.5,
+          "total_points": 1849,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 796,
+            "points_gender": 941,
+            "points_category": 796,
+            "time_seconds": 9956.0,
+            "position": 26,
+            "gender_position": 2
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 796,
+              "points_gender": 941,
+              "points_category": 796,
+              "time_seconds": 9956.0,
+              "position": 26,
+              "gender_position": 2
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 777,
+              "points_gender": 908,
+              "points_category": 1006,
+              "time_seconds": 4599.0,
+              "position": 20,
+              "gender_position": 3
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "athlete_id": "ath_0259",
+          "name": "Arabella Pearce",
+          "club": "TYNE TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 915.5,
+          "total_points": 1831,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 857,
+            "points_gender": 934,
+            "points_category": 899,
+            "time_seconds": 5775.0,
+            "position": 136,
+            "gender_position": 27
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 857,
+              "points_gender": 934,
+              "points_category": 899,
+              "time_seconds": 5775.0,
+              "position": 136,
+              "gender_position": 27
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 769,
+              "points_gender": 897,
+              "points_category": 897,
+              "time_seconds": 4652.0,
+              "position": 22,
+              "gender_position": 4
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "athlete_id": "ath_0533",
+          "name": "Clare Farrell",
+          "club": "HARTLEPOOL TRIATHLETES",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 908.0,
+          "total_points": 1816,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 861,
+            "points_gender": 938,
+            "points_category": 903,
+            "time_seconds": 5751.0,
+            "position": 135,
+            "gender_position": 26
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 861,
+              "points_gender": 938,
+              "points_category": 903,
+              "time_seconds": 5751.0,
+              "position": 135,
+              "gender_position": 26
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 761,
+              "points_gender": 878,
+              "points_category": 832,
+              "time_seconds": 4561.0,
+              "position": 40,
+              "gender_position": 7
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "athlete_id": "ath_0311",
+          "name": "Jo Scott",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 876.0,
+          "total_points": 1752,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 868,
+            "points_gender": 946,
+            "points_category": 980,
+            "time_seconds": 5701.0,
+            "position": 128,
+            "gender_position": 22
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 868,
+              "points_gender": 946,
+              "points_category": 980,
+              "time_seconds": 5701.0,
+              "position": 128,
+              "gender_position": 22
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 768,
+              "points_gender": 806,
+              "points_category": 924,
+              "time_seconds": 5241.0,
+              "position": 23,
+              "gender_position": 6
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "athlete_id": "ath_0182",
+          "name": "Jess Mohon",
+          "club": "NORTH SHIELDS POLY",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 868.0,
+          "total_points": 1736,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 762,
+            "points_gender": 889,
+            "points_category": 939,
+            "time_seconds": 4695.0,
+            "position": 24,
+            "gender_position": 6
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 762,
+              "points_gender": 889,
+              "points_category": 939,
+              "time_seconds": 4695.0,
+              "position": 24,
+              "gender_position": 6
+            },
+            {
+              "race_id": "biglime_2025_triathlon_standard",
+              "race_name": "Big Lime Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 731,
+              "points_gender": 847,
+              "points_category": 747,
+              "time_seconds": 9444.0,
+              "position": 45,
+              "gender_position": 8
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "athlete_id": "ath_0269",
+          "name": "Amy Johnson",
+          "club": "TYNE TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 863.5,
+          "total_points": 1727,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 821,
+            "points_gender": 894,
+            "points_category": 821,
+            "time_seconds": 6033.0,
+            "position": 164,
+            "gender_position": 38
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 821,
+              "points_gender": 894,
+              "points_category": 821,
+              "time_seconds": 6033.0,
+              "position": 164,
+              "gender_position": 38
+            },
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 714,
+              "points_gender": 833,
+              "points_category": 880,
+              "time_seconds": 5010.0,
+              "position": 33,
+              "gender_position": 9
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "athlete_id": "ath_0544",
+          "name": "Andrea Simmons",
+          "club": "PONTELAND TRI",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 860.0,
+          "total_points": 1720,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 811,
+            "points_gender": 883,
+            "points_category": 811,
+            "time_seconds": 6107.0,
+            "position": 174,
+            "gender_position": 44
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 811,
+              "points_gender": 883,
+              "points_category": 811,
+              "time_seconds": 6107.0,
+              "position": 174,
+              "gender_position": 44
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 725,
+              "points_gender": 837,
+              "points_category": 725,
+              "time_seconds": 4786.0,
+              "position": 51,
+              "gender_position": 15
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "athlete_id": "ath_0782",
+          "name": "Jess Pawley",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 858.5,
+          "total_points": 1717,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 805,
+            "points_gender": 878,
+            "points_category": 805,
+            "time_seconds": 6148.0,
+            "position": 180,
+            "gender_position": 46
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 805,
+              "points_gender": 878,
+              "points_category": 805,
+              "time_seconds": 6148.0,
+              "position": 180,
+              "gender_position": 46
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 677,
+              "points_gender": 839,
+              "points_category": 677,
+              "time_seconds": 6081.0,
+              "position": 38,
+              "gender_position": 11
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "athlete_id": "ath_0541",
+          "name": "Lucy Swinton",
+          "club": "CASTLE TRI",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 855.0,
+          "total_points": 1710,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 790,
+            "points_gender": 861,
+            "points_category": 790,
+            "time_seconds": 6263.0,
+            "position": 189,
+            "gender_position": 50
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 790,
+              "points_gender": 861,
+              "points_category": 790,
+              "time_seconds": 6263.0,
+              "position": 189,
+              "gender_position": 50
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 736,
+              "points_gender": 849,
+              "points_category": 736,
+              "time_seconds": 4716.0,
+              "position": 48,
+              "gender_position": 12
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "athlete_id": "ath_0701",
+          "name": "Clare Louise Farrell",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "middle"
+          ],
+          "avg_top_n": 854.0,
+          "total_points": 1708,
+          "best_result": {
+            "race_id": "steelman_2025_triathlon_middle",
+            "race_name": "Steelman Triathlon 2025 - Middle",
+            "distance": "middle",
+            "points_overall": 728,
+            "points_gender": 859,
+            "points_category": 980,
+            "time_seconds": 20196.0,
+            "position": 68,
+            "gender_position": null
+          },
+          "top_n_races": [
+            {
+              "race_id": "steelman_2025_triathlon_middle",
+              "race_name": "Steelman Triathlon 2025 - Middle",
+              "distance": "middle",
+              "points_overall": 728,
+              "points_gender": 859,
+              "points_category": 980,
+              "time_seconds": 20196.0,
+              "position": 68,
+              "gender_position": null
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 686,
+              "points_gender": 849,
+              "points_category": 772,
+              "time_seconds": 6007.0,
+              "position": 35,
+              "gender_position": 9
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "athlete_id": "ath_0062",
+          "name": "Samantha Moss",
+          "club": "CASTLE TRI",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 776.0,
+          "total_points": 1552,
+          "best_result": {
+            "race_id": "ponteland_2025_triathlon_sprint",
+            "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 677,
+            "points_gender": 782,
+            "points_category": 740,
+            "time_seconds": 5126.0,
+            "position": 85,
+            "gender_position": 28
+          },
+          "top_n_races": [
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 677,
+              "points_gender": 782,
+              "points_category": 740,
+              "time_seconds": 5126.0,
+              "position": 85,
+              "gender_position": 28
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 695,
+              "points_gender": 770,
+              "points_category": 726,
+              "time_seconds": 5360.0,
+              "position": 62,
+              "gender_position": 11
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "athlete_id": "ath_0069",
+          "name": "Jacqui Leng",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 764.0,
+          "total_points": 1528,
+          "best_result": {
+            "race_id": "teesdale_2025_triathlon_sprint",
+            "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 618,
+            "points_gender": 765,
+            "points_category": 696,
+            "time_seconds": 6662.0,
+            "position": 69,
+            "gender_position": 22
+          },
+          "top_n_races": [
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 618,
+              "points_gender": 765,
+              "points_category": 696,
+              "time_seconds": 6662.0,
+              "position": 69,
+              "gender_position": 22
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 688,
+              "points_gender": 763,
+              "points_category": 718,
+              "time_seconds": 5414.0,
+              "position": 69,
+              "gender_position": 15
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "athlete_id": "ath_0578",
+          "name": "Ruth Houghton",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 761.5,
+          "total_points": 1523,
+          "best_result": {
+            "race_id": "ponteland_2025_triathlon_sprint",
+            "race_name": "Ponteland Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 670,
+            "points_gender": 773,
+            "points_category": 670,
+            "time_seconds": 5180.0,
+            "position": 88,
+            "gender_position": 29
+          },
+          "top_n_races": [
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 670,
+              "points_gender": 773,
+              "points_category": 670,
+              "time_seconds": 5180.0,
+              "position": 88,
+              "gender_position": 29
+            },
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 606,
+              "points_gender": 750,
+              "points_category": 606,
+              "time_seconds": 6798.0,
+              "position": 75,
+              "gender_position": 25
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "athlete_id": "ath_0601",
+          "name": "Sally Graham",
+          "club": "ONE LIFE TRIATHLON",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 752.0,
+          "total_points": 1504,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 667,
+            "points_gender": 788,
+            "points_category": 788,
+            "time_seconds": 11895.0,
+            "position": 52,
+            "gender_position": 12
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 667,
+              "points_gender": 788,
+              "points_category": 788,
+              "time_seconds": 11895.0,
+              "position": 52,
+              "gender_position": 12
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 620,
+              "points_gender": 716,
+              "points_category": 678,
+              "time_seconds": 5596.0,
+              "position": 112,
+              "gender_position": 43
+            }
+          ],
+          "rank": 18
+        },
+        {
+          "athlete_id": "ath_0091",
+          "name": "Annie Sheppard",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 742.0,
+          "total_points": 1484,
+          "best_result": {
+            "race_id": "coquet_2025_triathlon_sprint",
+            "race_name": "Coquet Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 655,
+            "points_gender": 765,
+            "points_category": 765,
+            "time_seconds": 5455.0,
+            "position": 51,
+            "gender_position": 17
+          },
+          "top_n_races": [
+            {
+              "race_id": "coquet_2025_triathlon_sprint",
+              "race_name": "Coquet Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 655,
+              "points_gender": 765,
+              "points_category": 765,
+              "time_seconds": 5455.0,
+              "position": 51,
+              "gender_position": 17
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 649,
+              "points_gender": 719,
+              "points_category": 677,
+              "time_seconds": 5743.0,
+              "position": 91,
+              "gender_position": 25
+            }
+          ],
+          "rank": 19
+        },
+        {
+          "athlete_id": "ath_0348",
+          "name": "Susan Kershaw",
+          "club": "REDCAR TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 708.5,
+          "total_points": 1417,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_sprint",
+            "race_name": "Woodhorn Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 696,
+            "points_gender": 759,
+            "points_category": 730,
+            "time_seconds": 7110.0,
+            "position": 250,
+            "gender_position": 80
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_sprint",
+              "race_name": "Woodhorn Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 696,
+              "points_gender": 759,
+              "points_category": 730,
+              "time_seconds": 7110.0,
+              "position": 250,
+              "gender_position": 80
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 627,
+              "points_gender": 658,
+              "points_category": 641,
+              "time_seconds": 6416.0,
+              "position": 61,
+              "gender_position": 25
+            }
+          ],
+          "rank": 20
+        },
+        {
+          "athlete_id": "ath_0346",
+          "name": "Alison Peevor",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 701.5,
+          "total_points": 1403,
+          "best_result": {
+            "race_id": "teesdale_2025_triathlon_sprint",
+            "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 594,
+            "points_gender": 736,
+            "points_category": 669,
+            "time_seconds": 6929.0,
+            "position": 78,
+            "gender_position": 27
+          },
+          "top_n_races": [
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 594,
+              "points_gender": 736,
+              "points_category": 669,
+              "time_seconds": 6929.0,
+              "position": 78,
+              "gender_position": 27
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 636,
+              "points_gender": 667,
+              "points_category": 650,
+              "time_seconds": 6330.0,
+              "position": 59,
+              "gender_position": 23
+            }
+          ],
+          "rank": 21
+        },
+        {
+          "athlete_id": "ath_0612",
+          "name": "Natalie Walters",
+          "club": "PONTELAND RUNNERS",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint",
+            "standard"
+          ],
+          "avg_top_n": 698.0,
+          "total_points": 1396,
+          "best_result": {
+            "race_id": "woodhorn_2025_triathlon_standard",
+            "race_name": "Woodhorn Triathlon 2025 - Standard",
+            "distance": "standard",
+            "points_overall": 596,
+            "points_gender": 705,
+            "points_category": 705,
+            "time_seconds": 13302.0,
+            "position": 61,
+            "gender_position": 16
+          },
+          "top_n_races": [
+            {
+              "race_id": "woodhorn_2025_triathlon_standard",
+              "race_name": "Woodhorn Triathlon 2025 - Standard",
+              "distance": "standard",
+              "points_overall": 596,
+              "points_gender": 705,
+              "points_category": 705,
+              "time_seconds": 13302.0,
+              "position": 61,
+              "gender_position": 16
+            },
+            {
+              "race_id": "ponteland_2025_triathlon_sprint",
+              "race_name": "Ponteland Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 599,
+              "points_gender": 691,
+              "points_category": 655,
+              "time_seconds": 5794.0,
+              "position": 123,
+              "gender_position": 52
+            }
+          ],
+          "rank": 22
+        },
+        {
+          "athlete_id": "ath_0098",
+          "name": "Emma Callaghan",
+          "club": "CLEVELAND TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 669.0,
+          "total_points": 1338,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 636,
+            "points_gender": 705,
+            "points_category": 636,
+            "time_seconds": 5861.0,
+            "position": 98,
+            "gender_position": 27
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 636,
+              "points_gender": 705,
+              "points_category": 636,
+              "time_seconds": 5861.0,
+              "position": 98,
+              "gender_position": 27
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 603,
+              "points_gender": 633,
+              "points_category": 620,
+              "time_seconds": 6673.0,
+              "position": 65,
+              "gender_position": 27
+            }
+          ],
+          "rank": 23
+        },
+        {
+          "athlete_id": "ath_0360",
+          "name": "Helen Scott",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 608.5,
+          "total_points": 1217,
+          "best_result": {
+            "race_id": "teesdale_2025_triathlon_sprint",
+            "race_name": "Teesdale Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 524,
+            "points_gender": 649,
+            "points_category": 691,
+            "time_seconds": 7855.0,
+            "position": 112,
+            "gender_position": 40
+          },
+          "top_n_races": [
+            {
+              "race_id": "teesdale_2025_triathlon_sprint",
+              "race_name": "Teesdale Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 524,
+              "points_gender": 649,
+              "points_category": 691,
+              "time_seconds": 7855.0,
+              "position": 112,
+              "gender_position": 40
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 541,
+              "points_gender": 568,
+              "points_category": 651,
+              "time_seconds": 7438.0,
+              "position": 76,
+              "gender_position": 33
+            }
+          ],
+          "rank": 24
+        },
+        {
+          "athlete_id": "ath_0126",
+          "name": "Lisa Scope",
+          "club": "",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 556.5,
+          "total_points": 1113,
+          "best_result": {
+            "race_id": "biglime_2025_triathlon_sprint",
+            "race_name": "Big Lime Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 525,
+            "points_gender": 582,
+            "points_category": 560,
+            "time_seconds": 7101.0,
+            "position": 126,
+            "gender_position": 40
+          },
+          "top_n_races": [
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 525,
+              "points_gender": 582,
+              "points_category": 560,
+              "time_seconds": 7101.0,
+              "position": 126,
+              "gender_position": 40
+            },
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 506,
+              "points_gender": 531,
+              "points_category": 506,
+              "time_seconds": 7948.0,
+              "position": 80,
+              "gender_position": 37
+            }
+          ],
+          "rank": 25
+        },
+        {
+          "athlete_id": "ath_0136",
+          "name": "Barbara Perry",
+          "club": "CLEVELAND TRIATHLON CLUB",
+          "races_completed": 2,
+          "races_counted": 2,
+          "distances_raced": [
+            "sprint"
+          ],
+          "avg_top_n": 481.0,
+          "total_points": 962,
+          "best_result": {
+            "race_id": "ellerton_2025_triathlon_sprint",
+            "race_name": "Ellerton Triathlon 2025 - Sprint",
+            "distance": "sprint",
+            "points_overall": 459,
+            "points_gender": 482,
+            "points_category": 619,
+            "time_seconds": 8759.0,
+            "position": 82,
+            "gender_position": 38
+          },
+          "top_n_races": [
+            {
+              "race_id": "ellerton_2025_triathlon_sprint",
+              "race_name": "Ellerton Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 459,
+              "points_gender": 482,
+              "points_category": 619,
+              "time_seconds": 8759.0,
+              "position": 82,
+              "gender_position": 38
+            },
+            {
+              "race_id": "biglime_2025_triathlon_sprint",
+              "race_name": "Big Lime Triathlon 2025 - Sprint",
+              "distance": "sprint",
+              "points_overall": 433,
+              "points_gender": 480,
+              "points_category": 621,
+              "time_seconds": 8601.0,
+              "position": 136,
+              "gender_position": 47
+            }
+          ],
+          "rank": 26
+        }
+      ],
+      "scoring_rules": {
+        "min_races": 2,
+        "count_best_n": 3,
+        "method": "average_of_best_n",
+        "note": "Combined standings across all distances"
+      }
+    },
+    "duathlon_all_male": {
+      "discipline": "duathlon",
+      "distance": "all",
+      "gender": "Male",
+      "table": [],
+      "scoring_rules": {
+        "min_races": 2,
+        "count_best_n": 3,
+        "method": "average_of_best_n",
+        "note": "Combined standings across all distances"
+      }
+    },
+    "duathlon_all_female": {
+      "discipline": "duathlon",
+      "distance": "all",
+      "gender": "Female",
+      "table": [],
+      "scoring_rules": {
+        "min_races": 2,
+        "count_best_n": 3,
+        "method": "average_of_best_n",
+        "note": "Combined standings across all distances"
       }
     }
   }

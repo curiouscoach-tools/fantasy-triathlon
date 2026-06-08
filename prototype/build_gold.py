@@ -813,9 +813,12 @@ def generate_standings(
 
     - Minimum races required to qualify (default 2)
     - Ranking is by average of top N races (default 3)
+    - Also generates combined "all distances" standings per discipline
     """
     # Group results by athlete and category
     athlete_results = defaultdict(lambda: defaultdict(list))
+    # Also track combined discipline results (all distances)
+    athlete_results_combined = defaultdict(lambda: defaultdict(list))
 
     for result in scored_results:
         if result.scoring.get('breakdown', {}).get('method') == 'dnf':
@@ -829,33 +832,34 @@ def generate_standings(
         athlete = athletes.get(result.athlete_id)
         gender = athlete.gender if athlete else ''
 
-        full_key = f"{category}_{gender.lower()}"
-        athlete_results[full_key][result.athlete_id].append({
+        race_result = {
             'race_id': result.race_id,
             'race_name': race_info.name,
+            'distance': race_info.distance,
             'points_overall': result.scoring.get('points_overall', 0),
             'points_gender': result.scoring.get('points_gender', 0),
             'points_category': result.scoring.get('points_category', 0),
             'time_seconds': result.performance.get('time_seconds'),
             'position': result.performance.get('overall_position'),
             'gender_position': result.performance.get('gender_position'),
-        })
+        }
+
+        # Per-distance standings
+        full_key = f"{category}_{gender.lower()}"
+        athlete_results[full_key][result.athlete_id].append(race_result)
+
+        # Combined (all distances) standings
+        combined_key = f"{race_info.discipline}_all_{gender.lower()}"
+        athlete_results_combined[combined_key][result.athlete_id].append(race_result)
 
     standings = {}
 
-    for full_key, athletes_in_category in athlete_results.items():
-        parts = full_key.rsplit('_', 1)
-        category = parts[0]
-        gender = parts[1] if len(parts) > 1 else ''
-
-        cat_parts = category.split('_')
-        discipline = cat_parts[0] if cat_parts else ''
-        distance = cat_parts[1] if len(cat_parts) > 1 else ''
-
+    def build_standings_table(athletes_in_category: dict, athletes_db: dict) -> list:
+        """Build a standings table from athlete results."""
         table = []
 
         for aid, results_list in athletes_in_category.items():
-            athlete = athletes.get(aid)
+            athlete = athletes_db.get(aid)
             if not athlete:
                 continue
 
@@ -882,12 +886,16 @@ def generate_standings(
             # Best result
             best = max(results_list, key=lambda r: r['points_gender']) if results_list else None
 
+            # Count distances for combined standings
+            distances = list(set(r.get('distance', '') for r in results_list))
+
             table.append({
                 'athlete_id': aid,
                 'name': athlete.canonical_name,
                 'club': athlete.clubs[0] if athlete.clubs else '',
                 'races_completed': total_races,
                 'races_counted': len(top_n),
+                'distances_raced': distances,
                 'avg_top_n': round(avg_top_n, 1),
                 'total_points': total_points,
                 'best_result': best,
@@ -901,6 +909,20 @@ def generate_standings(
         for i, entry in enumerate(table, 1):
             entry['rank'] = i
 
+        return table
+
+    # Per-distance standings
+    for full_key, athletes_in_category in athlete_results.items():
+        parts = full_key.rsplit('_', 1)
+        category = parts[0]
+        gender = parts[1] if len(parts) > 1 else ''
+
+        cat_parts = category.split('_')
+        discipline = cat_parts[0] if cat_parts else ''
+        distance = cat_parts[1] if len(cat_parts) > 1 else ''
+
+        table = build_standings_table(athletes_in_category, athletes)
+
         standings[full_key] = {
             'discipline': discipline,
             'distance': distance,
@@ -910,6 +932,27 @@ def generate_standings(
                 'min_races': MIN_RACES,
                 'count_best_n': COUNT_BEST_N,
                 'method': 'average_of_best_n',
+            },
+        }
+
+    # Combined (all distances) standings
+    for combined_key, athletes_in_category in athlete_results_combined.items():
+        parts = combined_key.rsplit('_', 2)  # discipline_all_gender
+        discipline = parts[0] if parts else ''
+        gender = parts[2] if len(parts) > 2 else ''
+
+        table = build_standings_table(athletes_in_category, athletes)
+
+        standings[combined_key] = {
+            'discipline': discipline,
+            'distance': 'all',
+            'gender': gender.title() if gender else 'All',
+            'table': table,
+            'scoring_rules': {
+                'min_races': MIN_RACES,
+                'count_best_n': COUNT_BEST_N,
+                'method': 'average_of_best_n',
+                'note': 'Combined standings across all distances',
             },
         }
 
