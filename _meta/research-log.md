@@ -5,6 +5,38 @@ This log tracks the evolution of research in this vault.
 
 ## Timeline
 
+## [2026-06-08] synthesise | Field strength analysis complete
+Comprehensive comparison of scoring methods documented.
+- Created [[prototype/field-strength-analysis]] comparing Flat, Size-based, Anchor-based, and Hybrid scoring
+- Key finding: flat scoring systematically rewards avoiding strong fields (Andrew Bell loses 94 pts, Stephen Knight gains 44 pts)
+- Hybrid approach recommended: use anchors when confident (15+), blend when uncertain (5-14), fall back to size when insufficient (<5)
+- Generated PDF version for committee presentation
+- Updated roadmap with validation plan
+
+## [2026-06-08] synthesise | Combined standings working
+Extended scoring engine to merge results across distances.
+- Added "All Distances" option to standings viewer
+- Triathletes can now be ranked across sprint, standard, and middle events
+- Verified percentage-of-winner scoring works across distances (spreads similar: sprint 39.5%, standard 35.3%, middle 33%)
+- Combined standings show 53 men (vs 29 sprint-only) and 26 women (vs 20 sprint-only)
+- Fixed identity resolution bug for Lindsay Turnbull (split due to inconsistent club data)
+
+## [2026-06-07] synthesise | Scoring engine fully operational
+Built complete data pipeline from CSV to interactive standings.
+- Created `build_gold.py` - transforms raw CSV results into gold layer JSON
+- Built `standings.html` - interactive league table viewer with filters
+- Loaded 11 races from 2025 season (9 triathlons, 2 duathlons)
+- 635 athletes identified, 814 race results processed
+- Percentage-of-winner scoring with field strength adjustment working
+- Standings include race-by-race breakdown on click
+
+## [2026-06-07] ingest | 2025 Northern Trier results
+Successfully ingested real race data from multiple timing sources.
+- Manual CSV download from timing company websites (RaceOrganiser, ResultsBase)
+- Parsed varied formats, standardised to common schema
+- Built fuzzy matching for athlete identity resolution
+- Created gold layer data model (races.json, athletes.json, results.json, standings.json)
+
 ## [2026-06-06] research | Data sourcing investigation
 Attempted to pull real-world results data for Northern Trier 2025 races.
 - Identified 9 races in the league

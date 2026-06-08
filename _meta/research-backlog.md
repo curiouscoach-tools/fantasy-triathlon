@@ -1,30 +1,43 @@
 # Research Backlog - Fantasy Triathlon
 
 ## Current Focus
-Initial exploration of scoring methodologies for cross-distance, cross-discipline league tables.
+**Validation phase** - Replaying historical seasons to generate evidence for committee presentation.
 
 ## Open Threads
 Things noticed but not yet followed up. Promote to backlog or delete after 14 days.
 
 ---
 
-## High Priority
-- [ ] Research British Triathlon regional league rules
-- [ ] Investigate World Triathlon ranking methodology
-- [ ] Find examples of club championship scoring systems
-- [ ] Look for existing fantasy triathlon platforms
+## High Priority (Validation Phase)
+- [ ] Upload 2024 race results
+- [ ] Build anchor pool from 2024 cross-race appearances
+- [ ] Generate 2024 league tables
+- [ ] Clear and replay 2025 season in chronological order
+- [ ] Document how standings evolved race-by-race
+- [ ] Note any surprising or controversial rankings
 
-## Medium Priority
-- [ ] Research WMA/WAVA running age-grading methodology
-- [ ] Check if triathlon has official age-grading tables
-- [ ] Explore academic literature on endurance sport scoring
+## Medium Priority (Post-Validation)
+- [ ] Replay 2026 season when data available
+- [ ] Compare predicted vs actual outcomes
+- [ ] Prepare committee presentation materials
 
-## Low Priority / Later
-- [ ] Survey what other countries/regions do
-- [ ] Consider administrative burden for volunteer committees
-- [ ] Edge cases: DNFs, DNS, course difficulty variations
+## Low Priority / Later (Post-Approval)
+- [ ] SQLite persistence for production
+- [ ] Admin interface for result uploads
+- [ ] Age grading integration
+- [ ] Aquathlon/aquabike support
 
 ## Completed
 - [x] Set up vault structure
 - [x] Define initial research questions
 - [x] Create core question notes
+- [x] Research British Triathlon regional league rules (BT East)
+- [x] Investigate World Triathlon / MyTriRanking methodology
+- [x] Build working prototype (models, scoring, demo)
+- [x] Create implementation specification
+- [x] Ingest 2025 Northern Trier results (11 races, 635 athletes)
+- [x] Build gold layer data pipeline (build_gold.py)
+- [x] Create interactive standings viewer (standings.html)
+- [x] Implement field strength adjustment (hybrid approach)
+- [x] Add combined all-distances standings
+- [x] Document scoring method comparison (field-strength-analysis.md)
