@@ -102,15 +102,70 @@ The sample data shows realistic anchor spread - different ability levels produce
 
 High spread suggests anchor ratings may need tuning over time.
 
-## Next Steps
+## Current Status
 
-This prototype demonstrates the core algorithms. To make it production-ready:
+**Phase:** Scoring methodology validated
 
-1. **Add results ingestion** - Parse CSV/Excel from timing companies
-2. **Add athlete matching** - Fuzzy matching for name variations
-3. **Add persistence** - SQLite database instead of in-memory
-4. **Add web interface** - For non-technical operation
-5. **Add rating updates** - End-of-season anchor recalibration
+The prototype now includes:
+- **Results ingestion** from timing company CSV files
+- **Athlete identity resolution** using fuzzy matching
+- **Gold layer data model** with races, athletes, results, standings
+- **Web interface** (`standings.html`) for viewing league tables
+- **Field strength analysis** comparing scoring methods (see `field-strength-analysis.md`)
+
+### What's Been Built
+
+| Component | Status |
+|-----------|--------|
+| CSV parsing (RaceOrganiser format) | ✓ |
+| Athlete deduplication | ✓ |
+| Percentage-of-winner scoring | ✓ |
+| Field strength adjustment (hybrid) | ✓ |
+| Combined all-distances standings | ✓ |
+| Interactive standings viewer | ✓ |
+| Scoring method comparison | ✓ |
+
+### Data Loaded
+- 11 races from 2025 season (9 triathlons, 2 duathlons)
+- 635 athletes identified
+- 814 race results
+
+---
+
+## Roadmap
+
+### Phase 1: Historical Baseline (Next)
+- [ ] Upload 2024 race results
+- [ ] Build anchor pool from 2024 cross-race appearances
+- [ ] Generate 2024 league tables for comparison
+
+### Phase 2: 2025 Season Replay
+- [ ] Clear 2025 data
+- [ ] Re-upload 2025 races in chronological order
+- [ ] Review league tables after each race upload
+- [ ] Document how standings evolved through the season
+- [ ] Note any surprising or controversial rankings
+
+### Phase 3: 2026 Season Replay
+- [ ] Repeat the process with 2026 data as it becomes available
+- [ ] Compare predicted vs actual season outcomes
+
+### Phase 4: Committee Presentation
+- [ ] Compile evidence from replay exercises
+- [ ] Prepare recommendation document
+- [ ] Present to regional committee for decision
+
+---
+
+## Future Enhancements (Post-Approval)
+
+If the committee decides to proceed:
+
+1. **Persistence** - SQLite database for production use
+2. **Admin interface** - For uploading results without CLI
+3. **Rating updates** - End-of-season anchor recalibration
+4. **Age grading** - Enable cross-age-group comparisons
+5. **Multi-discipline** - Aquathlon, aquabike integration
 
 ## Requirements
 
