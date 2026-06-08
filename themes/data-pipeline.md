@@ -10,8 +10,8 @@ Raw CSVs → process_bronze.py → silver/ → build_gold.py → gold/ → stand
 
 | Step | Input | Script | Output |
 |------|-------|--------|--------|
-| 1. Collect | Timing company exports | (manual download) | `data/bronze/*.csv` |
-| 2. Parse | Bronze CSVs | `process_bronze.py` | `data/silver/*.json` |
+| 1. Collect | Timing company exports | (manual download) | `data/bronze/*.tsv` |
+| 2. Parse | Bronze TSVs | `process_bronze.py` | `data/silver/*.json` |
 | 3. Score | Silver JSONs | `build_gold.py` | `data/gold/*.json` |
 | 4. View | Gold JSONs | `standings.html` | Interactive tables |
 
@@ -21,17 +21,17 @@ Raw CSVs → process_bronze.py → silver/ → build_gold.py → gold/ → stand
 
 ### 1. Collect Raw Results
 
-Download CSV files from timing companies:
+Download results from timing companies and save as tab-separated:
 - RaceOrganiser exports
 - ResultsBase exports
 - Other timing formats
 
 Save to `prototype/data/bronze/` with descriptive names:
 ```
-{venue}_{year}_{discipline}_{distance}.csv
+{venue}_{year}_{discipline}_{distance}.tsv
 ```
 
-Example: `woodhorn_2025_triathlon_sprint.csv`
+Example: `woodhorn_2025_triathlon_sprint.tsv`
 
 ### 2. Process Bronze → Silver
 
@@ -41,7 +41,7 @@ python3 process_bronze.py
 ```
 
 **What it does:**
-- Reads all CSVs from `data/bronze/`
+- Reads all TSVs from `data/bronze/`
 - Extracts athlete info (name, club, gender, times)
 - Normalises formats
 - Writes per-race JSON to `data/silver/`
@@ -84,7 +84,7 @@ python3 -m http.server 8000
 ## Data Layer Reference
 
 ### Bronze (`data/bronze/`)
-Raw CSV files as downloaded from timing companies. Untransformed.
+Raw TSV files as downloaded from timing companies. Untransformed.
 
 ### Silver (`data/silver/`)
 One JSON file per race. Normalised structure:
@@ -141,28 +141,26 @@ points = 1000 × field_factor × (winner_time / athlete_time)
 
 | File | Purpose | Run when... |
 |------|---------|-------------|
-| `process_bronze.py` | Parse CSVs to silver | New race results added |
+| `process_bronze.py` | Parse TSVs to silver | New race results added |
 | `build_gold.py` | Generate gold + standings | After silver updated |
 
 ### Archived Scripts
 
-These were used during development but are now superseded by `build_gold.py`:
+Located in `prototype/_archive/`. These were used during development but are now superseded by `build_gold.py`:
 
-| File | Original purpose | Status |
-|------|------------------|--------|
-| `analyze_anchors.py` | Field strength exploration | Superseded |
-| `analyze_anchors_v2.py` | Refined anchor analysis | Superseded |
-| `analyze_course_profile.py` | Course difficulty analysis | Superseded |
-| `analyze_v3.py` | Combined analysis | Superseded |
-| `find_anchors.py` | Identify anchor athletes | Superseded |
-| `models.py` | Original data models | Superseded |
-| `scoring.py` | Original scoring engine | Superseded |
-| `parsers.py` | Original CSV parsers | Superseded |
-| `sample_data.py` | Synthetic test data | Superseded |
-| `demo.py` | Conceptual demo | Superseded |
-| `demo_real_data.py` | Real data demo | Superseded |
-
-These can be deleted or moved to `prototype/_archive/` for reference.
+| File | Original purpose |
+|------|------------------|
+| `analyze_anchors.py` | Field strength exploration |
+| `analyze_anchors_v2.py` | Refined anchor analysis |
+| `analyze_course_profile.py` | Course difficulty analysis |
+| `analyze_v3.py` | Combined analysis |
+| `find_anchors.py` | Identify anchor athletes |
+| `models.py` | Original data models |
+| `scoring.py` | Original scoring engine |
+| `parsers.py` | Original parsers |
+| `sample_data.py` | Synthetic test data |
+| `demo.py` | Conceptual demo |
+| `demo_real_data.py` | Real data demo |
 
 ### Documentation
 

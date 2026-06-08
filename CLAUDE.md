@@ -39,29 +39,38 @@ Designing a fantasy triathlon league for a regional committee that can fairly ra
 
 ## Current Status
 
-**Phase:** Initial exploration
+**Phase:** Validation - replaying historical seasons to generate committee evidence
 
 **Key Concepts Mapped:**
-- (none yet)
+- [[scoring-methodologies]] - position-based, percentage-of-winner, par-time, world-#1 projection
+- [[cross-discipline-comparison]] - why nobody combines tri/du/aquabike
+- [[benchmarking-proposals]] - anchor-based, parkrun-anchored, historical
+- [[course-variability-problem]] - why pure historical benchmarking fails
 
 **Authoritative Sources Identified:**
-- (none yet)
+- [[sources/british-triathlon-east-adult-league]] - percentage-of-winner scoring
+- [[sources/mytriranking-methodology]] - anchor-based calibration
+- [[sources/northern-trier-series]] - current regional league rules
+
+**Answered Questions:**
+- ~~[[how-do-existing-tri-leagues-handle-cross-distance-scoring]]~~ - % of winner works across distances
+- ~~[[what-scoring-systems-exist-for-multi-sport-comparison]]~~ - nobody combines disciplines
 
 **Open Questions:**
-- [[how-do-existing-tri-leagues-handle-cross-distance-scoring]]
-- [[what-scoring-systems-exist-for-multi-sport-comparison]]
-- [[how-do-running-age-grading-systems-work]]
+- [[how-do-running-age-grading-systems-work]] - not yet explored
 
-**Research Gaps:**
-- Existing regional league examples
-- Academic literature on endurance sports scoring
-- Governing body guidance (British Triathlon, etc.)
+**Working Prototype:**
+- 11 races ingested (2025 Northern Trier season)
+- 635 athletes, 814 results
+- Hybrid field strength scoring operational
+- Interactive standings viewer at `prototype/standings.html`
+- See [[themes/data-pipeline]] for operational guide
 
 ## Progress Tracking
 
 **Started:** 2026-06-06
 
-**Last Updated:** 2026-06-06
+**Last Updated:** 2026-06-08
 
 Track progress in `_meta/research-log.md` and `_meta/research-backlog.md`.
 
