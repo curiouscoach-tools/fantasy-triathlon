@@ -118,7 +118,7 @@ Aggregated, scored, ready for display:
 
 **Size formula:** `field_factor = 0.9417 + 0.000435 × finishers`
 
-See [[prototype/field-strength-analysis]] for detailed comparison.
+See [[concepts/field-strength-analysis]] for detailed comparison.
 
 ### Scoring Formula
 
@@ -164,11 +164,9 @@ Located in `prototype/_archive/`. These were used during development but are now
 
 ### Documentation
 
-| File | Purpose |
-|------|---------|
-| `README.md` | Overview + roadmap |
-| `GOLD_LAYER_DESIGN.md` | Technical specification |
-| `field-strength-analysis.md` | Scoring method comparison |
+See vault proper:
+- [[implementation/gold-layer-design]] - Technical specification
+- [[concepts/field-strength-analysis]] - Scoring method comparison
 
 ---
 
@@ -191,7 +189,6 @@ Located in `prototype/_archive/`. These were used during development but are now
 
 ## Related
 
-- [[prototype/README]] - Roadmap and status
-- [[prototype/GOLD_LAYER_DESIGN]] - Technical specification
-- [[prototype/field-strength-analysis]] - Scoring method comparison
-- [[_meta/research-backlog]] - Next steps
+- [[implementation/gold-layer-design]] - Technical specification
+- [[concepts/field-strength-analysis]] - Scoring method comparison
+- [[_meta/research-backlog]] - Roadmap and next steps

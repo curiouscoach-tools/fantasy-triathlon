@@ -64,7 +64,7 @@ Designing a fantasy triathlon league for a regional committee that can fairly ra
 - 635 athletes, 814 results
 - Hybrid field strength scoring operational
 - Interactive standings viewer at `prototype/standings.html`
-- See [[themes/data-pipeline]] for operational guide
+- See [[themes/data-pipeline]] for how to use
 
 ## Progress Tracking
 

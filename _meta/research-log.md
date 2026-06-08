@@ -7,7 +7,7 @@ This log tracks the evolution of research in this vault.
 
 ## [2026-06-08] synthesise | Field strength analysis complete
 Comprehensive comparison of scoring methods documented.
-- Created [[prototype/field-strength-analysis]] comparing Flat, Size-based, Anchor-based, and Hybrid scoring
+- Created [[concepts/field-strength-analysis]] comparing Flat, Size-based, Anchor-based, and Hybrid scoring
 - Key finding: flat scoring systematically rewards avoiding strong fields (Andrew Bell loses 94 pts, Stephen Knight gains 44 pts)
 - Hybrid approach recommended: use anchors when confident (15+), blend when uncertain (5-14), fall back to size when insufficient (<5)
 - Generated PDF version for committee presentation
